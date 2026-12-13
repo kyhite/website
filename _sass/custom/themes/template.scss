@@ -1,0 +1,6 @@
+@use "custom/themes/defaults.scss";
+
+[data-theme=template-theme], .template-theme  {
+    @include defaults.default-settings();
+
+}

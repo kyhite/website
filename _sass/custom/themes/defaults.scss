@@ -1,0 +1,102 @@
+
+@mixin subwindow()
+{
+    --subwindow-border-color: #620a2e;
+    --subwindow-background-color:#ffe8f2;//  #FFB9D8;
+    --subwindow-box-shadow-1: #ffd6e8;
+    --subwindow-box-shadow-2: #d4709e;
+}
+
+@mixin navbar-current()
+{
+
+    ///color of the background for the page in the navigation bar that the end user is currently on.
+    --navbar-current-page: #df387d;
+    --navbar-current-page-linkcolor: #FFF4F6;
+
+}
+
+@mixin navbar()
+{
+
+    // --navbar-collection-background-color:#FFF4F6;
+    --navbar-collection-border-color: #fb80b4;
+    --navbar-background-color: #ffe8f2;
+    --navbar-linkcolor: #fb80b4;
+
+
+
+    --navbar-hover-background-color: #ca6a92;
+    --navbar-hover-border-color: var(--subwindow-border-color);
+
+
+}
+
+@mixin sidebar() {
+--sidebar-background-color: #FFB9D8;
+--sidebar-label-color: #df387d;
+}
+
+@mixin toolBar() {
+--toolBar-background-color: #9b80b0;
+--toolbar-text-color: #290743;
+
+}
+@mixin misc()
+{
+    --resume-content-color: #3b031a;
+    
+    --background-image: url("/assets/backgrounds/yellowpurple1.png");
+    --header-background-color: #df387d;
+
+}
+@mixin font-families() {
+       
+    
+    
+    
+
+    --text-font: 'Times New Roman';
+    --text-size: 20px;
+
+    --h1-font: 'Montseratt';
+    --h1-size: 30px;
+
+    --h2-font: "Montseratt";
+    --h2-size: 1.30;
+    --h2-color: #68052c;
+
+
+    --h3-size: 1.5em;
+    --h3-font: "Montseratt";
+    --h3-color: #df387d;
+
+    --h4-font: "Montseratt";
+    --h4-size: 1.2em;
+    --h4-color: #7e0a3a;
+}
+
+@mixin default-settings()
+{
+
+
+
+
+
+    @include subwindow();
+    @include navbar();
+    @include navbar-current();
+    @include sidebar();
+    @include toolBar() ;
+    @include font-families();
+    @include misc();
+
+
+
+}
+
+
+
+// [data-theme=""]{
+// @include default-settings();
+// }

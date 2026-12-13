@@ -1,0 +1,17 @@
+<toolBar>
+    <span class="toolbar-text"> Skin:</span>
+    <select name="theme-selector" id="theme-selector" onchange="changeTheme(this.value)">
+
+        {% for item in site.data.themes.options %}
+
+        <option id="themeoption-{{item.value}}" value="{{item.value}}" {% if (item.value == site.data.themes.default_value) %}
+            selected
+            {% endif %}>{{item.name}}</option
+            
+            >
+        {% endfor %}
+
+</select>
+
+
+</toolBar>

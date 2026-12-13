@@ -1,0 +1,75 @@
+@use "custom/themes/defaults.scss";
+
+
+.navigationbar {
+display: flex;
+// align-items: center;
+gap: 4px; 
+
+background: var(--navbar-background-color);
+padding: 3px 8px;
+margin: 2px 4px;
+letter-spacing: 0.03em;
+transition: transform 0.2s ease;
+display:block;
+color: var(--navbar-linkcolor);
+
+// transition: background 0.15s, border-color 0.15s;
+
+span {
+    color: var(--navbar-linkcolor);
+    text-decoration: none;
+}
+&:hover{
+    background: var(--navbar-hover-background-color);
+    &, span {
+        color: var(--navbar-current-page-linkcolor);
+    }
+    transform: scale(1.1);
+}
+}
+
+.navbar-current-page {
+    @extend .navigationbar;
+    background: var(--navbar-current-page);
+    color: var(--navbar-current-page-linkcolor);
+    // a {
+    
+
+    // }
+    // $navbar-linkcolor:$navbar-current-page-linkcolor;
+
+}
+.sidebar-label {
+// font-family: 'Pixelify Sans' , 'Courier New' , 'Courier', 'Monospace';
+// font-weight: bold;
+// color: #fb80b4;
+color: var(--sidebar-label-color);
+
+}
+
+.subwindow .content {
+border: 2px solid var(--navbar-collection-border-color);
+background-color: var(--navbar-collection-background-color);
+// font-family: 'Pixelify Sans' , 'Courier New' , 'Courier', 'Monospace';
+// color: #FFB9D8;
+
+}
+
+
+
+/**
+ * Icons
+ */
+
+.svg-icon {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    // fill: #{$grey-color};
+    padding-right: 5px;
+    vertical-align: text-top;
+}
+.side-bar {
+    
+}

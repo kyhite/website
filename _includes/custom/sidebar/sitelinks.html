@@ -1,0 +1,37 @@
+<sidebarWindow id="sitelinks">
+    <div class="title ico_sakura">
+
+        <!-- <a class="" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a> -->
+        <span class="sidebar-label">Site Map:</span>
+
+    </div>
+    <div class="content">
+        
+
+        <!-- {%- assign default_paths = site.pages | map: "path" -%} -->
+        {%- assign page_paths = site.header_pages -%}
+
+        {%- for path in page_paths -%}
+            {%- assign my_page = site.pages | where: "path", path | first -%}
+            {%- if my_page.title -%}
+            {%- if my_page.title != page.title -%}
+            <!-- my_page.title != page.title  -->
+            <a class="page-link" href="{{ my_page.url | relative_url }}"><div class="navigationbar">
+                {{ my_page.title | escape }} 
+                <!-- <span> {{ my_page.title | escape }} </span> -->
+            </div></a>
+            {%- else -%}
+            <a class="page-link-selected" href="{{ my_page.url | relative_url }}"><div class="navigationbar navbar-current-page">
+                {{ my_page.title | escape }}
+            </div></a>
+
+            {%- endif -%}
+        {%- endif -%}
+
+        {%- endfor -%}
+
+        
+
+
+    </div>
+</sidebarWindow>

@@ -1,0 +1,32 @@
+@use "sass:list";
+@use "sass:string";
+@use "custom/themes/defaults.scss";
+
+@mixin pictures {
+    width:auto;
+}
+// #oops_all_fran_hong {
+//     @include pictures;
+//     height:300px;
+    
+// }
+// #hong-cube {
+//     @include pictures;
+//     height:300px;
+// }
+.pictureFrame {
+    max-width:30%;
+    height:auto;
+    object-fit:contain;
+    
+}
+
+.grid {
+//   display: grid;
+  display:flex;
+  flex-wrap: wrap;
+//   grid-template-columns: 1fr 1fr ;
+
+
+  gap: 1rem;
+}

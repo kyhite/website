@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<hstack>
+
+    <vstack class="width-20percent side-bar">
+      {%- include custom/sidebar/index.html -%}
+    </vstack>
+    <vstack class="width-80percent scrollable content">
+      <div class="spacer"></div>
+      
+    
+      {{ content }}
+      <div class="endpage"></div>
+
+      
+    </vstack>
+
+  </hstack>

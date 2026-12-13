@@ -1,0 +1,55 @@
+---
+layout: page_threeblank
+title: Resume
+permalink: /resume/
+---
+<div id="resume">
+    
+    <headerWindow>
+        <!-- <header class="post-header"> -->
+        <h1 class="post-title">{{ page.title | escape }}</h1>
+        <!-- </header> -->
+    </headerWindow>
+
+    <hstack>
+        <div class="width-70percent">
+            <subwindow class="list-sidebar">
+
+
+                <h2 class="resume-h2">Education:</h2>
+                {% for item in site.data.resume.education %}
+                {% include custom/resumeItem.html h3=item.h3 h4=item.h4 content=item.content
+                listcontent=item.listcontent %}
+                {% endfor %}
+
+            </subwindow>
+            <subwindow class="list-sidebar">
+                <h2 class="resume-h2">Experience:</h2>
+                {% for item in site.data.resume.experience %}
+                {% include custom/resumeItem.html h3=item.h3 h4=item.h4 content=item.content
+                listcontent=item.listcontent %}
+                {% endfor %}
+            </subwindow>
+            <subwindow class="list-sidebar">
+                <h2 class="resume-h2">Projects:</h2>
+                {% for item in site.data.resume.projects %}
+                {% include custom/resumeItem.html h3=item.h3 h4=item.h4 content=item.content
+                listcontent=item.listcontent %}
+                {% endfor %}
+            </subwindow>
+        </div>
+        <div class="width-30percent">
+            <subwindow class="skills">
+
+
+                <!-- <h4 class="resume-h3">Skills:</h4> -->
+
+                {% for item in site.data.resume.skills %}
+                {% include custom/resumeItem.html h3=item.h3 h4=item.h4 content=item.content
+                listcontent=item.listcontent %}
+                {% endfor %}
+               
+            </subwindow>
+        </div>
+    </hstack>
+</div>

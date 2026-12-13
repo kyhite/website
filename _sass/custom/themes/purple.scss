@@ -1,0 +1,52 @@
+@use "custom/themes/defaults.scss";
+
+
+@mixin purple-theme {
+    @include defaults.default-settings();
+    --subwindow-border-color: #2d034d;
+    --subwindow-background-color:#e1d4eb;
+    --subwindow-box-shadow-1: #d6a0ff;
+    --subwindow-box-shadow-2: #772584;
+
+        --navbar-current-page: #633d6c;
+    --navbar-current-page-linkcolor: #FFF4F6;
+
+
+    --navbar-collection-border-color: var(--subwindow-border-color);
+    --navbar-background-color: var(--subwindow-background-color);
+    --navbar-linkcolor: #772584;
+    --navbar-hover-background-color: #59415f;
+
+    // $background-image: url("/assets/backgrounds/Pixelate1.png");
+    // $subwindow-border-color: #9738df;
+    // $subwindow-background-color: #6c25a3;
+    
+    
+    
+
+
+
+    
+
+
+    --sidebar-background-color: #b485c2;
+    --sidebar-label-color: #2e1f39;
+
+
+    --h1-color: #481365;
+    --h2-color: #4a0065;
+    --h3-color: #9906c5;
+    --h4-color: #510c5b;
+
+
+    --resume-content-color: #590e70;
+    --toolBar-color: #350858;
+    --background-image: url("/assets/backgrounds/Pixelate1.png");
+    --header-background-color: #cda2e9;
+
+}
+[data-theme=purple-theme], .purple-theme  {
+    @include purple-theme;
+
+
+}

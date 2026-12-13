@@ -1,0 +1,45 @@
+@use "custom/themes/defaults.scss";
+// .subwindow {
+// border: 2px solid var(--subwindow-border-color);
+// background-color: var(--subwindow-background-color);
+// padding: 4px; 
+// padding-bottom: 0px;
+// box-shadow: inset 0px 3px 0px 0px var(--subwindow-box-shadow-1),
+// inset 0px -3px 0px 0px var(--subwindow-box-shadow-2),
+// inset 3px 0px 0px 0px var(--subwindow-box-shadow-1),
+// inset -3px 0px 0px 0px var(--subwindow-box-shadow-2);
+// }
+
+@mixin sub-window {
+border: 2px solid var(--subwindow-border-color);
+background-color: var(--subwindow-background-color);
+padding: 4px; 
+padding-bottom: 0px;
+box-shadow: inset 0px 3px 0px 0px var(--subwindow-box-shadow-1),
+inset 0px -3px 0px 0px var(--subwindow-box-shadow-2),
+inset 3px 0px 0px 0px var(--subwindow-box-shadow-1),
+inset -3px 0px 0px 0px var(--subwindow-box-shadow-2);
+}
+.subwindow2 {
+//     @extend .subwindow;
+@include sub-window;
+    background-color: var(--navbar-background-color);
+    margin:20px;
+
+}
+
+
+.headerwindow {
+        @include sub-window;
+        $subwindow-background-color: var(--subwindow-border-color);
+        // background-color:   $subheaderwindow-background-color;
+        // color:$subheaderwindow-color;
+
+
+}
+.subheader-window {
+        @extend .subwindow2;
+        background-color:   var(--subheaderwindow-background-color);
+        // color:$subheaderwindow-color;
+}
+

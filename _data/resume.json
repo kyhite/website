@@ -1,0 +1,76 @@
+{
+    "education": [
+        {
+            "h3": "University of Minnesota, Twin Cities / May 2024",
+            "content": "Bachelor of Science, Major in Psychology, Minor in Computer Science."
+        }
+    ],
+    "experience": [
+        {
+            "h3": "Young Democrats of Wisconsin",
+            "h4": "Community Director, August 2026 - December 2026",
+            "listcontent": [
+                "Created effective solutions to build the capacity required to run a door knocking campaign in which volunteers knocked on over 91,000 thousand doors.",
+"Facilitated the creation of a volunteer written state platform.",
+"Contributed to organizing and running of YDW’s annual state convention."
+
+    ]
+        },
+        {
+            "h3": "Chris Armstrong for Congress",
+            "h4": "Social Media Manager, July 2026 - August 2026",
+            "listcontent": [
+                "Promoted the candidate through social media",
+                "Improved quality of posts through proper video editing and graphic design.",
+                "Improved quantity of posts by 273%",
+                "Improved reactions and comments on posts by 383% and 766% , respectively."
+            ]
+        },
+        {
+            "h3": "Friends of Francesca Hong",
+            "h4": "Volunteer Experience Lead , March 2026 - August 2026",
+            "listcontent": [
+                "Improved the Slack workspace volunteer onboarding process.",
+                "Provided support for creating a standard operating procedure for remote phonebanks, utilizing past experience and incorporating the experience of others. "
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "h3": "Creative Foraging and the Explore-Exploit Trade-off in Knowledge Networks",
+            "listcontent": [
+                "Sought to better understand the ways people seek out information and how the requirement of creativity changes the behavior of finding information.",
+                "Kedrick, K., Burhite, K., Vilares, I., & Schrater, P. (2025, December 13). Creative Foraging and the Explore-Exploit Trade-off in Knowledge Networks. <a href=\"https://www.sciencedirect.com/science/article/pii/S001002772600017X\">https://www.sciencedirect.com/science/article/pii/S001002772600017X</a>"
+            ]
+        },
+        {
+            "h3": "Echo Chambers as a Coping Mechanism: A Literature Review on the Relationship between Echo Chambers and Radicalization",
+            "listcontent": [
+                "Demonstrated current research provides poor insight into how echo chambers function and what their effects are.",
+                "Proposed a model for the relationship between echo chambers and the process of radicalization. In this model, echo chambers do not directly cause radicalization. Instead, both echo chambers and radicalization are ways of coping with a variety of different environmental factors, such as perceived threat and the presence of misinformation.",
+                "Prepared for IRB submission as a follow-up on this literature review."
+            ]
+        }
+    ],
+    "skills": [
+        {"h3": "Skills:", 
+    "listcontent": 
+[
+    "Communication",
+"Conflict Mediation",
+"Creativity",
+"Critical Thinking",
+"Computer Programming",
+"Data Analysis",
+"Google Workspace",
+"Graphic Design",
+"Mobilize",
+"NGPVAN",
+"Problem Solving",
+"Research",
+"Video Editing",
+"Volunteer Management"
+
+]}
+    ]
+}

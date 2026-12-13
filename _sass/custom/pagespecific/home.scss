@@ -1,0 +1,74 @@
+#mypaperimg
+{
+    padding-top:1em;
+    // max-width: 300px;
+    display:block;
+
+    height:auto;
+
+
+
+
+    // padding:5px;
+}
+
+// img[src="/assets/about/paul.png"]  {
+//     min-width: 50%;
+//     max-width:50%;
+//     width: 50%;
+//     height:auto;
+//     max-height:auto;
+//     // aspect-ratio: 
+    
+// }
+// img[src="/assets/about/paper.png"] {
+// min-width: 50%;
+//     max-width: 50%;
+
+// }
+.half {
+    min-width: 50%;
+    max-width: 50%;
+    // // aspect-ratio: 1;
+    object-fit:contain;
+    // height: auto;
+
+}
+#meandcat
+{
+
+    width: 300px;
+
+
+}
+
+
+
+
+.alignleft
+{
+    display: inline-flex;
+    width: max-content;
+    min-width: max-content;
+    // align-items: flex-start;
+    // align-self: flex-start;
+    justify-content: left;
+
+}
+
+#gradphoto {
+    width:7em;
+}
+
+
+
+.aligncenter
+{
+    align-items: center;
+    margin: auto;
+    align-self: center;
+    // align-self: ;
+
+}
+
+

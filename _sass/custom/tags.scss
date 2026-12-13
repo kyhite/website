@@ -1,0 +1,101 @@
+@use "custom/windows.scss";
+@use "custom/themes/defaults.scss";
+@use 'sass:meta';
+
+hstack {
+height: fit-content;
+display: flex;
+flex-direction: row;
+justify-content: center;
+
+
+align-items: stretch;
+// align-content: stretch;
+}
+
+img {
+      display: block;
+      
+}
+
+
+
+subwindow {
+    @include windows.sub-window;
+// @extend subwindow;
+    background-color: var(--subwindow-background-color);
+    display: block;
+
+    margin:20px;
+    padding:20px;
+
+}
+sidebarWindow {
+    @include windows.sub-window;
+    background-color: var(--sidebar-background-color);
+    display: block;
+
+}
+
+headerWindow {
+    @include windows.sub-window;
+    // $subwindow-background-color: var(--subwindow-border-color);
+    background-color: var(--header-background-color);
+    margin-left:20px;
+    margin-right:20px;
+    display: block;
+
+}
+vstack {
+    display:block;
+    
+    // display:flex;
+    // flex-direction: column;
+}
+
+
+body {
+
+    // background-image: var(--background-image);
+    
+    background-image: var(--background-image);
+
+    // background-color: var(--navbar-hover-background-color);
+   font-family: var(--text-font);
+   font-size: var(--text-size);
+   color: var(--resume-content-color);
+    $font-weight: normal !default;
+   font-weight:$font-weight;
+   height:100vh;
+   
+   
+   
+
+
+    
+    
+}
+
+
+
+toolBar {
+    min-height:2em;
+    max-height:2em;
+    // min-width:100%;
+    // vertical-align:50%;
+    align-items: center;
+
+
+    width:100%;
+    display:flex;
+
+    background-color: var(--toolBar-background-color);
+    
+    // color:var(--toolBar-background-color);
+    .toolbar-text {
+    color:var(--toolbar-text-color);
+    padding:2em;
+}
+}
+
+// space 

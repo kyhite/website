@@ -1,0 +1,8 @@
+@use "custom/themes/defaults.scss";
+@use "custom/themes/flowers.scss";
+@use "custom/themes/purple.scss";
+:root
+{
+    @include defaults.default-settings();
+    @include purple.purple-theme();
+}
