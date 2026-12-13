@@ -3,6 +3,6 @@
 @use "custom/themes/purple.scss";
 :root
 {
-    @include defaults.default-settings();
-    @include purple.purple-theme();
+    // @include defaults.default-settings();
+    // @include purple.purple-theme();
 }

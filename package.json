@@ -1,0 +1,9 @@
+{
+    "scripts": {
+        "commitchanges": "git add --all && git commit '$1' && git push",
+        "noedit": "git add --all && git commit --amend --no-edit && git push --force", 
+        "build": "JEKYLL_ENV=production bundle exec jekyll build",
+        "dev": "bundle exec jekyll serve --livereload"
+
+    }
+}

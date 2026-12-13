@@ -1,14 +1,20 @@
-
+---
+---
  
  function changeTheme(val) {
         // document.body
         // alert("")
+
         //  document.body.setAttribute("data-theme", . val);
-         document.documentElement.setAttribute("data-theme", val);
+         document.body.setAttribute("data-theme", val);
         // document.body.getAttribute('data-theme')
         localStorage.setItem("data-theme", val);
-        let theme = localStorage.getItem("data-theme");
-        console.log("theme saved == ", theme);
+
+
+   let theme = localStorage.getItem("data-theme")
+   console.log('theme == ', theme);
+
+        
 }
 // var theme = localStorage.getItem("data-theme");
 
@@ -35,6 +41,10 @@ function loadEvent(){
         }
         // console.log("options length == ", document.getElementById("theme-selector").options.length);
 
+    } else {
+        let selector = document.getElementById("theme-selector");
+        console.log("selector.value == ", selector.value) ;
+        changeTheme(selector.value);
     }
 
 }

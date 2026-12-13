@@ -31,8 +31,8 @@ github_username:  kyhite
 # Build settings
 theme: minima
 
-plugins:
-  - jekyll-feed
+# plugins:
+#   - jekyll-feed
 destination: ./kyhite.github.io
 
 # Exclude from processing.
@@ -47,7 +47,7 @@ header_pages:
   - Home.html
   - Resume.html
   - Art.html
-  - Inspo.html
+  # - Inspo.html
   
   
 # sass:
