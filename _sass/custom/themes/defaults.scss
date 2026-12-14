@@ -1,11 +1,12 @@
 @mixin resources() {
-    --resource-table-outer-border: 2px solid #290743;
-    --resource-table-inner-border: 1px solid #290743;
+    --resource-table-outer-border: 2px solid #430738;
+    --resource-table-inner-border: 1px solid #5d025e;
     --resourceTable-rowsEven-background: #ffe8f2;
-    --resourceTable-rowsOdd-background: #d5b5df;
-    --resourceTable-rowsOdd-color: #620a2e;
-    --resourceTable-rowsEven-color:#290743;
+    --resourceTable-rowsOdd-background: #dfb5d4;
+    --resourceTable-rowsOdd-color: #41033f;
+    --resourceTable-rowsEven-color:#4f165f;
     --pill-border : var(--resource-table-inner-border);
+    --resource-table-input-border: 1px solid #873b8a;
 }
 @mixin subwindow()
 {
@@ -30,7 +31,7 @@
     // --navbar-collection-background-color:#FFF4F6;
     --navbar-collection-border-color: #fb80b4;
     --navbar-background-color: #ffe8f2;
-    --navbar-linkcolor: #fb80b4;
+    --navbar-linkcolor: #ae0d51;
 
 
 
@@ -42,19 +43,20 @@
 
 @mixin sidebar() {
 --sidebar-background-color: #FFB9D8;
---sidebar-label-color: #df387d;
+--sidebar-label-color: #3b031a;
 }
 
 @mixin toolBar() {
---toolBar-background-color: #9b80b0;
---toolbar-text-color: #290743;
+--toolBar-background-color: #ca6a92;
+--toolbar-text-color: #3f0d3b;
 
 }
 @mixin misc()
 {
     --resume-content-color: #3b031a;
     
-    --background-image: url("/assets/backgrounds/yellowpurple1.png");
+    --background-image:#3b032d;
+    // url("/assets/backgrounds/yellowpurple1.png");
     --header-background-color: #df387d;
 
 }
@@ -68,6 +70,7 @@
     --text-size: 20px;
 
     --h1-font: 'Montseratt';
+    --h1-color: var(--navbar-current-page-linkcolor);
     --h1-size: 30px;
 
     --h2-font: "Montseratt";

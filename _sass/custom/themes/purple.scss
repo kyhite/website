@@ -3,6 +3,17 @@
 
 @mixin purple-theme {
     @include defaults.default-settings();
+
+    --resource-table-outer-border: 2px solid #290743;
+    --resource-table-inner-border: 1px solid #290743;
+    --resourceTable-rowsEven-background: #ffe8f2;
+    --resourceTable-rowsOdd-background: #d5b5df;
+    --resourceTable-rowsOdd-color: #01032f;
+    --resourceTable-rowsEven-color:#290743;
+    --pill-border : var(--resource-table-inner-border);
+    --resource-table-input-border: 1px solid #5a3874;
+
+    
     --subwindow-border-color: #2d034d;
     --subwindow-background-color:#e1d4eb;
     --subwindow-box-shadow-1: #d6a0ff;
@@ -40,7 +51,8 @@
 
 
     --resume-content-color: #590e70;
-    --toolBar-color: #350858;
+    --toolbar-text-color: #a374c7;
+    --toolBar-background-color: #440a5e;
     --background-image: url("/assets/backgrounds/Pixelate1.png");
     --header-background-color: #cda2e9;
 
