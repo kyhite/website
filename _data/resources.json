@@ -1,0 +1,93 @@
+{
+    "columns": [
+        {"Name": "Title", "Type": "String"},
+        {"Name": "Tags", "Type": "List"},
+        {"Name": "Description", "Type": "String"},
+        {"Name": "Link", "Type": "URL"}
+
+
+    ],
+    "template": {
+        "Title": "", 
+        "Tags": [
+
+        ], 
+        "Description": "", 
+        "Link": ""
+    },
+
+    "data": [
+        {
+        "Title": "Fast Democracy", 
+        "Tags": [
+"Research", "Legislation Tracking"
+        ], 
+        "Description": "searchable voting records, analytics and more to help you stay informed during and after legislative session.", 
+        "Link": "https://fastdemocracy.com/"
+    },
+        {
+        "Title": "VoteHub", 
+        "Tags": [
+"Research", "Election Maps"
+        ], 
+        "Description": "Election Coverage. iirc, they've really been making it hard to use without paying recently. :/ I could be thinking of another site though.", 
+        "Link": "https://votehub.com/"
+    },
+        
+{
+        "Title": "Dave's Redistricting", 
+        "Tags": [
+            "Research",
+            "Election Maps"
+
+        ], 
+        "Description": "Create Redistricting Maps for all 50 states, DC and Puerto Rico, for congress, legislatures and localities. ", 
+        "Link": "https://davesredistricting.org/"
+    },
+        {
+        "Title": "Move On Mobilizers", 
+        "Tags": [
+        "Online Organizing", "Training", "Resource Repository"
+        ], 
+        "Description": "<p>Training hub, seemingly with a focus on online organizing ?? </br> they have like, a social media page built into their website, which is pretty cool</p>", 
+        "Link": "https://mobilizers.moveon.org/"
+    },
+        {
+        "Title": "VAN's Documentation", 
+        "Tags": [
+        "VAN", "EveryAction"
+        ], 
+        "Description": "They just make it really hard to find for no real good reason", 
+        "Link": "https://help.bonterratech.com/everyaction/s/"
+    },
+        {
+        "Title": "2026 Democrats Playbook", 
+        "Tags": [
+            "DNC"
+        ], 
+        "Description": "Democrats saying \" we ran these pilot programs and they work really well!\", but the pilot programs are just exercises of treating voters like people.", 
+        "Link": "https://democrats.org/playbook/"
+    },
+
+        {
+        "Title": "Training For Change", 
+        "Tags": [
+            "Resource Repository"
+
+        ], 
+        "Description": "Repository of training materials for organizers", 
+        "Link": "https://www.trainingforchange.org/tools/"
+    },
+        {
+        "Title": "The Activist Handbook", 
+        "Tags": [
+            "Resource Repository"
+        ], 
+        "Description": ["to take it from their words -- \"We write guides for activists. Learn how to become an activist, plan a political campaign strategy, and start a grassroots movement - all while not burning out.\"\n", 
+],
+        "Link": "https://activisthandbook.org"
+    }
+
+        
+    ]
+}

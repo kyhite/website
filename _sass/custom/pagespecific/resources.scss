@@ -1,0 +1,35 @@
+#table-results {
+     border-color: black;
+    padding:1em;
+border: var(--resource-table-outer-border);
+    tr:nth-child(odd) {
+  background-color: var(--resourceTable-rowsOdd-background);
+  td, p, span {
+    color:  var(--resourceTable-rowsOdd-color);
+  }
+  
+}
+tr:nth-child(even) {
+  background-color: var(--resourceTable-rowsEven-background);
+  span {
+    color:  var(--resourceTable-rowsEven-color);
+  }
+  
+}
+    td {
+       border: var(--resource-table-inner-border);
+       padding:5px;
+    }
+   
+}
+
+pill {
+    // margin:0; 
+    padding:5px; 
+    display:block;
+    border-radius: 25px;
+    border: var(--pill-border);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}

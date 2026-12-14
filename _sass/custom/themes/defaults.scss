@@ -1,4 +1,12 @@
-
+@mixin resources() {
+    --resource-table-outer-border: 2px solid #290743;
+    --resource-table-inner-border: 1px solid #290743;
+    --resourceTable-rowsEven-background: #ffe8f2;
+    --resourceTable-rowsOdd-background: #d5b5df;
+    --resourceTable-rowsOdd-color: #620a2e;
+    --resourceTable-rowsEven-color:#290743;
+    --pill-border : var(--resource-table-inner-border);
+}
 @mixin subwindow()
 {
     --subwindow-border-color: #620a2e;
@@ -90,6 +98,7 @@
     @include toolBar() ;
     @include font-families();
     @include misc();
+    @include resources();
 
 
 

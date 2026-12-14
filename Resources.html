@@ -1,0 +1,45 @@
+---
+layout: page_threeblank
+title: Resources
+permalink: /resources/
+---
+<div id="table-results-container" style="background-color: white;">
+<table id="table-results" >
+
+   <thead>
+      {% for col in site.data.resources.columns %}
+      <th>{{col.Name}}</th>
+      {% endfor %}   
+   </thead>
+   <tbody>
+   {% for row in site.data.resources.data %}
+   <tr>
+      
+         {% for col in site.data.resources.columns %}
+
+         <td>
+
+         {% capture rowVal %}
+         {{row[col.Name]| join: "`"}}
+         {% endcapture %}
+            {% include custom/resourceTableItem.html rowItem=rowVal currCol=col %}
+         </td>
+         {% endfor %}   
+         </tr>
+   {% endfor %}   
+   </tbody>
+</table>
+</div>
+
+
+    <!--INCLUDE REQUIRED EXTERNAL JAVASCRIPT AND CSS LIBRARIES-->
+
+
+<script>
+   
+      new DataTable('#table-results', { pageLength: 100 });
+   //  });
+
+
+</script>
+ 

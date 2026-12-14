@@ -47,6 +47,7 @@ header_pages:
   - Home.html
   - Resume.html
   - Art.html
+  - Resources.html
   # - Inspo.html
   
   
@@ -56,6 +57,7 @@ exclude:
   - themes/
   - .obsidian/
   - .git
+  - package.json
 #   - .sass-cache/
 #   - .jekyll-cache/
 #   - gemfiles/

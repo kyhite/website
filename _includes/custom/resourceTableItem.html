@@ -1,0 +1,37 @@
+{% capture rowText %}
+{{include.rowItem | lstrip}}
+{% endcapture %}
+
+{% capture column_name %}
+{{include.currCol.Name | lstrip}}
+{% endcapture %}
+
+{% capture column_class_name %}
+resourceTable-{{include.currCol.Name | lstrip}}
+{% endcapture %}
+
+{% capture column_type %}
+{{include.currCol.Type}}
+{% endcapture %}
+
+
+{% assign rowList = rowText | split: "`" %}
+
+{% if column_type contains "HTML" %}
+{{rowText}}
+{% elsif column_type contains "String" %}
+    <span class="{{column_class_name}}">{{rowText}}</span>
+{% elsif column_type contains "List" %}
+ {% for r in rowList %}
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+{% include custom/resourceTable/pillTag.html tag=r classname=column_class_name %}
+ 
+
+
+
+ {% endfor %}
+
+{% elsif column_type contains "URL" %}
+<a href="{{rowText}}">Link</a>
+
+{% endif %}
