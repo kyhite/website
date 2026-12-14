@@ -12,15 +12,148 @@
         "Tags": [
 
         ], 
-        "Description": "", 
+        "Description": [],
         "Link": ""
     },
 
-    "data": [
+    "data": [{
+        "Title": "Balls and Strikes", 
+        "Tags": [
+            "Legal"
+
+        ], 
+        "Description": ["Supreme Cort Coverage"],
+        "Link": "https://ballsandstrikes.org/"
+    },
+        {
+        "Title": "The Management Center", 
+        "Tags": [
+"Meetings", "Resources", "Repository"
+        ], 
+        "Description": ["Navigating Management so that managers can partner <i>with staff </i> in order to find a solution together."],
+        "Link": ""
+    },
+        {
+        "Title": "W3Schools", 
+        "Tags": [
+"Computer-Programming", "Training"
+        ], 
+        "Description": ["Learn how to code in a variety of languages."],
+        "Link": "https://www.w3schools.com/"
+    },
+        {
+        "Title": "Native Languages of the Americas:", 
+        "Tags": [
+            "Repository", "Not-Political"
+        ], 
+        "Description": ["\" Our website is not beautiful. Probably, it never will be. But this site has inner beauty, for it is, or will be, a compendium of online materials about more than 800 indigenous languages of the Western Hemisphere and the native people that speak them.\""],
+        "Link": "https://www.native-languages.org/home.htm"
+    },
+        {
+        "Title": "Principles of Democracy", 
+        "Tags": [
+            "Training"
+
+        ], 
+        "Description": ["This site contains 21 pieces in a series of one-page primers on the fundamentals of democracy originally produced and maintained by the Bureau of International Information Programs (IIP), U.S. Department of State."],
+        "Link": "https://principlesofdemocracy.org/"
+    },
+        {
+        "Title": "Nonprofit Quarterly", 
+        "Tags": [
+"Newsletter"
+        ], 
+        "Description": ["newsletter that gives weather updates to the world of nonprofit work."],
+        "Link": "https://nonprofitquarterly.org/"
+    },
+        {
+        "Title": "Liberating Structures", 
+        "Tags": [
+            "Meetings"
+        ], 
+        "Description": ["Shifting how people meet, plan, decide, and relate to one another, making it possible to include and engage many voices in shaping next steps and the future"],
+        "Link": "https://www.liberatingstructures.com/about"
+    },
+        {
+        "Title": "Candid", 
+        "Tags": [
+"Training", "Fundraising"
+        ], 
+        "Description": ["Training for fundraisers. Have not personally used."],
+        "Link": "https://learning.candid.org/page/course-catalog"
+    },
+
+        {
+        "Title": "Minnesota NonProfits Resource Repository", 
+        "Tags": [
+"Resources", "Repository", "Operations"
+        ], 
+        "Description": [],
+        "Link": "https://minnesotanonprofits.org/resources-tools/topics/human-resources-supervision"
+    },
+        {
+        "Title": "The ABC's of 501C4's", 
+        "Tags": [
+            "Campaign Compliance", "Legal"
+
+        ], 
+        "Description": ["I have not read this and it could be terrible,But I choose to trust the bar association of san fransico, who wrote this."],
+        "Link": ""
+    },
+        {
+        "Title": "Robert's Rules of Order", 
+        "Tags": [
+            "Roberts Rules", "Meetings"
+
+        ], 
+        "Description": ["<p>Are you keeping a healthy meeting environment where everyone feels heard? Are you LARPing as a founding father? Who knows!</p>"],
+        "Link": "https://static1.squarespace.com/static/632a33aaad395c03987c7993/t/64a249bcd345564990cbbcf2/1688357315799/Roberts+Rules+12th+Edition.pdf"
+    },
+        {
+        "Title": "Nonprofit Ops Pro", 
+        "Tags": [
+            "Operations"
+        ], 
+        "Description": "Helps nonprofits not accidentally fall apart. I can't tell if they actually provide resources or if they just do consulting.", 
+        "Link": "https://nonprofitopspro.com/"
+    },
+        {
+        "Title": "Community Action Program Legal Services", 
+        "Tags": [
+            "Legal", "Training", "Resources"
+        ], 
+        "Description": "help community organizations not accidentally break the law. Has good resources , like how to write your bylaws.", 
+        "Link": "https://caplaw.org/what-we-do"
+    },
+
+        {
+        "Title": "Build a Think Tank", 
+        "Tags": [
+"Research", "Think Tank"
+        ], 
+        "Description": "How to guide on how to start your own think tank", 
+        "Link": "https://buildathinktank.org/"
+    },
+        {
+        "Title": "Medito", 
+        "Tags": [
+"Self Care"
+        ], 
+        "Description": "Open source Meditation App that can teach you how to meditate ", 
+        "Link": "https://meditofoundation.org/"
+    },
+ {
+        "Title": "Progressive Org & Resource Guide", 
+        "Tags": [
+"Organizations", "Repository", "Job Board"
+        ], 
+        "Description": "Google Spreadsheet of progressive organizations, job boards, etc. ", 
+        "Link": "https://docs.google.com/spreadsheets/d/1alrjCPwwNZsQDnyCIeCfVBTn_TwydcpMqGnAQXkQhmg"
+    },
         {
         "Title": "Donor Organizer Hub", 
         "Tags": [
-"Resource Repository", "Training", "Fundraising"
+"Resources", "Repository", "Training", "Fundraising"
         ], 
         "Description": "Resource Hub for small orgs to figure out how getting money works.", 
         "Link": "https://www.donororganizerhub.org/"
@@ -55,7 +188,7 @@
         {
         "Title": "Move On Mobilizers", 
         "Tags": [
-        "Online Organizing", "Training", "Resource Repository"
+        "Online Organizing", "Training", "Resources", "Repository"
         ], 
         "Description": "<p>Training hub, seemingly with a focus on online organizing ?? </br> they have like, a social media page built into their website, which is pretty cool</p>", 
         "Link": "https://mobilizers.moveon.org/"
@@ -80,7 +213,7 @@
         {
         "Title": "Training For Change", 
         "Tags": [
-            "Resource Repository"
+            "Resources", "Repository"
 
         ], 
         "Description": "Repository of training materials for organizers", 
@@ -89,7 +222,7 @@
         {
         "Title": "The Activist Handbook", 
         "Tags": [
-            "Resource Repository"
+            "Resources", "Repository"
         ], 
         "Description": ["to take it from their words -- \"We write guides for activists. Learn how to become an activist, plan a political campaign strategy, and start a grassroots movement - all while not burning out.\"\n", 
 ],
