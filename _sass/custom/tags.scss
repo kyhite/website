@@ -67,6 +67,7 @@ body {
     $font-weight: normal !default;
    font-weight:$font-weight;
    height:100vh;
+   margin:0px;
    
    
    
@@ -88,13 +89,23 @@ toolBar {
 
     width:100%;
     display:flex;
+    // margin:0px;
 
     background-color: var(--toolBar-background-color);
     
     // color:var(--toolBar-background-color);
     .toolbar-text {
     color:var(--toolbar-text-color);
+    font-weight:bold;
     padding:2em;
+    padding-right:0px;
+}
+#theme-selector {
+background-color: var(--toolbar-text-color);
+color:var(--toolBar-background-color);
+font-weight:bold;
+padding:0.5em;
+border-radius:25px;
 }
 }
 
