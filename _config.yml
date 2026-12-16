@@ -47,9 +47,14 @@ header_pages:
   - Home.html
   - Resume.html
   - Art.html
+  - About.html
   - Resources.html
+
   # - Inspo.html
   
+jekyll_analytics:
+  GoogleAnalytics:          # Add, if you want to track with Google Analytics
+    id: GTM-WHC4KFVP          # Required - replace with your tracking id
   
 # sass:
   # sass_dir: _sass
