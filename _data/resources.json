@@ -16,7 +16,16 @@
         "Link": ""
     },
 
-    "data": [{
+    "data": [
+        {
+        "Title": "DMO Campaign Starter Kit", 
+        "Tags": [
+            "Resources"
+        ], 
+        "Description": ["<p> Running for Office? Start here</p>"],
+        "Link": "https://docs.google.com/document/d/11ed7-aUI4SXkOSkj3LVp73iqMJYPpKfjPvIyN3oEO3Y/edit?tab=t.0"
+    },
+        {
         "Title": "Balls and Strikes", 
         "Tags": [
             "Legal"
