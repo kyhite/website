@@ -3,7 +3,8 @@
 
 @mixin purple-theme {
     @include defaults.default-settings();
-
+    --resource-table-background-color:white;
+    // #ffe8f2;
     --resource-table-outer-border: 2px solid #290743;
     --resource-table-inner-border: 1px solid #290743;
     --resourceTable-rowsEven-background: #ffe8f2;
@@ -52,7 +53,7 @@
 
     --resume-content-color: #590e70;
     --toolbar-text-color: #d5b5df;
-    --toolBar-background-color: #440a5e;
+    --toolBar-background-color: #2f0d3d;
     
 
 
