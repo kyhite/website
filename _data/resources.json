@@ -18,6 +18,64 @@
 
     "data": [
         {
+        "Title": "FreeSurfer", 
+        "Tags": [
+"Academia", "Open Source", "Software"
+        ], 
+        "Description": ["<p>An open source neuroimaging toolkit for processing, analyzing, and visualizing human brain MR images.</p>"],
+        "Link": "https://surfer.nmr.mgh.harvard.edu/"
+    },
+        {
+        "Title": "Semantic Scholar", 
+        "Tags": [
+"Academia"
+        ], 
+        "Description": ["<p> Find papers, usually in the social sciences</p>", 
+    "<p> If the paper is open access, it will usually provide a link to a PDF</p>"],
+        "Link": "https://www.semanticscholar.org/"
+    },
+        {
+        "Title": "FORRT", 
+        "Tags": [
+            "Academia"
+
+        ], 
+        "Description": ["<p> One stop shop for resources to end the replication crisis. Find Replication studies, plan your own , your submit one you have already done.</p>"],
+        "Link": "https://forrt.org/replication-hub/"
+    },
+        {
+        "Title": "Inciteful", 
+        "Tags": [
+"Academia", "Open Source"
+        ], 
+        "Description": ["<p>Give it a paper & find papers that share the same citations.</p>"],
+        "Link": "https://inciteful.xyz/"
+    },
+        {
+        "Title": "arXiv", 
+        "Tags": [
+"Academia", "Open Source"
+        ], 
+        "Description": ["<p> Open Access academic papers, with a bias toward things that require math </p>"],
+        "Link": "https://arxiv.org"
+    },
+        {
+        "Title": "Zotero", 
+        "Tags": [
+            "Academia", "Open Source" , "Software"
+        ], 
+        "Description": ["<p>Software for reading , annotating, and  organizing academic papers, and exporting bibliographies and in text citations</p>"],
+        "Link": "https://www.zotero.org/"
+    },
+        {
+        "Title": "See how folks in the national US house and senate", 
+        "Tags": [
+"Google Sheets", "Legislation Tracking"
+        ], 
+        "Description": [],
+        "Link": "https://docs.google.com/spreadsheets/d/1gPBdBrqVCbtuy7f1bjOdCDUzEv5RqbbU1yYAr3KoHYE/edit?gid=686052829#gid=686052829"
+    },
+        {
         "Title": "Nonprofit/Campaign Job Boards & Listservs", 
         "Tags": [
             "Google Sheets", "Job Board"
