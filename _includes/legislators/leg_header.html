@@ -1,0 +1,52 @@
+{% assign legislators = site.data.legislation.legislators[include.session][include.chamber] | sort %}
+{% assign primary_headings = "yes,no,not voting" | split: "," %}
+
+<thead>
+    <tr>
+				<!-- <th rowspan="2" width="15%">Name</th> -->
+        <td></td>
+        <td colspan="3">Votes Counts (total)</td>
+        {% for col in legislators %}
+        
+
+            <td rowspan="2">
+                <p class="leg-name">
+                    {{col[0]}}
+                </p>
+                <p class="leg-party">
+                    {% capture current_party %}
+                {{col[1].Party}}
+                {% endcapture %}
+
+                {% if current_party contains "Republican" %}
+                    R
+                {% elsif current_party contains "Democrat" %}
+                    D
+                {% endif %}
+                </p>
+                
+            </td>
+            
+        {% endfor %}
+			</tr>
+    <tr>
+        <td class="sticky-column" rowspan="2">Vote Info</td>
+        {% for heading in primary_headings %}
+            <th>{{heading}}</th>
+
+        {% endfor %}
+
+        <!-- {% for col in legislators %} -->
+        
+
+            <!-- <td class="name-cell"> -->
+                <!-- {{col[0]}} -->
+                <!-- {{col[1].Party}} -->
+            <!-- </td> -->
+            
+        <!-- {% endfor %} -->
+        
+    </tr>
+
+   
+</thead>

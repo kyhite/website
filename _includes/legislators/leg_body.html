@@ -1,0 +1,48 @@
+{% assign legislators = site.data.legislation.legislators[include.session][include.chamber] | sort %}
+{% assign primary_headings = "bill_identifier,yes,no,not voting" | split: "," %}
+
+
+
+{% assign votes = site.data.legislation.votes[include.session][include.chamber] %}
+
+
+{% for vote in votes %}
+<tr>
+    <td class="sticky-column row-index">
+        <p class="vote-url">
+            {% assign votearr = vote.sources | join:"" | split:"/" %}
+            Vote <a  href="{{vote.sources}}">
+                    {{votearr.last}}
+                     <!-- {% for v in votenum %}
+                     <p>{{v}}</p>
+
+                     {% endfor %} -->
+
+                <!-- {{vote.bill_identifier}} -->
+            </a>
+        </p>
+        <p class="vote-title">
+            {{vote.bill.identifier}}: {{vote.bill.title}}.
+            
+        </p>
+        <p class="vote-title">
+            <a href="{{vote.bill.url}}">Link</a>
+        </p>
+        
+        
+        </td>
+    <td>{{vote.counts["yes"]}}</td>
+    <td>{{vote.counts["no"]}}</td>
+    <td>{{vote.counts["not voting"]}}</td>
+    {% for l in legislators %}
+        {% assign current_leg = l[0] | lstrip %}
+        {% assign v = vote.votes[current_leg] %}
+ 
+        <td class="vote-response vote-response-{{v}}">{{v}}</td>
+
+    {% endfor %}
+
+
+</tr>
+
+{% endfor %}

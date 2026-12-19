@@ -1,0 +1,299 @@
+{
+    "ALLEN": {
+        "Party": "Republican"
+    },
+    "ANDERSON": {
+        "Party": "Democrat"
+    },
+    "ANDRACA": {
+        "Party": "Democrat"
+    },
+    "ARMSTRONG": {
+        "Party": "Republican"
+    },
+    "AUGUST": {
+        "Party": "Republican"
+    },
+    "BARE": {
+        "Party": "Democrat"
+    },
+    "BEHNKE": {
+        "Party": "Republican"
+    },
+    "BILLINGS": {
+        "Party": "Democrat"
+    },
+    "BORN": {
+        "Party": "Republican"
+    },
+    "BRILL": {
+        "Party": "Republican"
+    },
+    "BROOKS": {
+        "Party": "Republican"
+    },
+    "BROWN": {
+        "Party": "Democrat"
+    },
+    "CALLAHAN": {
+        "Party": "Republican"
+    },
+    "CLANCY": {
+        "Party": "Democrat"
+    },
+    "CRUZ": {
+        "Party": "Democrat"
+    },
+    "DALLMAN": {
+        "Party": "Republican"
+    },
+    "DESANTO": {
+        "Party": "Democrat"
+    },
+    "DESMIDT": {
+        "Party": "Democrat"
+    },
+    "DITTRICH": {
+        "Party": "Republican"
+    },
+    "DONOVAN": {
+        "Party": "Republican"
+    },
+    "DOYLE": {
+        "Party": "Democrat"
+    },
+    "DUCHOW": {
+        "Party": "Republican"
+    },
+    "EMERSON": {
+        "Party": "Democrat"
+    },
+    "FITZGERALD": {
+        "Party": "Democrat"
+    },
+    "FRANKLIN": {
+        "Party": "Republican"
+    },
+    "GOEBEN": {
+        "Party": "Republican"
+    },
+    "GOODWIN": {
+        "Party": "Democrat"
+    },
+    "GREEN": {
+        "Party": "Republican"
+    },
+    "GUNDRUM": {
+        "Party": "Republican"
+    },
+    "GUSTAFSON": {
+        "Party": "Republican"
+    },
+    "HAYWOOD": {
+        "Party": "Democrat"
+    },
+    "HURD": {
+        "Party": "Republican"
+    },
+    "HYSELL": {
+        "Party": "Democrat"
+    },
+    "JACOBSON,B": {
+        "Party": "Republican"
+    },
+    "JACOBSON,J": {
+        "Party": "Democrat"
+    },
+    "JOERS": {
+        "Party": "Democrat"
+    },
+    "JOHNSON": {
+        "Party": "Democrat"
+    },
+    "KAUFERT": {
+        "Party": "Republican"
+    },
+    "KIRSCH": {
+        "Party": "Democrat"
+    },
+    "KITCHENS": {
+        "Party": "Republican"
+    },
+    "KNODL": {
+        "Party": "Republican"
+    },
+    "KREIBICH": {
+        "Party": "Republican"
+    },
+    "KRUG": {
+        "Party": "Republican"
+    },
+    "KURTZ": {
+        "Party": "Republican"
+    },
+    "MADISON": {
+        "Party": "Democrat"
+    },
+    "MAXEY": {
+        "Party": "Republican"
+    },
+    "MAYADEV": {
+        "Party": "Democrat"
+    },
+    "MCCARVILLE": {
+        "Party": "Democrat"
+    },
+    "MCGUIRE": {
+        "Party": "Democrat"
+    },
+    "MELOTIK": {
+        "Party": "Republican"
+    },
+    "MIRESSE": {
+        "Party": "Democrat"
+    },
+    "MOORE-OMOKUNDE": {
+        "Party": "Democrat"
+    },
+    "MOSES": {
+        "Party": "Republican"
+    },
+    "MURPHY": {
+        "Party": "Republican"
+    },
+    "MURSAU": {
+        "Party": "Republican"
+    },
+    "NEDWESKI": {
+        "Party": "Republican"
+    },
+    "NEUBAUER": {
+        "Party": "Democrat"
+    },
+    "NEYLON": {
+        "Party": "Republican"
+    },
+    "NOVAK": {
+        "Party": "Republican"
+    },
+    "O'CONNOR": {
+        "Party": "Republican"
+    },
+    "ORTIZ-VELEZ": {
+        "Party": "Democrat"
+    },
+    "PALMERI": {
+        "Party": "Democrat"
+    },
+    "PENTERMAN": {
+        "Party": "Republican"
+    },
+    "PHELPS": {
+        "Party": "Democrat"
+    },
+    "PIWOWARCZYK": {
+        "Party": "Republican"
+    },
+    "PRONSCHINSKE": {
+        "Party": "Republican"
+    },
+    "RIVERA-WAGNER": {
+        "Party": "Democrat"
+    },
+    "RODRIGUEZ": {
+        "Party": "Republican"
+    },
+    "ROE": {
+        "Party": "Democrat"
+    },
+    "SHEEHAN": {
+        "Party": "Democrat"
+    },
+    "SINICKI": {
+        "Party": "Democrat"
+    },
+    "SNODGRASS": {
+        "Party": "Democrat"
+    },
+    "SNYDER": {
+        "Party": "Republican"
+    },
+    "SORTWELL": {
+        "Party": "Republican"
+    },
+    "SPAUDE": {
+        "Party": "Democrat"
+    },
+    "SPIROS": {
+        "Party": "Republican"
+    },
+    "STEFFEN": {
+        "Party": "Republican"
+    },
+    "STROUD": {
+        "Party": "Democrat"
+    },
+    "STUBBS": {
+        "Party": "Democrat"
+    },
+    "SUBECK": {
+        "Party": "Democrat"
+    },
+    "SUMMERFIELD": {
+        "Party": "Republican"
+    },
+    "SWEARINGEN": {
+        "Party": "Republican"
+    },
+    "TAYLOR": {
+        "Party": "Democrat"
+    },
+    "TENORIO": {
+        "Party": "Democrat"
+    },
+    "TITTL": {
+        "Party": "Republican"
+    },
+    "TRANEL": {
+        "Party": "Republican"
+    },
+    "TUCKER": {
+        "Party": "Republican"
+    },
+    "TUSLER": {
+        "Party": "Republican"
+    },
+    "UDELL": {
+        "Party": "Democrat"
+    },
+    "VANDERMEER": {
+        "Party": "Republican"
+    },
+    "VINING": {
+        "Party": "Democrat"
+    },
+    "WICHGERS": {
+        "Party": "Republican"
+    },
+    "WITTKE": {
+        "Party": "Republican"
+    },
+    "SPEAKER": {
+        "Party": "Republican"
+    },
+    "ARNEY": {
+        "Party": "Democrat"
+    },
+    "HONG": {
+        "Party": "Democrat"
+    },
+    "PETERSEN": {
+        "Party": "Republican"
+    },
+    "PRADO": {
+        "Party": "Democrat"
+    },
+    "ZIMMERMAN": {
+        "Party": "Republican"
+    }
+}

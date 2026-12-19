@@ -1,0 +1,68 @@
+@mixin sticky-table-row() {
+    position: sticky;
+  top: 0;
+  background-color: #ffffff; /* Prevents table body text from showing through */
+  z-index: 2; /* Keeps the header above scrolling content */
+}
+
+@mixin sticky-table-column() {
+    position: sticky;
+    
+    background:#ddd;
+    
+  }
+
+.sticky-column {
+    @include sticky-table-column;
+    left: 0;
+}
+
+.sticky-column-2 {
+    @include sticky-table-column;
+    left: 50;
+}
+
+
+
+ #leg-table-results {
+    //  border-color: black;
+    width:100%;
+    // padding: 0px;
+    // border: var(--resource-table-outer-border);
+    th {
+        border: var(--resource-table-outer-border);
+    }
+
+    
+    td {
+        border: var(--resource-table-inner-border);
+        // padding: 1em;
+//         &:nth-child(-n) {
+//         @include sticky-table-column;
+//   }
+    }
+
+    thead {
+        // @include sticky-table-row;
+
+        // @include table-sticky-row();
+        
+        
+
+    }
+    
+    background-color: white;
+    color:black;
+
+
+       
+
+    
+}
+// .scrollabletable {
+//      overflow-y: scroll;
+// overflow-x: scroll;
+// height: 100vh;
+
+
+// }
