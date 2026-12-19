@@ -13,16 +13,10 @@
             {% assign votearr = vote.sources | join:"" | split:"/" %}
             Vote <a  href="{{vote.sources}}">
                     {{votearr.last}}
-                     <!-- {% for v in votenum %}
-                     <p>{{v}}</p>
-
-                     {% endfor %} -->
-
-                <!-- {{vote.bill_identifier}} -->
             </a>
         </p>
         <p class="vote-title">
-            {{vote.bill.identifier}}: {{vote.bill.title}}.
+            {{vote.bill.identifier}}: {{vote.bill.title}}
             
         </p>
         <p class="vote-title">
@@ -31,9 +25,9 @@
         
         
         </td>
-    <td>{{vote.counts["yes"]}}</td>
-    <td>{{vote.counts["no"]}}</td>
-    <td>{{vote.counts["not voting"]}}</td>
+
+    <td>{{ vote.start_date | date_to_string: "ordinal", "US" }}</td>
+    {% include legislators/vote_count_values.html %}
     {% for l in legislators %}
         {% assign current_leg = l[0] | lstrip %}
         {% assign v = vote.votes[current_leg] %}

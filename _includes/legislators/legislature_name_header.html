@@ -1,0 +1,10 @@
+{% assign rowspan = include.rowspan | default: 1 %} 
+{% assign legislator_length = site.data.legislation.legislators[include.session][include.chamber] %}
+
+<th rowspan="{{rowspan}}" colspan="{{legislator_length | size }}">Legislators</th>
+ 
+
+  <!-- {% for l in legislator_length %} -->
+  <!-- <th></th> -->
+
+  <!-- {% endfor %} -->

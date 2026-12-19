@@ -1,10 +1,12 @@
-{% assign session_var = "2025" %}
-{% assign chamber_var = "lower" %}
+{% assign session_var = page.session %}
+{% assign chamber_var = page.chamber %}
 
+<div id="table-results-container" class="scrollabletable" >
 
+   
 
 <table id="leg-table-results">
-   <colgroup span="2"></colgroup>
+
 
       {% include legislators/leg_header.html session=session_var chamber=chamber_var %}
    <tbody>
@@ -14,3 +16,7 @@
    
 
 </table>
+
+<div class="page-end"></div>
+</div>
+ {% include legislators/legscript.html session=session_var chamber=chamber_var %}

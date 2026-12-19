@@ -42,9 +42,16 @@ function loadEvent(){
         // console.log("options length == ", document.getElementById("theme-selector").options.length);
 
     } else {
-        let selector = document.getElementById("theme-selector");
+        try {
+            let selector = document.getElementById("theme-selector");
         // console.log("selector.value == ", selector.value) ;
         changeTheme(selector.value);
+            
+        } catch (error) {
+            console.info("scripts.js:51 - selector is not initialized yet");
+            
+        }
+        
     }
 
 }

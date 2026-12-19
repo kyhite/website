@@ -1,0 +1,21 @@
+{% assign legislators = site.data.legislation.legislators[include.session][include.chamber] | sort %}
+{% assign rowspan = include.rowspan | default: 1 %} 
+{% for col in legislators %}
+        
+
+    <th class="legislator-party" rowspan="{{rowspan}}">
+
+            {% capture current_party %}
+        {{col[1].Party}}
+        {% endcapture %}
+
+        {% if current_party contains "Republican" %}
+            R
+        {% elsif current_party contains "Democrat" %}
+            D
+        {% endif %}
+
+        
+    </th>
+    
+{% endfor %}

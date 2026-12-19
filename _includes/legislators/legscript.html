@@ -1,0 +1,28 @@
+<script>
+   
+function initDataTable() {
+   new DataTable('#leg-table-results', {
+      pageLength: 10,
+      layout: {
+        topStart: 'searchBuilder',
+      //   topEnd: 'paging'
+      }
+
+
+   //  columnDefs: [
+	// 	{
+	// 		targets: -1,
+	// 		visible: false
+	// 	}
+	// ]
+   ,titleRow: 1
+   // searchBuilder: {
+	// 	depthLimit: 2
+	// }
+   });
+}
+
+initDataTable();
+
+
+</script>

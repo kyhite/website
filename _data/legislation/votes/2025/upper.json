@@ -55,7 +55,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0038"
         ],
         "extras": {},
-        "dedupe_key": "sv0038-SB94"
+        "dedupe_key": "sv0038-SB94",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "SHALL THE DECISION OF THE CHAIR STAND",
@@ -113,7 +125,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0021"
         ],
         "extras": {},
-        "dedupe_key": "sv0021-SB56"
+        "dedupe_key": "sv0021-SB56",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -171,7 +195,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0104"
         ],
         "extras": {},
-        "dedupe_key": "sv0104-SB376"
+        "dedupe_key": "sv0104-SB376",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -229,7 +265,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0019"
         ],
         "extras": {},
-        "dedupe_key": "sv0019-SB33"
+        "dedupe_key": "sv0019-SB33",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -287,7 +335,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0110"
         ],
         "extras": {},
-        "dedupe_key": "sv0110-SB529"
+        "dedupe_key": "sv0110-SB529",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -345,7 +405,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0088"
         ],
         "extras": {},
-        "dedupe_key": "sv0088-AB5"
+        "dedupe_key": "sv0088-AB5",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -403,7 +475,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0048"
         ],
         "extras": {},
-        "dedupe_key": "sv0048-SB111"
+        "dedupe_key": "sv0048-SB111",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -461,7 +545,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0086"
         ],
         "extras": {},
-        "dedupe_key": "sv0086-AB2"
+        "dedupe_key": "sv0086-AB2",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -519,7 +615,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0017"
         ],
         "extras": {},
-        "dedupe_key": "sv0017-SB66"
+        "dedupe_key": "sv0017-SB66",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -577,7 +685,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0055"
         ],
         "extras": {},
-        "dedupe_key": "sv0055-AB269"
+        "dedupe_key": "sv0055-AB269",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -635,7 +755,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0109"
         ],
         "extras": {},
-        "dedupe_key": "sv0109-SB498"
+        "dedupe_key": "sv0109-SB498",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -693,7 +825,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0005"
         ],
         "extras": {},
-        "dedupe_key": "sv0005-SB4"
+        "dedupe_key": "sv0005-SB4",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -751,7 +895,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0054"
         ],
         "extras": {},
-        "dedupe_key": "sv0054-SB232"
+        "dedupe_key": "sv0054-SB232",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -809,7 +965,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0062"
         ],
         "extras": {},
-        "dedupe_key": "sv0062-AB87"
+        "dedupe_key": "sv0062-AB87",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -867,7 +1035,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0028"
         ],
         "extras": {},
-        "dedupe_key": "sv0028-AB73"
+        "dedupe_key": "sv0028-AB73",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -925,7 +1105,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0115"
         ],
         "extras": {},
-        "dedupe_key": "sv0115-AB89"
+        "dedupe_key": "sv0115-AB89",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -983,7 +1175,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0114"
         ],
         "extras": {},
-        "dedupe_key": "sv0114-SB439"
+        "dedupe_key": "sv0114-SB439",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -1041,7 +1245,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0006"
         ],
         "extras": {},
-        "dedupe_key": "sv0006-SB5"
+        "dedupe_key": "sv0006-SB5",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -1099,7 +1315,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0094"
         ],
         "extras": {},
-        "dedupe_key": "sv0094-AB168"
+        "dedupe_key": "sv0094-AB168",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -1157,7 +1385,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0008"
         ],
         "extras": {},
-        "dedupe_key": "sv0008-AB94"
+        "dedupe_key": "sv0008-AB94",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "SHALL THE DECISION OF THE CHAIR STAND",
@@ -1215,7 +1455,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0096"
         ],
         "extras": {},
-        "dedupe_key": "sv0096-SJR88"
+        "dedupe_key": "sv0096-SJR88",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -1273,7 +1525,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0095"
         ],
         "extras": {},
-        "dedupe_key": "sv0095-AB169"
+        "dedupe_key": "sv0095-AB169",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -1331,7 +1595,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0120"
         ],
         "extras": {},
-        "dedupe_key": "sv0120-AB308"
+        "dedupe_key": "sv0120-AB308",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -1389,7 +1665,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0108"
         ],
         "extras": {},
-        "dedupe_key": "sv0108-SB482"
+        "dedupe_key": "sv0108-SB482",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -1447,7 +1735,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0009"
         ],
         "extras": {},
-        "dedupe_key": "sv0009-AB95"
+        "dedupe_key": "sv0009-AB95",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -1505,7 +1805,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0003"
         ],
         "extras": {},
-        "dedupe_key": "sv0003-SJR2"
+        "dedupe_key": "sv0003-SJR2",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -1563,7 +1875,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0119"
         ],
         "extras": {},
-        "dedupe_key": "sv0119-AB280"
+        "dedupe_key": "sv0119-AB280",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -1621,7 +1945,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0111"
         ],
         "extras": {},
-        "dedupe_key": "sv0111-SB532"
+        "dedupe_key": "sv0111-SB532",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -1679,7 +2015,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0085"
         ],
         "extras": {},
-        "dedupe_key": "sv0085-SB337"
+        "dedupe_key": "sv0085-SB337",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -1737,7 +2085,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0117"
         ],
         "extras": {},
-        "dedupe_key": "sv0117-AB211"
+        "dedupe_key": "sv0117-AB211",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "ADOPTION",
@@ -1795,7 +2155,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0001"
         ],
         "extras": {},
-        "dedupe_key": "sv0001-SR1"
+        "dedupe_key": "sv0001-SR1",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -1853,7 +2225,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0100"
         ],
         "extras": {},
-        "dedupe_key": "sv0100-SB16"
+        "dedupe_key": "sv0100-SB16",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -1911,7 +2295,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0112"
         ],
         "extras": {},
-        "dedupe_key": "sv0112-SB533"
+        "dedupe_key": "sv0112-SB533",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "SHALL THE DECISION OF THE CHAIR STAND",
@@ -1969,7 +2365,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0118"
         ],
         "extras": {},
-        "dedupe_key": "sv0118-AB265"
+        "dedupe_key": "sv0118-AB265",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2027,7 +2435,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0025"
         ],
         "extras": {},
-        "dedupe_key": "sv0025-SB125"
+        "dedupe_key": "sv0025-SB125",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2085,7 +2505,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0053"
         ],
         "extras": {},
-        "dedupe_key": "sv0053-SB184"
+        "dedupe_key": "sv0053-SB184",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2143,7 +2575,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0105"
         ],
         "extras": {},
-        "dedupe_key": "sv0105-SB389"
+        "dedupe_key": "sv0105-SB389",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2201,7 +2645,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0026"
         ],
         "extras": {},
-        "dedupe_key": "sv0026-SB146"
+        "dedupe_key": "sv0026-SB146",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2259,7 +2715,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0049"
         ],
         "extras": {},
-        "dedupe_key": "sv0049-SB179"
+        "dedupe_key": "sv0049-SB179",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -2317,7 +2785,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0011"
         ],
         "extras": {},
-        "dedupe_key": "sv0011-AB1"
+        "dedupe_key": "sv0011-AB1",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -2375,7 +2855,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0122"
         ],
         "extras": {},
-        "dedupe_key": "sv0122-AB450"
+        "dedupe_key": "sv0122-AB450",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2433,7 +2925,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0023"
         ],
         "extras": {},
-        "dedupe_key": "sv0023-SB96"
+        "dedupe_key": "sv0023-SB96",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2491,7 +2995,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0107"
         ],
         "extras": {},
-        "dedupe_key": "sv0107-SB432"
+        "dedupe_key": "sv0107-SB432",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2549,7 +3065,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0083"
         ],
         "extras": {},
-        "dedupe_key": "sv0083-SB264"
+        "dedupe_key": "sv0083-SB264",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -2607,7 +3135,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0092"
         ],
         "extras": {},
-        "dedupe_key": "sv0092-AB146"
+        "dedupe_key": "sv0092-AB146",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -2665,7 +3205,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0061"
         ],
         "extras": {},
-        "dedupe_key": "sv0061-AB85"
+        "dedupe_key": "sv0061-AB85",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -2723,7 +3275,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0063"
         ],
         "extras": {},
-        "dedupe_key": "sv0063-AB140"
+        "dedupe_key": "sv0063-AB140",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2781,7 +3345,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0103"
         ],
         "extras": {},
-        "dedupe_key": "sv0103-SB291"
+        "dedupe_key": "sv0103-SB291",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -2839,7 +3415,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0091"
         ],
         "extras": {},
-        "dedupe_key": "sv0091-AB39"
+        "dedupe_key": "sv0091-AB39",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -2897,7 +3485,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0056"
         ],
         "extras": {},
-        "dedupe_key": "sv0056-SB278"
+        "dedupe_key": "sv0056-SB278",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -2955,7 +3555,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0116"
         ],
         "extras": {},
-        "dedupe_key": "sv0116-AB165"
+        "dedupe_key": "sv0116-AB165",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -3013,7 +3625,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0093"
         ],
         "extras": {},
-        "dedupe_key": "sv0093-AB162"
+        "dedupe_key": "sv0093-AB162",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "ADOPTION",
@@ -3071,7 +3695,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0029"
         ],
         "extras": {},
-        "dedupe_key": "sv0029-SJR48"
+        "dedupe_key": "sv0029-SJR48",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "CONCURRENCE",
@@ -3129,7 +3765,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0010"
         ],
         "extras": {},
-        "dedupe_key": "sv0010-AB96"
+        "dedupe_key": "sv0010-AB96",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3187,7 +3835,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0057"
         ],
         "extras": {},
-        "dedupe_key": "sv0057-SB279"
+        "dedupe_key": "sv0057-SB279",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "ADOPTION",
@@ -3245,7 +3905,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0031"
         ],
         "extras": {},
-        "dedupe_key": "sv0031-SR5"
+        "dedupe_key": "sv0031-SR5",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3303,7 +3975,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0041"
         ],
         "extras": {},
-        "dedupe_key": "sv0041-SB106"
+        "dedupe_key": "sv0041-SB106",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3361,7 +4045,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0018"
         ],
         "extras": {},
-        "dedupe_key": "sv0018-SB76"
+        "dedupe_key": "sv0018-SB76",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3419,7 +4115,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0113"
         ],
         "extras": {},
-        "dedupe_key": "sv0113-SB553"
+        "dedupe_key": "sv0113-SB553",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3477,7 +4185,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0044"
         ],
         "extras": {},
-        "dedupe_key": "sv0044-SB108"
+        "dedupe_key": "sv0044-SB108",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3535,7 +4255,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0007"
         ],
         "extras": {},
-        "dedupe_key": "sv0007-SB25"
+        "dedupe_key": "sv0007-SB25",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "ADOPTION",
@@ -3593,7 +4325,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0002"
         ],
         "extras": {},
-        "dedupe_key": "sv0002-SJR1"
+        "dedupe_key": "sv0002-SJR1",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3651,7 +4395,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0106"
         ],
         "extras": {},
-        "dedupe_key": "sv0106-SB394"
+        "dedupe_key": "sv0106-SB394",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "ADOPTION",
@@ -3709,7 +4465,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0013"
         ],
         "extras": {},
-        "dedupe_key": "sv0013-SR3"
+        "dedupe_key": "sv0013-SR3",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3767,7 +4535,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0014"
         ],
         "extras": {},
-        "dedupe_key": "sv0014-SB23"
+        "dedupe_key": "sv0014-SB23",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "ADOPTION",
@@ -3825,7 +4605,19 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0012"
         ],
         "extras": {},
-        "dedupe_key": "sv0012-SJR7"
+        "dedupe_key": "sv0012-SJR7",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     },
     {
         "motion_text": "PASSAGE",
@@ -3883,6 +4675,18 @@
             "https://docs.legis.wisconsin.gov/document/votes/2025/sv0015"
         ],
         "extras": {},
-        "dedupe_key": "sv0015-SB24"
+        "dedupe_key": "sv0015-SB24",
+        "counts_by_party": {
+            "Democrat": {
+                "yes": 0,
+                "no": 14,
+                "not voting": 1
+            },
+            "Republican": {
+                "yes": 18,
+                "no": 0,
+                "not voting": 0
+            }
+        }
     }
 ]
