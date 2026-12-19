@@ -119,14 +119,14 @@
         "dedupe_key": "av0048-AJR50",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 42,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 52,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -254,13 +254,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 51,
+                "no": 3,
+                "not voting": 0
             }
         }
     },
@@ -389,13 +389,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 52,
+                "no": 2,
+                "not voting": 0
             }
         }
     },
@@ -524,13 +524,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -658,13 +658,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -788,14 +788,14 @@
         "dedupe_key": "av0097-AB453",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 2,
+                "no": 38,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 53,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -924,13 +924,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 53,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -1052,14 +1052,14 @@
         "dedupe_key": "av0049-AB269",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 4,
+                "no": 36,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 52,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -1186,14 +1186,14 @@
         "dedupe_key": "av0045-AB43",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 43,
+                "no": 10,
+                "not voting": 0
             }
         }
     },
@@ -1320,14 +1320,14 @@
         "dedupe_key": "av0019-AB75",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -1453,14 +1453,14 @@
         "dedupe_key": "av0050-AB17",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 52,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -1588,13 +1588,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -1720,13 +1720,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -1853,14 +1853,14 @@
         "dedupe_key": "av0023-AB89",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 18,
+                "no": 26,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -1987,14 +1987,14 @@
         "dedupe_key": "av0115-AB385",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -2122,14 +2122,14 @@
         "dedupe_key": "av0001-AR1",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -2255,13 +2255,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -2386,14 +2386,14 @@
         "dedupe_key": "av0039-AB166",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 3,
+                "no": 39,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -2517,14 +2517,14 @@
         "dedupe_key": "av0027-AB94",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 43,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -2650,13 +2650,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -2782,14 +2782,14 @@
         "dedupe_key": "av0107-SJR88",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -2913,13 +2913,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 50,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3043,13 +3043,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 50,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3175,13 +3175,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3307,13 +3307,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3434,14 +3434,14 @@
         "dedupe_key": "av0034-AB105",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 20,
+                "no": 22,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 49,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3567,13 +3567,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3701,14 +3701,14 @@
         "dedupe_key": "av0117-AB592",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 14,
+                "no": 30,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3832,13 +3832,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 50,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -3966,13 +3966,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -4096,14 +4096,14 @@
         "dedupe_key": "av0028-AB95",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 43,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -4231,13 +4231,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 53,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -4367,13 +4367,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 45,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -4499,14 +4499,14 @@
         "dedupe_key": "av0093-AB280",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 38,
+                "no": 4,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -4633,14 +4633,14 @@
         "dedupe_key": "av0109-SB10",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -4764,14 +4764,14 @@
         "dedupe_key": "av0090-AB211",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 7,
+                "no": 37,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 50,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -4899,13 +4899,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -5032,14 +5032,14 @@
         "dedupe_key": "av0108-SB11",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 10,
+                "no": 33,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -5166,14 +5166,14 @@
         "dedupe_key": "av0124-AB616",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 34,
+                "no": 9,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -5301,14 +5301,14 @@
         "dedupe_key": "av0084-SB45",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 7,
+                "no": 38,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 52,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -5434,14 +5434,14 @@
         "dedupe_key": "av0101-SB309",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -5567,14 +5567,14 @@
         "dedupe_key": "av0105-SB182",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 37,
+                "no": 6,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -5699,14 +5699,14 @@
         "dedupe_key": "av0095-AB451",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 35,
+                "no": 6,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 53,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -5833,13 +5833,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -5968,13 +5968,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -6102,13 +6102,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -6234,13 +6234,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 41,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -6368,14 +6368,14 @@
         "dedupe_key": "av0116-AB582",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -6502,14 +6502,14 @@
         "dedupe_key": "av0047-AB140",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 39,
+                "no": 5,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 52,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -6636,14 +6636,14 @@
         "dedupe_key": "av0135-AB375",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 43,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -6770,14 +6770,14 @@
         "dedupe_key": "av0112-AB185",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 43,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -6902,14 +6902,14 @@
         "dedupe_key": "av0092-AB388",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -7036,14 +7036,14 @@
         "dedupe_key": "av0044-AB23",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 52,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -7168,13 +7168,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -7301,14 +7301,14 @@
         "dedupe_key": "av0051-AB63",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 45,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 54
+                "yes": 51,
+                "no": 1,
+                "not voting": 0
             }
         }
     },
@@ -7436,14 +7436,14 @@
         "dedupe_key": "av0120-AB597",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -7567,14 +7567,14 @@
         "dedupe_key": "av0030-AB100",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 50,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -7700,13 +7700,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -7834,14 +7834,14 @@
         "dedupe_key": "av0002-AR2",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 30,
+                "no": 14,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -7967,13 +7967,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -8099,13 +8099,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -8233,14 +8233,14 @@
         "dedupe_key": "av0119-AB596",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -8364,14 +8364,14 @@
         "dedupe_key": "av0029-AB96",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 43,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 51,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -8498,14 +8498,14 @@
         "dedupe_key": "av0046-AB137",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 40,
+                "no": 4,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -8633,13 +8633,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 44,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -8765,13 +8765,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 42,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -8899,13 +8899,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9031,14 +9031,14 @@
         "dedupe_key": "av0106-SB279",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 32,
+                "no": 11,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9166,13 +9166,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9299,13 +9299,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9433,13 +9433,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9567,14 +9567,14 @@
         "dedupe_key": "av0003-SJR1",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "yes": 1,
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9702,13 +9702,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9836,13 +9836,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -9970,13 +9970,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -10104,13 +10104,13 @@
         "counts_by_party": {
             "Democrat": {
                 "yes": 0,
-                "no": 0,
-                "not voting": 45
+                "no": 43,
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -10237,14 +10237,14 @@
         "dedupe_key": "av0113-AB240",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 43,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 54,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     },
@@ -10371,14 +10371,14 @@
         "dedupe_key": "av0043-SB24",
         "counts_by_party": {
             "Democrat": {
-                "yes": 0,
+                "yes": 44,
                 "no": 0,
-                "not voting": 45
+                "not voting": 0
             },
             "Republican": {
-                "yes": 0,
+                "yes": 53,
                 "no": 0,
-                "not voting": 54
+                "not voting": 0
             }
         }
     }
