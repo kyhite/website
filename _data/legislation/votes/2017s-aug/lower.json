@@ -1,0 +1,881 @@
+[
+    {
+        "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+        "people":{
+            "ocd-person\/06b28490-4fb0-43fe-9577-60bdb921164b":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Scott Allen",
+                "party":"Republican",
+                "district":82,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2441.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2872"
+            },
+            "ocd-person\/4fce2362-c755-42fd-81f6-585363f76883":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Jimmy Anderson",
+                "party":"Democratic",
+                "district":47,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2442.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b4554989-ede4-44a0-a541-c2aea2659d39":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Tyler August",
+                "party":"Republican",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2445.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2853"
+            },
+            "ocd-person\/3092ab11-6aa8-44af-a204-3719c6f0e4b5":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Joan Ballweg",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2409.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5e70f623-ae29-4013-ac58-b86c2616a9eb":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Peter Barca",
+                "party":"Democratic",
+                "district":64,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1858.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/ba320873-a76d-49e0-9a13-627adf6b8bf9":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Terese Berceau",
+                "party":"Democratic",
+                "district":77,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1538.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/6ce09502-b5ab-4529-b3ec-3e8cc2b80900":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Kathleen Bernier",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2089.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7da63875-0a3c-4b03-aaa8-fe48c718eb45":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Jill Billings",
+                "party":"Democratic",
+                "district":95,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2448.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2714"
+            },
+            "ocd-person\/b6559841-9e69-4435-8788-0d8bc087baed":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Mark Born",
+                "party":"Republican",
+                "district":37,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2449.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2855"
+            },
+            "ocd-person\/cfeca4af-e095-4589-8d5e-62acb8edca19":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"David Bowen",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2126.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/9f1155fd-1c79-4160-8ca2-97cce750f397":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Janel Brandtjen",
+                "party":"Republican",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2451.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d8956a67-d280-4219-853f-c21ec173f80a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Rob Brooks",
+                "party":"Republican",
+                "district":59,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2452.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2862"
+            },
+            "ocd-person\/8e411b48-027b-4cab-877d-e18de0f67fec":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Jonathan Brostoff",
+                "party":"Democratic",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2129.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7f5ef6aa-65d9-4f2b-bd93-27c2b928d08f":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"David Crowley",
+                "party":"Democratic",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1811.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/171aec6e-ba95-4244-9854-84cddf028d90":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Cindi Duchow",
+                "party":"Republican",
+                "district":97,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2463.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2876"
+            },
+            "ocd-person\/6821a69d-15a7-48ea-85d5-35b9e2d09ae0":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"James Edming",
+                "party":"Republican",
+                "district":87,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2464.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c67b7b29-0932-4667-bb92-63f46cdfaef0":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Mary Felzkowski",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2417.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2809"
+            },
+            "ocd-person\/4dfeb3fb-39b7-49a5-8323-b1c3f933c28d":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Jason Fields",
+                "party":"Democratic",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1805.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/9196bcd2-4e71-4f25-869e-41bac247f6a8":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"not voting",
+                "name":"Bob Gannon",
+                "party":"Republican",
+                "district":58,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1554.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7faa8a79-f7a0-40cc-aa14-84a21867344f":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Eric Genrich",
+                "party":"Democratic",
+                "district":90,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1555.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b09f91bf-8fbe-41a7-9492-4fdf5f1783e5":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"not voting",
+                "name":"Evan Goyke",
+                "party":"Democratic",
+                "district":18,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2466.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c8ad0d2f-0714-4c66-938b-57f679b67656":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Gary Hebl",
+                "party":"Democratic",
+                "district":46,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2143.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/57a316e3-b233-4460-abf5-193dd042291f":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Dianne Hesselbein",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2566.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2811"
+            },
+            "ocd-person\/cff602b2-b248-4777-8eed-1bf44489542c":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Gordon Hintz",
+                "party":"Democratic",
+                "district":54,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2145.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f49abc38-6a01-4f67-a41b-16319e044e14":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Cody Horlacher",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2146.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/49d245a5-ad19-46cf-9857-581573c0b99b":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Rob Hutton",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2560.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2812"
+            },
+            "ocd-person\/b0101cd0-ad49-466b-a46e-8bb8671cb709":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Andr\u00e9 Jacque",
+                "party":"Republican",
+                "district":1,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2419.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2813"
+            },
+            "ocd-person\/13728fa5-9484-4767-b642-8bf9adf80a8b":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"John Jagler",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2420.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2814"
+            },
+            "ocd-person\/9b4b5f8b-1510-4749-9a07-d5b9215ff2b4":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Adam Jarchow",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1565.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/cafea297-20c4-4973-b476-71dbd3bfd881":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Terry Katsma",
+                "party":"Republican",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2475.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/cc89b4a3-ab8b-47e6-98d3-a3ee3ba54438":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Samantha Kerkman",
+                "party":"Republican",
+                "district":61,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2151.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/33f0e35a-b364-49e5-acfe-130209f0fcd7":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Frederick Kessler",
+                "party":"Democratic",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1571.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e127b754-c756-4017-a414-83cff1bb30f5":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Joel Kitchens",
+                "party":"Republican",
+                "district":1,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2476.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2744"
+            },
+            "ocd-person\/c80e13c6-163d-48c2-a158-e749ecfa0af4":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"not voting",
+                "name":"Joel Kleefisch",
+                "party":"Republican",
+                "district":38,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1573.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/1152309b-c82f-4660-bd5d-3e16322f1200":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Dan Knodl",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2688.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2849"
+            },
+            "ocd-person\/8a63c51c-b1a6-4bbd-be81-5cbccdaa4e2a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Debra Kolste",
+                "party":"Democratic",
+                "district":44,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1838.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/770c11c3-e016-44f9-80c5-a00c902b0402":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Dale Kooyenga",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2102.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/df77afab-7b7e-44c5-92da-5ae5b865c02a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Jesse Kremer",
+                "party":"Republican",
+                "district":59,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1578.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/77257644-eb9a-447d-bcd8-f3e3de7e49e4":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Scott Krug",
+                "party":"Republican",
+                "district":72,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2478.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2745"
+            },
+            "ocd-person\/6d3bf8da-de9e-42d1-88fd-f9719ca9079e":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Mike Kuglitsch",
+                "party":"Republican",
+                "district":84,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2156.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/fb16d191-5c75-4ab2-b600-982c216a93b2":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Bob Kulp",
+                "party":"Republican",
+                "district":69,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1863.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5eeb46d0-315e-4883-b6b3-f2056f5bc900":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Amy Loudenbeck",
+                "party":"Republican",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2159.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b58e5901-e3b6-49e1-869c-2849757ff889":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Cory Mason",
+                "party":"Democratic",
+                "district":66,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1585.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/9591c8a5-98ec-42d5-9c3a-8d53cefce0de":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Nick Milroy",
+                "party":"Democratic",
+                "district":73,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2164.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/1e2717f2-3426-47b6-8e86-a63f0a507c81":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Dave Murphy",
+                "party":"Republican",
+                "district":56,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2488.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2756"
+            },
+            "ocd-person\/5254db79-a23b-4496-ad9b-cc0e7a9b7f3a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Jeff Mursau",
+                "party":"Republican",
+                "district":36,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2489.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2757"
+            },
+            "ocd-person\/a1466bcd-879f-43bd-962a-7f3f14f13b47":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Lee Nerison",
+                "party":"Republican",
+                "district":96,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1591.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/22d8a510-3b36-432a-9d3d-08efe7e74d5e":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Adam Neylon",
+                "party":"Republican",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2492.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2847"
+            },
+            "ocd-person\/c1e8d1c1-380d-4f59-893e-a18f77be21dd":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Todd Novak",
+                "party":"Republican",
+                "district":51,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2493.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2762"
+            },
+            "ocd-person\/9059e0b3-12f1-47ef-9f92-b001cdfb34f9":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"John Nygren",
+                "party":"Republican",
+                "district":89,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1883.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f4271f3a-606f-4cfa-b0b7-a5ce7fcc229a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Tod Ohnstad",
+                "party":"Democratic",
+                "district":65,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2494.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/ea940733-8f26-457a-8123-69e553532193":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Jim Ott",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1817.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/43c33bdc-3c41-47cc-8ffb-10a043ecdc93":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Kevin Petersen",
+                "party":"Republican",
+                "district":57,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2498.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2861"
+            },
+            "ocd-person\/bc4ea771-c3d7-40ee-84e0-f160ae541b2a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Warren Petryk",
+                "party":"Republican",
+                "district":93,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2499.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/ad0c7a18-f952-4ab3-9ce0-91e69ea19f4e":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Sondy Pope",
+                "party":"Democratic",
+                "district":80,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2178.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/0ea516ae-e0f5-4d3e-baee-124e0b00d70e":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Treig Pronschinske",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2502.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2851"
+            },
+            "ocd-person\/003644e8-cb82-45c6-b875-e52bc28424bb":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Romaine Quinn",
+                "party":"Republican",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2564.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2824"
+            },
+            "ocd-person\/1ef2eb8d-6538-41e1-8cb4-f83d87d10a77":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Daniel Riemer",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2504.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5e1693b6-c85f-4a65-af09-6f7d110f31b6":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Keith Ripp",
+                "party":"Republican",
+                "district":42,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1603.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/1dd290f4-6504-4967-9566-55cb3340d303":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Jessie Rodriguez",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2505.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2776"
+            },
+            "ocd-person\/fc1a97f9-86de-4a7c-aa6a-9ca4a5abdfb3":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Mike Rohrkaste",
+                "party":"Republican",
+                "district":55,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1849.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/2bae556b-5291-4500-9c61-3f6e2510e250":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Melissa Sargent",
+                "party":"Democratic",
+                "district":48,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1842.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/cbf82833-b48a-4189-9433-d4d33e273f83":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Michael Schraa",
+                "party":"Republican",
+                "district":53,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2509.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/89b800b6-401d-4685-a58a-3faef8b3e079":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Katrina Shankland",
+                "party":"Democratic",
+                "district":71,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2510.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/2da8406a-4a68-4167-887d-22fe1b872940":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Christine Sinicki",
+                "party":"Democratic",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2512.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2784"
+            },
+            "ocd-person\/c9b8d4aa-e664-4cde-8e3b-85f9fb1a1a33":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Ken Skowronski",
+                "party":"Republican",
+                "district":82,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2190.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/38649f7a-eba4-4908-b264-f95fe908fc7a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Pat Snyder",
+                "party":"Republican",
+                "district":85,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2515.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2786"
+            },
+            "ocd-person\/38070b4e-d50c-4bc1-86ad-6739c5edc60a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"not voting",
+                "name":"John Spiros",
+                "party":"Republican",
+                "district":86,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2517.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2788"
+            },
+            "ocd-person\/3bd551f3-a086-4f32-9a6e-31d04d0529ce":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Mark Spreitzer",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2561.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2827"
+            },
+            "ocd-person\/a1407176-afc6-45ce-ad6c-d7f69b5b3b78":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Rob Stafsholt",
+                "party":"Republican",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2434.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2828"
+            },
+            "ocd-person\/2a067a93-dffc-4ce7-8975-d37fb67b4512":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"David Steffen",
+                "party":"Republican",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2519.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2789"
+            },
+            "ocd-person\/f376c33c-7c45-4d72-954b-bca6cb040833":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Jim Steineke",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2197.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/96019ef0-d7c1-4649-88b3-76d33c0f8ece":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Amanda Stuck",
+                "party":"Democratic",
+                "district":57,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1851.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/eed49381-7c5b-4890-bba3-d63b8681463d":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Lisa Subeck",
+                "party":"Democratic",
+                "district":79,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2521.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2870"
+            },
+            "ocd-person\/e23ff9c6-f6d5-4ada-8974-74c6ce90c422":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Rob Summerfield",
+                "party":"Republican",
+                "district":68,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2522.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2867"
+            },
+            "ocd-person\/3a7f3611-78c4-453a-ae50-3cad3761dc9b":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Rob Swearingen",
+                "party":"Republican",
+                "district":34,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2523.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2793"
+            },
+            "ocd-person\/2634b810-ff7a-47c2-885b-2053891f805d":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Gary Tauchen",
+                "party":"Republican",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2203.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/eff30a57-ab8b-4074-841f-0666f69b6e50":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Chris Taylor",
+                "party":"Democratic",
+                "district":76,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1870.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/08aba56c-8515-4c87-bee9-d6694dbb1361":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Jeremy Thiesfeldt",
+                "party":"Republican",
+                "district":52,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2204.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/2e759534-4cf1-43f5-85d0-bf48fea3a048":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Paul Tittl",
+                "party":"Republican",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2526.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2794"
+            },
+            "ocd-person\/97dae592-4e4a-4cf2-9d56-069d7432b8d9":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Travis Tranel",
+                "party":"Republican",
+                "district":49,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2527.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2795"
+            },
+            "ocd-person\/1c2038cc-ee27-475c-a578-0236dba3f3f3":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Ron Tusler",
+                "party":"Republican",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2528.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2796"
+            },
+            "ocd-person\/5858f406-f96a-4846-8a9e-0bede48d94ed":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Nancy VanderMeer",
+                "party":"Republican",
+                "district":70,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2529.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2797"
+            },
+            "ocd-person\/9bbc9f91-b4dc-46b2-ad9c-d4f992aa83bc":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Tyler Vorpagel",
+                "party":"Republican",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2210.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/ef5103a7-0d00-439b-873c-4d35152401a0":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Don Vruwink",
+                "party":"Democratic",
+                "district":43,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/assembly\/2212.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/3256f802-b7ca-47e9-abe1-d52dbb92617f":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Dana Wachs",
+                "party":"Democratic",
+                "district":91,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1627.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c25c9489-dd6c-4961-a557-d4b2554c5148":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Thomas Weatherston",
+                "party":"Republican",
+                "district":62,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1628.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/ef921fbc-cb1a-4208-a4ab-b2ea99114f0a":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Chuck Wichgers",
+                "party":"Republican",
+                "district":84,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2556.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2874"
+            },
+            "ocd-person\/bfee4140-be46-4e3d-81b9-6537ec19be8c":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Leon Young",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1629.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/2c6705eb-4edd-45b4-8b61-45b60031af3f":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"JoCasta Zamarripa",
+                "party":"Democratic",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/assembly\/1802.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d0af968b-81da-48bb-a1f6-40ac9b244ce3":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"no",
+                "name":"Josh Zepnick",
+                "party":"Democratic",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/assembly\/1631.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d949fee5-765b-43ea-913c-386fe2b3c441":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Shannon Zimmerman",
+                "party":"Republican",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2535.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2802"
+            },
+            "ocd-person\/c8381cb6-1fcf-4a82-a6c5-5c60773a85e1":{
+                "VOTE_EV_ID":"2017s-aug-av0143-ab1",
+                "option":"yes",
+                "name":"Robin Vos",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2531.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2844"
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":3,
+                "no":28,
+                "not voting":1
+            },
+            "Republican":{
+                "yes":56,
+                "no":2,
+                "not voting":3
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2017s-aug-ab1",
+        "date":"2017-08-17",
+        "chamber":"lower",
+        "motion":"PASSAGE",
+        "result":"pass",
+        "yes_count":59,
+        "no_count":30,
+        "nv_count":4.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/av0143",
+        "source":"openstates",
+        "session_id":"2017s-aug",
+        "identifier":"AB 1",
+        "title":"Relating to: authorizing the creation of an electronics and information technology manufacturing zone, making changes to the enterprise zone tax credit program, authorizing limited use of the design-build construction process, granting contingent highway bonding authority, and making appropriations. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/AU7\/AB1",
+        "lrb_analysis":"Electronics and information technology manufacturing zone\nThis bill authorizes the Wisconsin Economic Development Corporation to\ncreate not more than one electronics and information technology manufacturing\nzone.\nTax credits\nUnder the bill, WEDC may certify certain businesses to claim income and\nfranchise tax credits if a business begins operations in the electronics and\ninformation technology manufacturing zone. WEDC may certify such a business for\nadditional income and franchise tax credits, subject to certain limitations, if the\nbusiness makes a significant capital expenditure in the zone. If the amount of the\ncredit exceeds the taxpayer's tax liability, the taxpayer receives a refund equal to the\nexcess amount. The total amount of all tax credits WEDC may certify under the bill\nis $2,850,000,000. WEDC may seek repayment of tax credits under circumstances\nspecified in the bill, and WEDC must revoke a certification to claim tax credits if a\ncertified business does any of the following:\n1. Supplies false or misleading information to obtain the tax credits.\n2. Leaves the electronics and information technology manufacturing zone to\nconduct substantially the same business outside the zone.\n3. Ceases operations in the electronics and information technology\nmanufacturing zone and does not renew operation of the business or a similar\nbusiness in the zone within 12 months.\nSales and use tax exemption\nThe bill creates a sales and use tax exemption for the sale of building materials,\nsupplies, and equipment used to construct facilities located in an electronics and\ninformation technology manufacturing zone if the capital expenditures for\nconstructing the facilities may be claimed as income and franchise tax credits as\ncertified by WEDC.\nTax incremental financing districts\nThe bill creates special provisions that apply to certain tax incremental\nfinancing districts (TIDs) if WEDC creates an electronics and information\ntechnology manufacturing zone, and a city or village creates a TID that includes the\nzone.\nUnder the current tax incremental financing program, a city or village may\ncreate a TID in part of its territory to foster development under certain conditions.\nCurrently, towns and counties also have a limited ability to create a TID under\ncertain limited circumstances. Before a city or village may create a TID, several\nsteps and plans are required. These steps and plans include public hearings on the\nproposed TID within specified time frames, adoption of a resolution, submission of\ndocuments to the Department of Revenue within specified time frames, and the\npreparation and adoption by the local planning commission of a proposed project\nplan for the TID.\nGenerally, if a resolution creating a TID is adopted between January 2 and\nSeptember 30, the TID is considered to have been created on the previous January\n1, and if a resolution creating a TID is adopted between October 1 and December 31,\nits creation date is considered to be the following January 1. In addition, forms\nrequired by DOR must be submitted to the department by October 31 of the year in\nwhich the TID is created.\nAlso under current law, once a TID has been created, DOR calculates the \u201ctax\nincremental base\" value of the TID, which is the equalized value of all taxable\nproperty within the TID at the time of its creation. If the development in the TID\nincreases the value of the property in the TID above the base value, a value\nincrement is created. That portion of taxes collected on the value increment in excess\nof the base value is called a \u201ctax increment\" and is placed in a fund that may be used\nonly to pay back the project costs of the TID.\nThe project costs of a TID, which are initially incurred by the creating city or\nvillage, include public works such as sewers, streets, and lighting systems; financing\ncosts; site preparation costs; and professional service costs. DOR authorizes the\nallocation of the tax increments until the TID terminates or, generally, 20 years, 23\nyears, or 27 years after the TID is created, depending on the type of TID and the year\nin which it was created. Also under current law, a city or village may not generally\nmake expenditures for project costs later than five years before the unextended\ntermination date of the TID. Under certain circumstances, the life of the TID, the\nexpenditure period, and the allocation period may be extended.\nGenerally, under current law, expenditures for project costs must be spent\nwithin the boundaries of the TID, although limited exceptions allow expenditures to\nbe made within a one-half mile radius of the TID's boundaries. Also, with regard to\nTIDs created after September 30, 2004, the territory of which is mostly suitable for\nindustrial sites or mixed-use development, the TIDs must generally terminate not\nlater than 20 years after their creation.\nSubject to a number of exceptions, under current law, the equalized value of\ntaxable property of a new or amended TID plus the value increment of all existing\nTIDs may not exceed 12 percent of the total equalized value of taxable property in\nthe city or village.\nUnder this bill, for TIDs that are created in an area that includes an electronics\nand information technology manufacturing zone, a number of exceptions apply to the\nnormal provisions that apply to TIDs, including the following:\n1. The TID that is created must be an industrial site or mixed-use TID.\n2. If the resolution creating the TID is adopted between January 1 and\nDecember 1, the creating city or village may decide if the TID is considered to have\nbeen created on the January 1 of the year in which the resolution is adopted or on\nthe following January 1, and the forms required by DOR must be submitted before\nDecember 31 of the year in which the resolution is adopted or between the following\nApril 1 and the following December 1, depending on the TID's creation date.\n3. The 12 percent rule regarding the total equalized value for taxable property\nin the city or village does not apply.\n4. The city or village creating the TID may incur expenditures for project costs\nfor any territory that is located in the same county in which the TID is located,\nprovided the expenditure benefits the TID.\n5. Instead of limiting to 20 years the period during which DOR may allocate\npositive tax increments, the allocation period is 30 years.\n6. Instead of requiring the TID to terminate no later than 20 years after\ncreation, the TID must terminate within 30 years after it is created.\nEnvironmental impact statements\nUnder current law, all state agencies are required to prepare environmental\nimpact statements for every recommendation or report on proposals for legislation\nand other major actions significantly affecting the quality of the human\nenvironment. A state agency is required to consider an environmental impact\nstatement in its decision-making process, but the statement has no regulatory\nconsequence. Current federal law under the National Environmental Policy Act also\nrequires federal agencies to prepare an environmental impact statement for any\nmajor federal action, including for federal permits that are necessary for actions in\nthe state. Under the bill, a determination regarding the issuance of any permit or\napproval for a new manufacturing facility within an electronics and information\ntechnology manufacturing zone is not a major action for the purpose of the\nenvironmental impact statement requirement.\nWetlands and waterway permits exemption\nUnder federal law, activities involving the discharge of dredged or fill material\ninto \u201cnavigable waters\u201d must comply with certain guidelines contained in\nregulations promulgated by the federal Environmental Protection Agency in order\nfor a discharge permit to be issued by the U.S. Army Corps of Engineers (ACE).\nBefore ACE may issue a permit, the Department of Natural Resources must\ndetermine that the project complies with state water quality standards, including\nthose for wetlands (water quality certification). Federal law defines \u201cnavigable\nwaters\u201d to be \u201cthe waters of the United States.\u201d Generally, courts have interpreted\n\u201cthe waters of the United States\u201d to exclude nonnavigable, isolated, intrastate\nwaters (nonfederal wetlands).\nUnder current state law, subject to exceptions, no person may discharge\ndredged material or fill material into a federal or nonfederal wetland unless the\ndischarge is authorized by a wetland general permit or individual permit, or the\ndischarge is exempt from permitting requirements. Current law requires DNR to\nissue wetland general permits for discharges of dredged or fill material into certain\nfederal and nonfederal wetlands. For a discharge into a wetland that is not\nauthorized under a wetland general permit, current law requires a person to apply\nfor and obtain a wetland individual permit. Before DNR may issue a wetland\nindividual permit, it must require the restoration, enhancement, creation, or\npreservation of other wetlands to compensate for adverse impacts to a wetland\nresulting from the discharge, also known as mitigation. Under current law, a\nwetland general or individual permit issued by DNR constitutes water quality\ncertification.\nUnder this bill, a person may, without a permit, discharge dredged material or\nfill material into a nonfederal wetland that is located in an electronics and\ninformation technology manufacturing zone if the discharge is related to the\nconstruction, access, or operation of a new manufacturing facility that is also located\nin the zone. With respect to a federal wetland located in an electronics and\ninformation technology manufacturing zone, the bill provides that no state permit\nis required and that the state waives water quality certification. Under the bill, a\nfederal permit for such a discharge is still required. The bill requires any adverse\nimpacts to functional values of federal or nonfederal wetlands in an electronics and\ninformation technology manufacturing zone to be compensated at a ratio of two acres\nper each acre impacted through the purchase of credits from a mitigation bank,\nparticipation in the in lieu fee subprogram or escrow subprogram administered by\nDNR, or completion of mitigation within this state. Under current law, the general\nminimum ratio is 1.2 acres for each acre affected by the discharge.\nUnder current law, subject to exceptions, no person may do any of the following\nwithout a permit issued by DNR: 1) deposit any material or place any structure upon\nthe bed of any navigable water where no bulkhead line has been established or\nbeyond a lawfully established bulkhead line; 2) construct or maintain a bridge or\nconstruct, place, or maintain a culvert in, on, or over navigable waters; 3) construct,\ndredge, or enlarge any artificial water body that connects with an existing navigable\nwaterway; 4) construct or enlarge any part of an artificial water body that is or will\nbe located within 500 feet of the ordinary high-water mark of, but that does not or\nwill not connect with, an existing navigable waterway; 5) grade or remove topsoil\nfrom the bank of any navigable waterway where the area exposed by the grading or\nremoval will exceed 10,000 square feet; and 6) change the course of or straighten a\nnavigable stream.\nUnder the bill, DNR generally may not require a permit for any of these\nactivities if they relate to the construction, access, or operation of a new\nmanufacturing facility located in an electronics and information technology\nmanufacturing zone. However, the bill provides that DNR may require a permit for\nthe construction or maintenance of bridges and the construction or placement and\nmaintenance of culverts if DNR determines that conditions specific to the site require\nrestrictions in order to prevent significant adverse impacts to the public rights and\ninterests, environmental pollution, or material injury to the riparian rights of any\nriparian owner.\nPublic Service Commission certificates and market-based rates\nThis bill exempts public utility projects within an electronics and information\ntechnology manufacturing zone from obtaining a certificate of authority from the\nPublic Service Commission, which current law generally requires for construction,\nimprovement, and other projects of public utilities. The bill also exempts\ntransmission line relocations within such a zone from obtaining a certificate of public\nconvenience and necessity from the PSC, which current law generally requires\nbefore beginning construction of high-voltage transmission lines and associated\nfacilities.\nThe bill also requires an electric public utility that provides service to an\nelectronics and information technology manufacturing zone to file tariffs with the\nPSC for market-based pricing and options for new retail customers within the zone.\nThe bill requires the tariffs to be filed no later than January 1, 2020. The bill specifies\nrequirements that must be included in the tariffs and requires the PSC to approve\nrates that are consistent with those requirements.\nGrants to local governments\nThis bill authorizes the Department of Administration to make grants to local\ngovernmental units for costs associated with development in an electronics and\ninformation technology manufacturing zone, including costs related to\ninfrastructure and public safety. DOA may require a local governmental unit to\nmatch a grant in whole or in part.\nContingent highway bonding authorization\nThis bill authorizes the state to contract up to $252,400,000 in general\nobligation public debt for the I 94 north-south corridor project. The Department of\nTransportation, however, may not expend the proceeds of these bonds unless the\nstate receives an award of federal moneys for the project.\nDesign-build construction\nThis bill authorizes a city or village in which an electronics and information\ntechnology manufacturing zone is located to contract for the acquisition of water and\nsewer systems, and wastewater treatment facilities, using the design-build system.\nUnder this system, the city or village invites developers to submit proposals to\nprovide completed projects in these areas without following the bidding\nrequirements for public works projects that would otherwise apply. Current law\nauthorizes the use of this system by any city, village, or county for the acquisition of\nrecycling or resource recovery facilities.\nEnterprise zones\nUnder current law, WEDC may designate areas within the state as \u201centerprise\nzones.\u201d WEDC may certify a business in an enterprise zone to receive income and\nfranchise tax credits if the business creates or retains jobs in the enterprise zone,\nsubject to several limitations. The bill makes the following changes to the enterprise\nzone tax credit program:\nDown\nDown\n\/2017\/related\/proposals\/au7_ab1\ntrue\nproposaltext\n\/2017\/related\/proposals\/au7_ab1\nproposaltext\/2017\/AU7\/AB1\nproposaltext\/2017\/AU7\/AB1\nsection\ntrue\nMenu\n\u00bb\n2017\n\u00bb\nRelated Documents\n\u00bb\nProposal Text\n\u00bb\nAU7 AB1: Bill Text\n\u00d7\nDetails for\nPDF view\nLink\n(Permanent link)\nBookmark this location\nView toggle\nGo to top of document\nSearch in this chapter\nSearch in this section\nSearch in this agency\nSearch in this chapter group\nSearch in this chapter\nSearch in this section\nCross references for section\nActs affecting this section\nReferences to this\n1970 Statutes Annotations\nAppellate Court Citations\nAdministrative Code Index\nReference lines\nClear highlighting\n$(document).ready(function () {\n\n $('[data-toggle=tooltip]').tooltip({ container: 'body' });\n\n});",
+        "counts":{
+            "yes":"59",
+            "no":"30",
+            "not voting":"4"
+        }
+    }
+]

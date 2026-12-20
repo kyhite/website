@@ -10,29 +10,31 @@
 <tr>
     <td class="sticky-column row-index">
         <p class="vote-url">
-            {% assign votearr = vote.sources | join:"" | split:"/" %}
-            Vote <a  href="{{vote.sources}}">
+            {% assign votearr = vote.source_url | join:"" | split:"/" %}
+            Vote <a  href="{{vote.source_url}}">
                     {{votearr.last}}
             </a>
         </p>
         <p class="vote-title">
-            {{vote.bill.identifier}}: {{vote.bill.title}}
+            {{vote.BILL_ID}}: {{vote.title}}
             
         </p>
         <p class="vote-title">
-            <a href="{{vote.bill.url}}">Link</a>
+            <a href="{{vote.text_url}}">Link</a>
         </p>
         
         
         </td>
 
-    <td>{{ vote.start_date | date_to_string: "ordinal", "US" }}</td>
+    <td>{{ vote.date }}</td>
     {% include legislators/vote_count_values.html %}
     {% for l in legislators %}
-        {% assign current_leg = l[0] | lstrip %}
-        {% assign v = vote.votes[current_leg] %}
+        {% assign current_leg = l[0] %}
+        {% assign v = vote.people[current_leg].option %}
  
-        <td class="vote-response vote-response-{{v}}">{{v}}</td>
+        <td class="vote-response vote-response-v">
+            
+            {{v}}</td>
 
     {% endfor %}
 

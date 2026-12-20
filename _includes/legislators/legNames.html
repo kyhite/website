@@ -1,11 +1,11 @@
-{% assign legislators = site.data.legislation.legislators[include.session][include.chamber] | sort %}
+{% assign legislators = site.data.legislation.legislators[include.session][include.chamber] %}
 {% assign rowspan = include.rowspan | default: 1 %} 
 {% for col in legislators %}
         
 
             <th class="legislator-name" rowspan="{{rowspan}}">
 
-                    {{col[0]}}
+                    {{col[1].name}}
             
                 
             </th>

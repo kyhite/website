@@ -1,0 +1,341 @@
+[
+    {
+        "VOTE_EV_ID":"2023s1-sv0112-sb1",
+        "people":{
+            "ocd-person\/3092ab11-6aa8-44af-a204-3719c6f0e4b5":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Joan Ballweg",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2409.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b0101cd0-ad49-466b-a46e-8bb8671cb709":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Andr\u00e9 Jacque",
+                "party":"Republican",
+                "district":1,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2419.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2813"
+            },
+            "ocd-person\/003644e8-cb82-45c6-b875-e52bc28424bb":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Romaine Quinn",
+                "party":"Republican",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2564.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2824"
+            },
+            "ocd-person\/91a901ca-e295-4843-b368-e9da162c0ae4":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Julian Bradley",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2412.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2805"
+            },
+            "ocd-person\/13728fa5-9484-4767-b642-8bf9adf80a8b":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"John Jagler",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2420.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2814"
+            },
+            "ocd-person\/a1407176-afc6-45ce-ad6c-d7f69b5b3b78":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Rob Stafsholt",
+                "party":"Republican",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2434.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2828"
+            },
+            "ocd-person\/5fec547c-aff0-4c6c-880b-bc0f52d28e30":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Rachael Cabral-Guevara",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2562.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2806"
+            },
+            "ocd-person\/79d7550b-bb75-453b-bfd7-3f273debe3e4":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Jesse James",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2563.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2815"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/c67b7b29-0932-4667-bb92-63f46cdfaef0":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Mary Felzkowski",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2417.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2809"
+            },
+            "ocd-person\/1152309b-c82f-4660-bd5d-3e16322f1200":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Dan Knodl",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2688.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/assembly\/2849"
+            },
+            "ocd-person\/365aa5a9-3584-4baa-86b5-51f096764f69":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Cory Tomczyk",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2567.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2831"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/49d245a5-ad19-46cf-9857-581573c0b99b":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Rob Hutton",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2560.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2812"
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/86a5289a-d18f-4869-ac53-432022c7f9c7":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"yes",
+                "name":"Eric Wimberger",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2439.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2835"
+            },
+            "ocd-person\/83cddc19-9686-4ff8-ab25-c006b2148c7b":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Melissa Agard",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2408.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/8a1ee7b3-8450-45b4-a1cf-5e05788c0653":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Jeff Smith",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2433.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2826"
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/3bd551f3-a086-4f32-9a6e-31d04d0529ce":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Mark Spreitzer",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2561.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2827"
+            },
+            "ocd-person\/57a316e3-b233-4460-abf5-193dd042291f":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Dianne Hesselbein",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2566.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2811"
+            },
+            "ocd-person\/1c95c957-d9c9-4905-8dc6-37b13272c1f0":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Brad Pfaff",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2429.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2823"
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/967afe3c-119d-4051-a8b1-674f328c4775":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"no",
+                "name":"Kelda Roys",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2432.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2825"
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2023s1-sv0112-sb1",
+                "option":"not voting",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":10,
+                "not voting":1
+            },
+            "Republican":{
+                "yes":21,
+                "no":1,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2023s1-sb1",
+        "date":"2023-10-17",
+        "chamber":"upper",
+        "motion":"PASSAGE",
+        "result":"pass",
+        "yes_count":21,
+        "no_count":11,
+        "nv_count":1.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2023\/sv0112",
+        "source":"openstates",
+        "session_id":"2023s1",
+        "identifier":"SB 1",
+        "title":"Relating to: fall workforce package, granting rule-making authority, making an appropriation, and providing a penalty. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2023\/SE3\/SB1",
+        "lrb_analysis":"Payments to child care programs\nThis bill authorizes the Department of Children and Families to establish a\nprogram for making monthly payments and monthly per-child payments to certified\nchild care providers, licensed child care centers, and child care programs established\nor contracted for by a school board. This new payment program is in addition to the\ncurrent law system for providing child care payments under Wisconsin Shares. The\nbill allows DCF to promulgate rules to implement the program, including\nestablishing eligibility requirements and payment amounts and setting\nrequirements for how recipients may use the payments. The bill funds the program\nthrough a new appropriation and by allocating federal moneys, including child care\ndevelopment funds and moneys received under the Temporary Assistance for Needy\nFamilies block grant program.\nChild care partnership grant program\nThis bill authorizes DCF to establish a grant program to award funding to\nbusinesses that provide or wish to provide child care services for their employees.\nThe bill allows such a grant to be used to reserve child care placements for local\nbusiness employees, pay child care tuition, and other costs related to child care.\nUnder the bill, a grant recipient must provide at least 25 percent matching funds.\nThe bill allows DCF to promulgate rules to administer the grant program, including\nto determine eligibility for a grant.\nFamily and medical leave expansion\nUnder the current family and medical leave law, an employer that employs at\nleast 50 individuals on a permanent basis must permit an employee who has been\nemployed by the employer for more than 52 consecutive weeks and who has worked\nfor the employer for at least 1,000 hours during the preceding 52 weeks to take family\nleave to care for the employee's child, spouse, domestic partner, or parent who has\na serious health condition. Employers covered under the law must also permit an\nemployee covered under the law to take up to two weeks of medical leave in a\n12-month period when that employee has a serious health condition. An employee\nmay file a complaint with the Department of Workforce Development regarding an\nalleged violation of the family and medical leave law within 30 days after either the\nviolation occurs or the employee should reasonably have known that the violation\noccurred, whichever is later.\nThis bill makes the following changes to the family and medical leave law:\n1. Requires employers covered under the law to permit employees covered\nunder the law to take family leave to provide for a grandparent, grandchild, or sibling\nwho has a serious health condition.\n2. Decreases the number of hours an employee is required to work before\nqualifying for family and medical leave to 680 hours during the preceding 52 weeks.\n3. Increases the amount of weeks an employee is able to take in family and\nmedical leave for any eligible reason to 12 weeks.\n4. Extends the time period in which an employee may file a complaint with\nDWD to 300 days after either the violation occurs or the employee should reasonably\nhave known that the violation occurred, whichever is later.\n5. Removes the age restriction from the definition of \u201cchild\u201d for various\npurposes under the family and medical leave law.\n6. Requires employers to permit employees to take family leave in the instance\nof an unforeseen or unexpected gap in child care for an employee's child, grandchild,\nor sibling or because of a qualifying exigency as to be determined by DWD related\nto covered active duty, as defined in the bill, or notification of an impending call or\norder to covered active duty of an employee's child, spouse, domestic partner, parent,\ngrandparent, grandchild, or sibling who is a member of the U.S. armed forces.\n7. Requires employers to permit employees to take family leave to address\nissues related to the employee or the employee's child, spouse, domestic partner,\nparent, grandparent, grandchild, or sibling being the victim of domestic abuse,\nsexual abuse, or stalking.\n8. Requires employers to permit employees to take family leave to care for a\nchild, spouse, domestic partner, parent, grandparent, grandchild, or sibling of an\nemployee who is in medical isolation and requires employers to permit employees to\ntake medical leave when an employee is in medical isolation. The bill defines\n\u201cmedical isolation\u201d to include when a local health officer or the Department of Health\nServices advises that an individual isolate or quarantine; when a health care\nprofessional, a local health officer, or DHS advises that an individual seclude herself\nor himself when awaiting the results of a diagnostic test for a communicable disease\nor when the individual is infected with a communicable disease; and when an\nindividual's employer advises that the individual not come to the workplace due to\na concern that the individual may have been exposed to or infected with a\ncommunicable disease.\nFamily and medical leave benefits insurance program\nThis bill creates a family and medical leave benefits insurance program, to be\nadministered by DWD, under which a covered individual who is on certain family or\nmedical leave is eligible, beginning on January 1, 2025, to receive up to 12 weeks of\nfamily or medical leave insurance benefits as specified in the bill from the family and\nmedical leave benefits insurance trust fund created under the bill. For purposes of\nthe bill, the following definitions apply:\n1. A \u201ccovered individual\" is an individual who worked for the same employer\nfor at least 680 hours in the calendar year prior to the year in which the covered\nindividual claims family or medical leave insurance benefits (application year) or a\nself-employed individual or employee of a small employer who elects coverage under\nthe program.\n2. \u201cFamily leave\" means leave from employment, self-employment, or\navailability for employment for the birth or adoptive placement of a new child; to care\nfor a family member who has a serious health condition or is in medical isolation; for\ncovered active duty; or to address issues related to being the victim of domestic abuse,\nsexual abuse, or stalking.\n3. \u201cMedical leave\" means leave from employment, self-employment, or\navailability for employment when a covered individual is in medical isolation or has\na serious health condition that makes the employee unable to perform his or her\nemployment duties.\nUnder the bill, the amount of family or medical leave insurance benefits for a\nweek for which those benefits are payable is as follows:\n1. For the amount of the covered individual's average weekly earnings that are\nless than 50 percent of the state annual median wage in the calendar year before the\nindividual's application year, 90 percent of that individual's average weekly\nearnings.\n2. For the amount of the covered individual's average weekly earnings that are\nmore than 50 percent of the state annual median wage in the calendar year before\nthe individual's application year, 50 percent of that individual's average weekly\nearnings.\nBeginning on January 1, 2025, the bill requires each individual employed in\nthis state by an employer that regularly employs at least 50 individuals, including\nan individual employed by the state, and any self-employed individual or employee\nof a small employer who elects coverage under the family and medical leave benefits\ninsurance program to contribute to the trust fund a percentage of his or her wages\nfrom employment or income from self-employment. Under the bill, each employer\nmust contribute the same amount as an employee. The bill requires DWD to collect\nthose contributions in the same manner as DWD collects contributions to the\nunemployment reserve fund under current law.\nThe bill provides that an employer that provides paid family and medical leave\nbenefits that are identical to or more generous than those provided under the\nprogram may request an exemption from participation in the program. The bill\nrequires DWD to promulgate rules to provide exemptions from participation in the\nprogram.\nThe bill further does the following:\n1. Requires DWD to promulgate rules providing for a right to a hearing in cases\nof disputes involving an individual's eligibility for benefits or status as a covered\nindividual under the program.\n2. Requires DWD to promulgate rules providing for a right to a hearing in cases\ninvolving the liability of employers for contributions under the program.\n3. Allows DWD to seek repayment of family or medical leave insurance benefits\nthat are paid erroneously or as a result of willful misrepresentation. The bill allows\nDWD to establish other procedures for recovering overpayments and allows DWD to\nutilize procedures under the unemployment insurance law.\nPaid family and medical leave\nThis bill requires the administrator of the Division of Personnel Management\nin the Department of Administration to develop a program for paid family and\nmedical leave of 12 weeks annually for most state employees. The bill requires the\nadministrator to submit the plan for approval as a change to the state compensation\nplan to the Joint Committee on Employment Relations. If JCOER approves the plan,\nthe plan becomes effective immediately.\nThe bill also requires the Board of Regents of the University of Wisconsin\nSystem to develop a plan for a program for paid family and medical leave of 12 weeks\nannually for employees of the system and requires the board to submit the plan to\nthe administrator of the Division of Personnel Management in DOA with its\ncompensation plan changes for the 2023-25 biennium.\nUW\u2013Madison engineering building\nThis bill amends the 2023-25 Authorized State Building Program to add one\nproject for the University of Wisconsin\u2013Madison. The project involves the demolition\nof an engineering facility and construction of a replacement engineering building at\nUW\u2013Madison. The bill transfers $197,336,000 from the general fund to the capital\nimprovement fund for purposes of the project.\nMoneys transferred to capital improvement fund\n2023 Wisconsin Act 19\ntransferred moneys from the general fund to the capital\nimprovement fund to fund projects in the 2023-25 Authorized State Building\nProgram. This bill specifies that those moneys may be used for those projects.\nCurrent law generally provides that the capital improvement fund may be used only\nfor purposes of public debt.\n2023 Wisconsin Act 19\nalso provided the following:\n1. That excess moneys transferred to the capital improvement fund under the\nact not used to fund projects authorized in the 2023-25 Authorized State Building\nProgram must be transferred back to the general fund.\n2. That moneys transferred to the capital improvement fund under the act, not\nto exceed $20,000,000, may be used to offset building program project budget cost\noverruns caused by inflation.\nThis bill provides that all moneys transferred to the capital improvement fund\nunder the act not specified under item 1 above, or are not used to offset cost\nadjustments with respect to any building project authorized in the 2023-25\nAuthorized State Building Program, must be transferred back to the general fund.\nFunding for the UW System\nThis bill provides additional funding for the UW System under its general\nprogram operations appropriation.\nWisconsin grant program\nDown\nDown\n\/2023\/related\/proposals\/se3_sb1\ntrue\nproposaltext\n\/2023\/related\/proposals\/se3_sb1\nproposaltext\/2023\/SE3\/SB1\nproposaltext\/2023\/SE3\/SB1\nsection\ntrue\nMenu\n\u00bb\n2023\n\u00bb\nRelated Documents\n\u00bb\nProposal Text\n\u00bb\nSE3 SB1: Bill Text\n\u00d7\nDetails for\nPDF view\nLink\n(Permanent link)\nBookmark this location\nView toggle\nGo to top of document\nSearch in this chapter\nSearch in this section\nSearch in this agency\nSearch in this chapter group\nSearch in this chapter\nSearch in this section\nCross references for section\nActs affecting this section\nReferences to this\n1970 Statutes Annotations\nAppellate Court Citations\nAdministrative Code Index\nReference lines\nClear highlighting\n$(document).ready(function () {\n\n $('[data-toggle=tooltip]').tooltip({ container: 'body' });\n\n});",
+        "counts":{
+            "yes":"21",
+            "no":"11",
+            "not voting":"1"
+        }
+    }
+]

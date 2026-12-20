@@ -1,12 +1,14 @@
 <script>
    
 function initDataTable() {
+    DataTable.datetime('YYYY-MMM-D');
    new DataTable('#leg-table-results', {
       pageLength: 10,
       layout: {
         topStart: 'searchBuilder',
-      //   topEnd: 'paging'
-      }
+        // topEnd: 'paging'
+      },
+      format: 'D MMM YYYY'
 
 
    //  columnDefs: [

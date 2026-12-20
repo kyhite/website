@@ -1,0 +1,123 @@
+{
+
+     
+    "2026s1": {
+        "identifier": "2026S1",
+        "name": "May 2026 Special Session",
+        "start_date": "2026-05-13",
+        "end_date": "2026-05-25",
+        "data_quality": "full"
+    },
+
+   
+    "2025": {
+        "identifier": "2025",
+        "name": "2025-2026 Regular Session",
+        "start_date": "2025-01-06",
+        "end_date": "2026-05-25",
+        "data_quality": "full"
+    },
+    "2023s1": {
+        "identifier": "2023S1",
+        "name": "September 2023 Special Session",
+        "start_date": "2023-09-20",
+        "end_date": "2023-09-22",
+        "data_quality": "full"
+    },
+
+    "2023": {
+        "identifier": "2023",
+        "name": "2023-2024 Regular Session",
+        "start_date": "2023-01-03",
+        "end_date": "2024-05-25",
+        "data_quality": "full"
+    },
+    "2021s1": {
+        "identifier": "2021S1",
+        "name": "January 2021 Special Session",
+        "start_date": "2021-01-19",
+        "end_date": "2021-02-21",
+        "data_quality": "full"
+    },
+    "2021": {
+        "identifier": "2021",
+        "name": "2021-2022 Regular Session",
+        "start_date": "2021-01-04",
+        "end_date": "2022-05-27",
+        "data_quality": "full"
+    },
+    "2019": {
+        "identifier": "2019",
+        "name": "2019-2020 Regular Session",
+        "start_date": "2019-01-07",
+        "end_date": "2020-05-27",
+        "data_quality": "full"
+    },
+
+    "2018s-mar": {
+        "identifier": "March 2018 Special Session",
+        "name": "March 2018 Special Session",
+        "start_date": "2018-03-15",
+        "end_date": "2018-03-29",
+        "data_quality": "partial"
+    },
+    "2018s-jan": {
+        "identifier": "January 2018 Special Session",
+        "name": "January 2018 Special Session",
+        "start_date": "2018-01-18",
+        "end_date": "2018-02-27",
+        "data_quality": "full"
+    },
+    
+    "2017s-aug": {
+        "identifier": "August 2017 Special Session",
+        "name": "August 2017 Special Session",
+        "start_date": "2017-08-01",
+        "end_date": "2017-09-14",
+        "data_quality": "full"
+    },
+    
+    
+    
+    "2017s-jan": {
+        "identifier": "January 2017 Special Session",
+        "name": "January 2017 Special Session",
+        "start_date": "2017-01-05",
+        "end_date": "2017-06-14",
+        "data_quality": "full"
+    },
+
+    "2017": {
+        "identifier": "2017 Regular Session",
+        "name": "2017-2018 Regular Session",
+        "start_date": "2017-01-03",
+        "end_date": "2018-05-09",
+        "data_quality": "full"
+    },
+    "2015": {
+        "identifier": "2015 Regular Session",
+        "name": "2015-2016 Regular Session",
+        "start_date": "2015-01-05",
+        "end_date": "2016-01-11",
+        "data_quality": "full"
+    },
+    
+    
+    
+   
+    "2014s-jan": {
+        "identifier": "January 2014 Special Session",
+        "name": "Jan 2014 Special Session",
+        "start_date": "2014-02-11",
+        "end_date": "2014-03-24",
+        "data_quality": "full"
+    },
+    
+    "2013s-oct": {
+        "identifier": "October 2013 Special Session",
+        "name": "Oct 2013 Special Session",
+        "start_date": "2013-10-15",
+        "end_date": "2013-11-12",
+        "data_quality": "full"
+    }
+}
