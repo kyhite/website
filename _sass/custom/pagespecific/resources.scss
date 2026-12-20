@@ -1,8 +1,12 @@
 #table-results-container {
     background-color: var(--resource-table-background-color);
     border-width: 0px;
+    // width:80vh;
 
 
+}
+#table-results_wrapper {
+    width:95%;
 }
 .dt-layout-row {
     padding:1em;
@@ -12,7 +16,7 @@
 }
 #table-results {
     //  border-color: black;
-    width:100%;
+    // width:100%;
     // padding: 0px;
     // border: var(--resource-table-outer-border);
     th {
