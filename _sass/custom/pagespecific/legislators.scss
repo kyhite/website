@@ -27,7 +27,22 @@
     @include sticky-table-column;
     left: 0;
 }
+.vote-response-yes {
+    background-color: lightgreen;
+    // color:white;
+}
+.vote-response-no {
+    background-color: lightsalmon;
 
+}
+.border-left {
+    border-left: var(--resource-table-outer-border)!important;
+}
+
+.border-right {
+     border-right: var(--resource-table-outer-border)!important;
+
+}
 .sticky-column-2 {
     @include sticky-table-column;
     left: 50;
@@ -46,7 +61,9 @@
     // padding: 0px;
     // border: var(--resource-table-outer-border);
     th {
-        border: var(--resource-table-outer-border);
+        border: var(--resource-table-inner-border);
+
+        // border: var(--resource-table-outer-border);
     }
 
     

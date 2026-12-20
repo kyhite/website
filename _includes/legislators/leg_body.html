@@ -26,14 +26,14 @@
         
         </td>
 
-    <td>{{ vote.date }}</td>
+    <td class="border-right border-left">{{ vote.date }}</td>
     {% include legislators/vote_count_values.html %}
     {% for l in legislators %}
         {% assign current_leg = l[0] %}
         {% assign v = vote.people[current_leg].option %}
  
-        <td class="vote-response vote-response-v">
-            
+        <td class="vote-response vote-response-{{v}}">
+        
             {{v}}</td>
 
     {% endfor %}
