@@ -1,13 +1,13 @@
 {% assign vote = include.vote %}
 <!-- counts_by_party -->
-<td>{{vote.counts_by_party.Democratic["yes"]}}</td>
+<td class="border-left">{{vote.counts_by_party.Democratic["yes"]}}</td>
 <td>{{vote.counts_by_party.Democratic["no"]}}</td>
-<td>{{vote.counts_by_party.Democratic["not voting"]}}</td>
+<td class="border-right">{{vote.counts_by_party.Democratic["not voting"]}}</td>
 
-<td>{{vote.counts_by_party.Republican["yes"]}}</td>
+<td class="border-left">{{vote.counts_by_party.Republican["yes"]}}</td>
 <td>{{vote.counts_by_party.Republican["no"]}}</td>
-<td>{{vote.counts_by_party.Republican["not voting"]}}</td>
+<td class="border-right">{{vote.counts_by_party.Republican["not voting"]}}</td>
 
-<td>{{vote.counts["yes"]}}</td>
+<td class="border-left">{{vote.counts["yes"]}}</td>
     <td>{{vote.counts["no"]}}</td>
-    <td>{{vote.counts["not voting"]}}</td>
+    <td class="border-right">{{vote.counts["not voting"]}}</td>
