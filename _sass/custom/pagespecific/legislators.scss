@@ -11,7 +11,18 @@
     background:#ddd;
     
   }
-
+.nopadding-vertical {
+    padding-top: 0px!important;
+    padding-bottom: 0px!important;
+    
+}
+.no-list-markers {
+    list-style-type: none;
+}
+.nomargin-vergical {
+    margin-top:  0px!important;
+    margin-bottom:  0px!important;
+}
 .sticky-column {
     @include sticky-table-column;
     left: 0;

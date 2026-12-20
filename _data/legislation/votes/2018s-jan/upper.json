@@ -1,0 +1,2972 @@
+[
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0179-ab1",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab1",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0179",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 1",
+        "title":"Relating to: required hours of participation in the FoodShare employment and training program.",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB1",
+        "lrb_analysis":"This bill requires the Department of Health Services to set required hours of\nparticipation in the FoodShare employment and training program, known as FSET,\nto coincide with the maximum allowed by the federal government. FoodShare is also\nknown as the food stamp program and the federal Supplemental Nutrition\nAssistance Program and is administered by DHS. An able-bodied adult is 18 years\nof age or older but younger than 50 years of age, not pregnant, not exempt from a\nwork requirement under federal regulations, and not determined to be medically\ncertified as physically or mentally unfit for employment. Currently, able-bodied\nadults without dependents are required to comply with certain work requirements\nas a condition of FoodShare eligibility, though the FSET program is voluntary. The\nbiennial budget act,\n2017 Wisconsin Act 59\n, specified that DHS may require\nable-bodied adults to participate in FSET and allowed DHS to require a subset of,\ninstead of all, able individuals who are 18 to 60 years of age and who are not\nWisconsin Works participants to participate in FSET, to the extent allowed by the\nfederal government. Able-bodied adults who are caretakers of a child under the age\nof six and able-bodied adults who are at least half-time students are exempt from\nFSET requirements.\nThe bill requires DHS to set any required hours of participation in FSET for\nable-bodied adults without dependents at the maximum hours allowed by the\nfederal government if able-bodied adults without dependents are required to\nparticipate in FSET. If DHS does this, it shall also set the required hours of\nparticipation in FSET at the maximum hours allowed by the federal government for\nable-bodied adults with dependents.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0180-ab2",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab2",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0180",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 2",
+        "title":"Relating to: statewide FoodShare employment and training program requirement for able-bodied adults. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB2",
+        "lrb_analysis":"This bill requires the Department of Health Services to require all able-bodied\nadults to participate in the FoodShare employment and training program, known as\nFSET, except for able-bodied adults who are caretakers of a child under the age of\nsix and able-bodied adults who are at least half-time students. FoodShare is also\nknown as the food stamp program and the federal Supplemental Nutrition\nAssistance Program and is administered by DHS. An able-bodied adult is 18 years\nof age or older but younger than 50 years of age, not pregnant, not exempt from a\nwork requirement under federal regulations, and not determined to be medically\ncertified as physically or mentally unfit for employment. Currently, able-bodied\nadults without dependents are required to comply with certain work requirements\nas a condition of FoodShare eligibility, though the FSET program is voluntary. The\n2017 Biennial Budget Act,\n2017 Wisconsin Act 59\n, specified that DHS may require\nable-bodied adults to participate in FSET and allowed DHS to require a subset of,\ninstead of all, able individuals who are 18 to 60 years of age and who are not\nWisconsin Works participants to participate in FSET, to the extent allowed by the\nfederal government.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0183-ab3",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab3",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0183",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 3",
+        "title":"Relating to: asset restrictions on eligibility for FoodShare, Wisconsin Works, and Wisconsin Shares. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB3",
+        "lrb_analysis":"This bill changes the financial eligibility requirements for Wisconsin Works\n(W-2), Wisconsin Shares, and FoodShare.\nUnder current law, the Department of Children and Families administers the\nW-2 program, which provides work experience and benefits for low-income\ncustodial parents who are at least 18 years old. Under current law, an individual is\nonly eligible for W-2 if he or she meets certain eligibility criteria, including that the\nindividual's family may not have more than $2,500 in liquid assets. Combined equity\nin vehicles up to $10,000 and a homestead are excluded from the calculation of liquid\nassets under current law. The bill specifies that a homestead is excluded from the\ncalculation of liquid assets if it is valued at no more than 200 percent of the statewide\nmedian value for homes, unless the individual qualifies for a hardship exemption\nestablished by DCF by rule. In addition, any agricultural land owned by the family\nis excluded when calculating the value of the homestead under the bill.\nUnder current law, an individual who is the parent of a child under the age of\n13 or, if the child is disabled, under the age of 19, who needs child care services to\nparticipate in various education or work activities, and who satisfies other eligibility\ncriteria may receive a child care subsidy for child care services under Wisconsin\nShares. Under current law, an individual is only eligible for Wisconsin Shares if he\nor she meets certain eligibility criteria, including that the individual's family may\nnot have more than $25,000 in liquid assets. The bill provides that an individual is\nnot eligible for Wisconsin Shares if his or her family owns more than one home or\nowns a home that is used as the individual's primary residence and that is valued at\nmore than 200 percent of the statewide median home value. Any agricultural land\nowned by the family is excluded when calculating the value of the primary residence\nunder the bill. The bill also specifies that an individual is not eligible for Wisconsin\nShares if his or her family owns personal vehicles with a combined equity value of\nmore than $20,000. These restrictions only apply to new applicants under Wisconsin\nShares under the bill.\nThe bill grants DCF the authority to promulgate a rule to establish a hardship\nexemption for the asset limitations for Wisconsin Shares. Under the bill, if an\nindividual qualifies for a hardship limitation under the rule promulgated by DCF,\nthe asset limitations established under the bill for Wisconsin Shares do not apply to\nthat individual.\nThe bill provides a similar asset-related restriction on eligibility for\nFoodShare. FoodShare, also known as the food stamp program and the federal\nSupplemental Nutrition Assistance Program, is administered by the Department of\nHealth Services. FoodShare provides benefits to eligible low-income households for\nthe purchase of food. As of July 1, 2018, unless the federal government disapproves,\nan individual who is not elderly, blind, or disabled and whose household has more\nthan $25,000 in liquid assets, such as cash or financial resources that can be\nconverted to cash without penalties, is ineligible for FoodShare benefits. The bill, to\nthe extent allowed under federal law, makes an individual who is not elderly or\ndisabled and who is at least 19 years of age ineligible to participate in FoodShare in\na month if the individual owns more than one home; the individual owns a primary\nresidence that is worth more than 200 percent of the statewide median home value,\nexcluding the value of agricultural land; or the combined equity value of vehicles,\nexcept those used for business purposes, owned by the individual is more than\n$20,000. The asset restriction does not apply to an individual who has a hardship\nexemption, if DHS promulgates rules regarding a hardship exemption.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0184-ab4",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab4",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0184",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 4",
+        "title":"Relating to: employment screening of and employability plans for residents in public housing. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB4",
+        "lrb_analysis":"Under this bill, to the extent allowed under federal law, the Department of\nAdministration shall require that public housing authorities do all of the following:\n1. Conduct screening of adult residents to determine whether a resident is\nable-bodied and either unemployed or underemployed.\n2. Create an employability plan for each resident the housing authority\ndetermines is able-bodied and either unemployed or underemployed and require the\nresident to participate in the plan.\n3. Require each resident the housing authority determines is able-bodied and\neither unemployed or underemployed to complete a questionnaire or other screening\ninstrument concerning the abuse of controlled substances. If, on the basis of\nscreening results, the housing authority determines that there is a reasonable\nsuspicion that a resident is abusing a controlled substance, the housing authority\nmust require the resident to undergo a test for the use of a controlled substance. If\na resident tests positive for the use of a controlled substance, the housing authority\nmust offer the resident the opportunity to participate in substance abuse treatment\nunless the resident has a valid prescription for the controlled substance.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0185-ab5",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab5",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0185",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 5",
+        "title":"Relating to: creating a pilot and permanent program for making periodic payments to eligible recipients of the earned income tax credit and making an appropriation. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB5",
+        "lrb_analysis":"This bill authorizes the creation of a pilot and a permanent program under\nwhich periodic payments of an eligible individual's or married couple's federal and\nstate earned income tax credit would be made to the claimant throughout the year,\ninstead of a single payment when the claimant files his or her income tax return.\nUnder the bill, the Department of Revenue must request that the Internal\nRevenue Service assist DOR in a two-year pilot program to make monthly payments\nto eligible recipients for EITC amounts such claimants would otherwise be eligible\nto claim on their federal income tax returns. If the IRS agrees to participate, DOR\nand the IRS must enter into an agreement about the operation of the program and\nthe responsibilities of the parties. If the IRS does not agree, the statute does not\napply.\nUnder the pilot program, the IRS would determine the amount of EITC that\ncould likely be claimed by 100 randomly selected residents of Wisconsin for taxable\nyears 2019 and 2020 and would forward that amount to DOR, for each taxable year.\nThe test group of 100 claimants would receive one-eleventh of their likely federal\ncredit amount each month, up to two-thirds of the maximum likely credit amount.\nGenerally, any remaining EITC for which a claimant would be eligible could be\nclaimed on the claimant's federal or state tax return.\nDOR is required to establish a second test group of 100 claimants who are likely\nto be eligible to claim the EITC for taxable years 2019 and 2020, who will receive their\nEITC after filing their individual income tax returns, and compare their financial\nstability to that of the other test group.\nFor taxable years 2021 and thereafter, if DOR can reach an agreement with the\nIRS on each party's responsibilities and duties and can reach an agreement on how\nthe program will operate, DOR must make the pilot program permanent for all\neligible EITC claimants, based on the parameters and specifications of the pilot\nprogram.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0186-ab6",
+                "option":"not voting",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":17,
+                "no":0,
+                "not voting":1
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab6",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":17,
+        "no_count":14,
+        "nv_count":1.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0186",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 6",
+        "title":"Relating to: payments based on performance for Wisconsin Works and FoodShare employment and training program contractors. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB6",
+        "lrb_analysis":"This bill requires the Department of Health Services to create and implement\na payment system based on performance for entities that perform administrative\nfunctions for the FoodShare employment and training program, known as FSET.\nThe bill specifies criteria for the performance outcomes on which the payment system\nmust be based.\nUnder current law, the Department of Children and Families is required to\nconsider certain criteria for performance bonuses for Wisconsin Works agencies.\nThis bill requires DCF to instead use those criteria for performance-based payments\nto Wisconsin Works agencies. The bill does not change the current prohibition for\nbasing any performance bonus payments on caseload decreases, or reduced spending\nby the Wisconsin Works agency, that are not directly attributable to placement of\nparticipants in unsubsidized employment.",
+        "counts":{
+            "yes":"17",
+            "no":"14",
+            "not voting":"1"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0187-ab7",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab7",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0187",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 7",
+        "title":"Relating to: pay for success contracting, establishment of pay for success trust fund, and making an appropriation. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB7",
+        "lrb_analysis":"This bill authorizes the Department of Administration to contract with a\nprivate service provider for payments to provide social, employment, or correctional\nservices to individuals. The bill also creates a nonlapsible trust fund to be known as\nthe \u201cpay for success trust fund,\u201d from which payments under such a contract are to\nbe made. The balance of the fund may not exceed $20,000,000 at any time.\nDOA may not execute a contract under the bill unless DOA determines that the\ncontract is expected to result in significant performance improvements or significant\nbudgetary savings for the state or a local governmental unit if the contract objectives\nare achieved. Additionally, each contract under the bill is subject to approval by the\nJoint Committee on Finance and must include all of the following:\n1. A requirement that a majority of the total contract payment must be\nconditioned on the service provider achieving certain performance measures\nspecified in the contract toward the outcome of the contract objectives.\n2. A defined objective procedure by which an independent evaluator is required\nto determine whether the performance measures have been achieved.\n3. A schedule of the amounts and timing of payments to be earned by the service\nprovider during each year or other specified period of the contract.\nThe bill also requires the Departments of Health Services, Corrections,\nChildren and Families, and Workforce Development to submit, after study, reports\nto the legislature concerning the programs those departments administer and advise\nwhether and how the kind of contracting provided for under the bill could be utilized\nas an alternative to current funding models for those agencies' provision of program\nservices.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0188-ab8",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab8",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0188",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 8",
+        "title":"Relating to: requiring child support compliance in the Medical Assistance program. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB8",
+        "lrb_analysis":"The bill prohibits certain able-bodied adults and able-bodied parents who\nrefuse to cooperate in determining the paternity of a child, establishing or enforcing\nany support order, or obtaining any other payments or property to which the adult\nor the child has rights from being eligible for the Medical Assistance program. The\nbill also prohibits certain parents who are delinquent in child support payments and\ndo not satisfy an exception specified in the bill or who refuse to cooperate in providing\nor obtaining support for their child from being eligible for the Medical Assistance\nprogram. Under the bill, a dependent child remains eligible for the Medical\nAssistance program even if a person charged with the care and custody of the\ndependent child is ineligible for the Medical Assistance program because he or she\ndid not comply with those requirements. Under current law, a person is required,\nas a condition of eligibility for Medical Assistance, to fully cooperate in good faith\nwith efforts directed at establishing the paternity of a nonmarital child and\nobtaining support payments or any other payments or property to which the person\nand the dependent child may have rights.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    },
+    {
+        "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+        "people":{
+            "ocd-person\/e43a45e3-6a0d-49a8-971d-ae0ef30a3201":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Rob Cowles",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2414.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/47edb1a6-950d-4d8f-b231-c72bdfe99f06":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Roger Roth",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2112.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f2288133-a8cf-48d2-abaa-5d59fa3a41ea":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"David Craig",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1897.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/e5e13795-0170-405f-95f3-407a483d5967":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Duey Stroebel",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2435.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f17d4b17-f64a-418e-a8e4-f25da47a1224":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Alberta Darling",
+                "party":"Republican",
+                "district":8,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2094.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/58fce515-61d1-434f-ba02-6e4c5127032d":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Terry Moulton",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1518.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/63d57eec-eb30-4900-bbac-e7152458077b":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Thomas Tiffany",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1922.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/555ef03c-d74b-484c-9c16-299fb5d5d6d5":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Scott L. Fitzgerald",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1901.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/7664451b-e1ca-44cf-bfa6-aa94c8089e27":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Luther S. Olsen",
+                "party":"Republican",
+                "district":14,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1912.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/80d876ec-ebdc-45e8-9964-79cf4e8ebe3a":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Leah Vukmir",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1530.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/82c2d686-98d3-4dc9-8655-4e61057c0922":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Jerry Petrowski",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2109.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/7cecc17d-a52f-47ee-8422-77dfacdfe1a9":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Janet Bewley",
+                "party":"Democratic",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2090.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/2a532097-b605-4d3e-90ce-d8ae3121a706":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Jennifer Shilling",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1918.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/72d01802-d461-49b7-b653-0b7f93f6bcfe":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Mark Miller",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1909.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/f38798d5-c1a0-4dd6-a55c-7309ad23999e":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Lena Taylor",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2436.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/66b92154-a4cc-41ba-97a5-aa848774b4fd":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Jon Erpenbach",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2095.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/e55d7794-feb8-459c-ba01-d98b76b2d501":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Janis Ringhand",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2021\/legislators\/senate\/2110.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/959c5165-daec-4840-bc88-86ea6ccdee5a":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Kathleen Vinehout",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2017\/legislators\/senate\/1529.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/10a2457b-8fe1-460b-8f36-8c702e8bde4e":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Dave Hansen",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1903.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/d9553bd0-fc0f-4095-8283-72ba055628c9":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Fred A. Risser",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1915.jpg",
+                "contact_url":null
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/20ec2d72-f7a5-4959-bfdc-a9344603d66c":{
+                "VOTE_EV_ID":"2018s-jan-sv0189-ab9",
+                "option":"no",
+                "name":"Patty Schachtner",
+                "party":"Democratic",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2019\/legislators\/senate\/1917.jpg",
+                "contact_url":null
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":14,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":18,
+                "no":0,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2018s-jan-ab9",
+        "date":"2018-02-20",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"pass",
+        "yes_count":18,
+        "no_count":14,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2017\/sv0189",
+        "source":"openstates",
+        "session_id":"2018s-jan",
+        "identifier":"AB 9",
+        "title":"Relating to: creation of a savings account program in the Medical Assistance program. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2017\/JR8\/AB9",
+        "lrb_analysis":"The bill requires the Department of Health Services to submit a waiver request\nto the federal government to establish and implement a savings account program in\nthe Medical Assistance program. The savings account program should be similar in\nfunction and operation to Health Savings Accounts, known as HSAs, which are\naccounts under federal law that are used to pay or reimburse certain medical\nexpenses. DHS must exclude from any requirement to have a savings account any\nindividual who is elderly, blind, or disabled or who is a child.",
+        "counts":{
+            "yes":"18",
+            "no":"14",
+            "not voting":"0"
+        }
+    }
+]

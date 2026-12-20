@@ -1,0 +1,341 @@
+[
+    {
+        "VOTE_EV_ID":"2026s1-sv0261-ab1",
+        "people":{
+            "ocd-person\/91a901ca-e295-4843-b368-e9da162c0ae4":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Julian Bradley",
+                "party":"Republican",
+                "district":28,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2412.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2805"
+            },
+            "ocd-person\/13728fa5-9484-4767-b642-8bf9adf80a8b":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"John Jagler",
+                "party":"Republican",
+                "district":13,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2420.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2814"
+            },
+            "ocd-person\/a1407176-afc6-45ce-ad6c-d7f69b5b3b78":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Rob Stafsholt",
+                "party":"Republican",
+                "district":10,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2434.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2828"
+            },
+            "ocd-person\/5fec547c-aff0-4c6c-880b-bc0f52d28e30":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Rachael Cabral-Guevara",
+                "party":"Republican",
+                "district":19,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2562.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2806"
+            },
+            "ocd-person\/79d7550b-bb75-453b-bfd7-3f273debe3e4":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Jesse James",
+                "party":"Republican",
+                "district":23,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2563.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2815"
+            },
+            "ocd-person\/13416c83-b50d-4578-b721-83ff5c1486ad":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Patrick Testin",
+                "party":"Republican",
+                "district":24,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2437.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2830"
+            },
+            "ocd-person\/c67b7b29-0932-4667-bb92-63f46cdfaef0":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Mary Felzkowski",
+                "party":"Republican",
+                "district":12,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2417.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2809"
+            },
+            "ocd-person\/be7a6f06-6d2c-49d1-908d-451adef564eb":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Devin LeMahieu",
+                "party":"Republican",
+                "district":9,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2425.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2820"
+            },
+            "ocd-person\/365aa5a9-3584-4baa-86b5-51f096764f69":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Cory Tomczyk",
+                "party":"Republican",
+                "district":29,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2567.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2831"
+            },
+            "ocd-person\/a0284290-ef4c-4f10-a5be-485115057ab5":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Dan Feyen",
+                "party":"Republican",
+                "district":20,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2418.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2838"
+            },
+            "ocd-person\/c405ad68-fdbd-43fe-abc2-f449f33c89b0":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Howard Marklein",
+                "party":"Republican",
+                "district":17,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2426.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2821"
+            },
+            "ocd-person\/b2ad4345-9408-4238-a1f9-13e747f599b3":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Van Wanggaard",
+                "party":"Republican",
+                "district":21,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2438.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2832"
+            },
+            "ocd-person\/b0101cd0-ad49-466b-a46e-8bb8671cb709":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Andr\u00e9 Jacque",
+                "party":"Republican",
+                "district":1,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2419.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2813"
+            },
+            "ocd-person\/003644e8-cb82-45c6-b875-e52bc28424bb":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Romaine Quinn",
+                "party":"Republican",
+                "district":25,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2564.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2824"
+            },
+            "ocd-person\/86a5289a-d18f-4869-ac53-432022c7f9c7":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"yes",
+                "name":"Eric Wimberger",
+                "party":"Republican",
+                "district":2,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2439.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2835"
+            },
+            "ocd-person\/5afcecdf-8000-4e54-bcf2-329f919ed0bd":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Tim Carpenter",
+                "party":"Democratic",
+                "district":3,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2413.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2807"
+            },
+            "ocd-person\/eba6f26b-65c9-42fe-a8a5-09e11c8d089a":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"LaTonya Johnson",
+                "party":"Democratic",
+                "district":6,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2421.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2816"
+            },
+            "ocd-person\/784b437c-b5d1-4adc-909a-2bc28c9d6e88":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Melissa Ratcliff",
+                "party":"Democratic",
+                "district":16,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2546.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2837"
+            },
+            "ocd-person\/73b2bf4c-54e5-4da3-9a8c-c2c5bf4f102d":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Kristin Dassler-Alfheim",
+                "party":"Democratic",
+                "district":18,
+                "image_url":"https:\/\/s3.amazonaws.com\/ballotpedia-api4\/files\/thumbs\/200\/300\/KristinAlfheim2024.jpeg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2841"
+            },
+            "ocd-person\/8d93f6ba-19eb-4684-a47d-6de08e009741":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Chris Kapenga",
+                "party":"Republican",
+                "district":33,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2422.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2817"
+            },
+            "ocd-person\/967afe3c-119d-4051-a8b1-674f328c4775":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Kelda Roys",
+                "party":"Democratic",
+                "district":26,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2432.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2825"
+            },
+            "ocd-person\/798979da-9683-41b4-b663-d5c73ec93364":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Dora Drake",
+                "party":"Democratic",
+                "district":4,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/assembly\/2462.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2836"
+            },
+            "ocd-person\/c7bbb253-91be-4cf1-ab53-ab7c1d902b48":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Sarah Keyeski",
+                "party":"Democratic",
+                "district":14,
+                "image_url":"https:\/\/s3.amazonaws.com\/ballotpedia-api4\/files\/thumbs\/200\/300\/SarahKeyeski24.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2840"
+            },
+            "ocd-person\/8a1ee7b3-8450-45b4-a1cf-5e05788c0653":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Jeff Smith",
+                "party":"Democratic",
+                "district":31,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2433.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2826"
+            },
+            "ocd-person\/225f946c-4812-435d-83f1-dad22a2fb0d6":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Jodi Habush Sinykin",
+                "party":"Democratic",
+                "district":8,
+                "image_url":"https:\/\/s3.amazonaws.com\/ballotpedia-api4\/files\/thumbs\/200\/300\/Jodi_Habush_Sinykin.PNG",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2839"
+            },
+            "ocd-person\/48d90383-6c55-47c7-979c-2b95a806ec4c":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Chris Larson",
+                "party":"Democratic",
+                "district":7,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2424.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2819"
+            },
+            "ocd-person\/3bd551f3-a086-4f32-9a6e-31d04d0529ce":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Mark Spreitzer",
+                "party":"Democratic",
+                "district":15,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2561.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2827"
+            },
+            "ocd-person\/57a316e3-b233-4460-abf5-193dd042291f":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Dianne Hesselbein",
+                "party":"Democratic",
+                "district":27,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2566.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2811"
+            },
+            "ocd-person\/0301a2cd-37fc-46f6-948a-f1fade57b5c0":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Steve Nass",
+                "party":"Republican",
+                "district":11,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2427.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2822"
+            },
+            "ocd-person\/5d4675a4-34f3-47ea-8821-69669a2a8d05":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Jamie Wall",
+                "party":"Democratic",
+                "district":30,
+                "image_url":"https:\/\/s3.amazonaws.com\/ballotpedia-api4\/files\/thumbs\/200\/300\/JamieWall2024.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2842"
+            },
+            "ocd-person\/49d245a5-ad19-46cf-9857-581573c0b99b":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Rob Hutton",
+                "party":"Republican",
+                "district":5,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2560.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2812"
+            },
+            "ocd-person\/1c95c957-d9c9-4905-8dc6-37b13272c1f0":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Brad Pfaff",
+                "party":"Democratic",
+                "district":32,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2429.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2823"
+            },
+            "ocd-person\/dc69e926-a090-4561-bb0f-2f81ec0dc977":{
+                "VOTE_EV_ID":"2026s1-sv0261-ab1",
+                "option":"no",
+                "name":"Bob Wirch",
+                "party":"Democratic",
+                "district":22,
+                "image_url":"https:\/\/docs.legis.wisconsin.gov\/2023\/legislators\/senate\/2440.jpg",
+                "contact_url":"https:\/\/docs.legis.wisconsin.gov\/2025\/legislators\/senate\/2834"
+            }
+        },
+        "counts_by_party":{
+            "Democratic":{
+                "yes":0,
+                "no":15,
+                "not voting":0
+            },
+            "Republican":{
+                "yes":15,
+                "no":3,
+                "not voting":0
+            },
+            "Independent":{
+                "yes":0,
+                "no":0,
+                "not voting":0
+            }
+        },
+        "BILL_ID":"2026s1-ab1",
+        "date":"2026-05-13",
+        "chamber":"upper",
+        "motion":"CONCURRENCE",
+        "result":"fail",
+        "yes_count":15,
+        "no_count":18,
+        "nv_count":0.0,
+        "source_url":"https:\/\/docs.legis.wisconsin.gov\/document\/votes\/2025\/sv0261",
+        "source":"openstates",
+        "session_id":"2026s1",
+        "identifier":"AB 1",
+        "title":"Relating to: an income tax subtraction for qualified tips and for qualified overtime compensation; state aid for school districts; surplus refund payments; increasing funding for special education and school age parents programs; state aid to technical colleges and the technical college district revenue limit; and making an appropriation. (FE)",
+        "text_url":"https:\/\/docs.legis.wisconsin.gov\/document\/proposaltext\/2025\/MY6\/AB1",
+        "lrb_analysis":"Funding for special education and school age parents programs\nThis bill provides an additional $85,000,000 in fiscal year 2025-26 and $230,000,000 in fiscal year 2026-27 for special education and school age parents programs. Under current law, the state reimburses the full cost of special education for children in hospitals and convalescent homes for orthopedically disabled children. After those costs are paid, the state reimburses school boards, operators of independent charter schools, cooperative educational service agencies (CESAs), and county children with disabilities education boards (CCDEBs) for costs incurred to provide special education and related services to children with disabilities and for school age parents programs (eligible costs) from the amount remaining in the appropriation at a rate that distributes the full amount appropriated.\nThe amount appropriated for special education and school age parents programs in the biennial budget was estimated to provide a proration rate of 42 percent in fiscal year 2025-26 and 45 percent in fiscal year 2026-27. However, on November 17, 2025, the Department of Public Instruction notified school districts and other eligible entities that the interim proration rate is 35 percent due to an increase in projected eligible costs during the 2025-27 fiscal biennium. By increasing the amount appropriated for these aid programs, the bill increases the proration rate for aid for eligible costs to an estimated 42 percent in fiscal year 2025-26 and an estimated 50 percent in fiscal year 2026-27.\nCurrently, DPI provides 1) special education aid to school districts, independent charter schools, CESAs, and CCDEBs; 2) aid for school districts, CESAs, and CCDEBs for providing physical or mental health treatment services to private school and tribal school pupils; and 3) aid for school age parents programs to school districts only.\nPer pupil aid; state aid\nUnder current law, per pupil aid is a categorical aid paid to school districts. Per pupil aid is funded from a sum sufficient appropriation and is not considered state aid for purposes of revenue limits. Under current law, the amount of per pupil aid paid to a school district is calculated using a three-year average of the number of pupils enrolled in the school district and a per pupil amount set by law. For purposes of this categorical aid, the number of pupils enrolled in a school district does not include pupils enrolled in an independent charter school. Currently, the per pupil amount is $742. This aid is paid to school districts on the fourth Monday in March.\nThe bill creates a second per pupil aid for school districts that is funded from a sum certain appropriation and is considered state aid for purposes of revenue limits (per pupil state aid). Under the bill, beginning in the 2026-27 school year, the per pupil amount of per pupil state aid is determined by dividing the amount appropriated for per pupil state aid for the current school year by a three-year average of the number of pupils enrolled statewide. The per pupil amount is then multiplied by a three-year average of the number of pupils enrolled in a school district. For purposes of per pupil state aid, the number of pupils enrolled in a school district includes pupils enrolled in an independent charter school other than a legacy independent charter school. The bill appropriates $302,500,000 for per pupil state aid in the 2026-27 school year. Finally, the bill requires per pupil state aid to be paid on a schedule that is similar to the distribution schedule for equalization aids.\nState aid to technical colleges and the technical college district revenue limit\nThe bill increases state funding for technical colleges and reduces by an equivalent amount the revenue that technical college district boards may generate from the property tax levy.\nUnder current law, with certain exceptions, a technical college district board may not increase its revenue each school year by more than the greater of 1) 0 percent or 2) the percentage change in the district\u2019s equalized value due to new construction, less improvements removed, between the previous year and the current year. The amount of this limit is called the \u201cvaluation factor.\u201d A district board\u2019s revenue is the sum of its tax levy for operations and the amount of aid it receives for property tax relief and tax-exempt personal property.\nThe bill increases the amount of state aid annually distributed to technical college district boards by $50,000,000, which also results in an equivalent reduction in the amount of the property tax levy authorized for technical college district boards.\nIncome tax subtraction for qualified tips\nThe bill creates an income tax subtraction for qualified tips that a claimant may deduct on the claimant\u2019s federal income tax return. Under current federal law, a person may deduct certain qualified tips from the person\u2019s income for federal income tax purposes. Federal law generally defines \u201cqualified tips\u201d as cash or charged tips received by an individual in an occupation that traditionally and customarily receives tips, as determined by the secretary of the U.S. Department of the Treasury. Under current federal law, the federal deduction for qualified tips sunsets after tax year 2028. The bill contains no sunset for the subtraction for qualified tips.\nIncome tax subtraction for qualified overtime compensation\nThe bill creates an income tax subtraction for qualified overtime compensation that a claimant may deduct on the claimant\u2019s federal income tax return. Under current federal law, a person may deduct certain qualified overtime compensation from the person\u2019s income for federal income tax purposes. Federal law generally defines \u201cqualified overtime compensation\u201d as overtime compensation paid to a person under the federal Fair Labor Standards Act that is in excess of the person\u2019s regular rate of pay. Under current federal law, the federal deduction for qualified overtime compensation sunsets after tax year 2028. The bill contains no sunset for the subtraction for qualified overtime compensation.\nSurplus refund payments\nThe bill provides a surplus refund payment to taxpayers who filed a Wisconsin individual income tax return for tax year 2024 and who owed Wisconsin individual income tax for that year. The payment is $600 for married persons filing a joint return and $300 for all other individuals. The payment may not exceed the amount of the taxpayer\u2019s 2024 net income tax liability. No payment may be paid to any of the following: 1) taxpayers who were a dependent of another taxpayer in tax year 2024; 2) certain taxpayers who are deceased; or 3) part-year residents or nonresidents whose Wisconsin income in tax year 2024 was less than 90 percent of total income.\nUnder the bill, the Department of Revenue must identify taxpayers who are eligible to receive the payments and the Department of Administration must issue the payments without taxpayers having to take any further action. The bill requires that DOA issue the payments no later than September 15, 2026. A taxpayer who does not receive the amount of payment for which he or she is eligible may file a claim by using a portal on DOR\u2019s website. No claims may be filed after December 15, 2026.\nBecause this bill relates to an exemption from state or local taxes, it may be referred to the Joint Survey Committee on Tax Exemptions for a report to be printed as an appendix to the bill.",
+        "counts":{
+            "yes":"15",
+            "no":"18",
+            "not voting":"0"
+        }
+    }
+]

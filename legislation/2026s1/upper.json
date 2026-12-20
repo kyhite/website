@@ -1,0 +1,11 @@
+
+---
+layout: tablepage
+title: Leg 2025
+
+session: "2026s1"
+chamber: "upper"
+permalink: /legislation/2026s1/upper
+---
+
+{% include legislators/index.html  %}
