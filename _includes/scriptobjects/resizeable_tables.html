@@ -1,5 +1,9 @@
 <script>
-
+  function ImplementresizedColumn(th, width, sourcefrom) {
+    console.log(sourcefrom , ": ",width , " : ",  th);
+    th.style.setProperty('--contents-width', width);
+    new DataTable.Api('#leg-table-results').columns.adjust().draw();
+  }
   function makeTableResizableAndSortable(table) {
     const tableBody = table.querySelector('tbody');
 
@@ -43,7 +47,8 @@
           const target = event.target;
           const width = parseFloat(target.style.width) || 0;
           // target.style.width = width + event.dx + 'px';
-          target.style.setProperty('--contents-width',  width + event.dx + 'px');
+          ImplementresizedColumn(target, width, "line 49");
+          // target.style.setProperty('--contents-width',  width + event.dx + 'px');
           // leg_data_table.columns.adjust().draw();
         },
       },
@@ -73,9 +78,12 @@
 
       const mouseMoveHandler = function (e) {
         const dx = e.clientX - x;
-        // col.style.width = `${w + dx}px`;
-        col.style.setProperty('--contents-width',  `${w + dx}px`);
-        new DataTable.Api('#leg-table-results').columns.adjust().draw();
+        let newWidth = `${w + dx}px`;
+        // col.style.width = 
+        ImplementresizedColumn(col, newWidth, "line 82");
+
+        // col.style.setProperty('--contents-width',  `${w + dx}px`);
+        // new DataTable.Api('#leg-table-results').columns.adjust().draw();
       };
 
 

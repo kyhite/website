@@ -1,15 +1,15 @@
-@mixin sticky-table-row() {
+@mixin sticky-table-row($pixelStart:0px) {
     position: sticky;
-  top: 0;
+  top: $pixelStart;
   background-color: #ffffff; /* Prevents table body text from showing through */
-  z-index: 2; /* Keeps the header above scrolling content */
+  z-index: 3; /* Keeps the header above scrolling content */
 }
 
 @mixin sticky-table-column() {
     position: sticky;
     
     background:#ddd;
-    z-index:3;
+    z-index: 2;
 
     
     
@@ -76,24 +76,14 @@
 :root {
     --row-index-results: "100px";
 }
-
+// #leg-table-results_wrapper > .dt-layout-row {
+// padding-top:0px;
+// padding-bottom:0px;
+// }
  #leg-table-results {
-    
-
 
     //  border-color: black;
     width:100%;
-    th {
-        --contents-width: 100px;
-        .th-contents {
-            max-width:var(--contents-width)!important;
-            min-width:var(--contents-width)!important;
-            width: var(--contents-width)!important;
-        }
-    }
-
-    
-
     .row-index {
         
         p {
@@ -101,12 +91,10 @@
             margin:0px;
             font-size: smaller;
         }
-
-        
         // .row-index-contents {
-            // max-height:var(--row-index-results);
-            // min-height:var(--row-index-results);
-            // height: var(--row-index-results);
+        //     max-height:var(--row-index-results);
+        //     min-height:var(--row-index-results);
+        //     height: var(--row-index-results);
 
         // }
         
@@ -118,9 +106,22 @@
     // border: var(--resource-table-outer-border);
     th {
         border: var(--resource-table-inner-border);
+        --contents-width: 100px;
+        // .th-contents {
+        //     max-width:var(--contents-width)!important;
+        //     min-width:var(--contents-width)!important;
+        //     width: var(--contents-width)!important;
+        // }
+        // padding:2px;
+        // div {
+        //     text-align: center;
+            
+        // }
+        
 
         // border: var(--resource-table-outer-border);
     }
+    
 
     
     td {
@@ -134,9 +135,9 @@
     }
 
     thead {
-        @include sticky-table-row;
+        // @include sticky-table-row;
 
-        // @include table-sticky-row();
+
         
         
 
@@ -151,18 +152,19 @@
     
 }
 .scrollabletable {
-     overflow-y: scroll;
+    //  overflow-y: scroll;
 // overflow-x: scroll;
-height: 90vh
+// height: 90vh
 
 
 }
 
 
 .dt-layout-table {
-    //  overflow-y: scroll;
+     overflow-y: scroll;
 overflow-x: scroll;
-// height: "100%";
+height: 90vh;
+// height: 50vh;
 
 
 }

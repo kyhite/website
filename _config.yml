@@ -31,8 +31,6 @@ github_username:  kyhite
 # Build settings
 theme: minima
 
-# plugins:
-#   - jekyll-feed
 destination: ./kyhite.github.io
 
 # Exclude from processing.
