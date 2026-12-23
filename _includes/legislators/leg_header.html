@@ -3,7 +3,8 @@
 
 <thead>
     <tr>
-        <th colspan="2"></th>
+        
+        <th class="sticky-column-index"></th><th></th>
 
        
         <th class="border-right border-left" colspan="3"><div class="th-contents">Democrat</div></th>
@@ -12,7 +13,7 @@
         {% include legislators/legislature_name_header.html session=session_var chamber=chamber_var %}
     </tr>
     <tr>
-        <th class="sticky-column border-right border-left" rowspan="2"><div class="th-contents">Vote Info</div></th>
+        <th class="sticky-column-index sticky-column border-right border-left" rowspan="2"><div class="th-contents">Vote Info</div></th>
 
         
         <th class="border-right border-left" rowspan="2"><div class="th-contents">Date</div></th>

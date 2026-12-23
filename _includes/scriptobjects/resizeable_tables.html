@@ -10,10 +10,12 @@
     col.style.width = width;
     col.style.minWidth = width;
     col.style.maxWidth = width;
+
+    
     // console.log(table.querySelector())
 
     // th.style.setProperty('--contents-width', width);
-    // new DataTable.Api('#leg-table-results').columns.adjust().draw();
+    new DataTable.Api('#leg-table-results').columns.adjust().draw();
   }
   function makeTableResizableAndSortable(table) {
     const tableBody = table.querySelector('tbody');
@@ -25,45 +27,45 @@
 
     // Make columns and table header cells draggable using interact.js
     const headers = table.querySelectorAll('th');
-    interact(headers).draggable({
-      // Enable both left and right edges for dragging
-      edges: { left: true, right: true, bottom: false, top: false },
-      listeners: {
-        start(event) {
-          const target = event.target;
-          target.classList.add('dragging');
-        },
-        move(event) {
-          const target = event.target;
-          const dx = event.dx;
-          target.style.transform = `translate(${dx}px)`;
-        },
-        end(event) {
-          const target = event.target;
-          target.style.transform = '';
-          target.classList.remove('dragging');
-        },
-      },
-    }).resizable({
-      // Enable right edge for resizing
-      edges: { right: true },
-      restrictEdges: {
-        outer: 'parent',
-      },
-      restrictSize: {
-        min: { width: 50 },
-      },
-      listeners: {
-        move(event) {
-          const target = event.target;
-          const width = parseFloat(target.style.width) || 0;
-          // target.style.width = width + event.dx + 'px';
-          ImplementresizedColumn(target, width, "line 49");
-          // target.style.setProperty('--contents-width',  width + event.dx + 'px');
-          // leg_data_table.columns.adjust().draw();
-        },
-      },
-    });
+    // interact(headers).draggable({
+    //   // Enable both left and right edges for dragging
+    //   edges: { left: true, right: true, bottom: false, top: false },
+    //   listeners: {
+    //     start(event) {
+    //       const target = event.target;
+    //       target.classList.add('dragging');
+    //     },
+    //     move(event) {
+    //       const target = event.target;
+    //       const dx = event.dx;
+    //       target.style.transform = `translate(${dx}px)`;
+    //     },
+    //     end(event) {
+    //       const target = event.target;
+    //       target.style.transform = '';
+    //       target.classList.remove('dragging');
+    //     },
+    //   },
+    // }).resizable({
+    //   // Enable right edge for resizing
+    //   edges: { right: true },
+    //   restrictEdges: {
+    //     outer: 'parent',
+    //   },
+    //   restrictSize: {
+    //     min: { width: 50 },
+    //   },
+    //   listeners: {
+    //     move(event) {
+    //       const target = event.target;
+    //       const width = parseFloat(target.style.width) || 0;
+    //       // target.style.width = width + event.dx + 'px';
+    //       ImplementresizedColumn(target, width, "line 49");
+    //       // target.style.setProperty('--contents-width',  width + event.dx + 'px');
+    //       // leg_data_table.columns.adjust().draw();
+    //     },
+    //   },
+    // });
   };
 
   function createResizableColumn (col, resizer) {
