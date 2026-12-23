@@ -18,6 +18,14 @@
 
     "data": [
         {
+        "Title": "BadgerPolitics", 
+        "Tags": [
+"Open Source", "Wisconsin"
+        ], 
+        "Description": ["Free, independent tracker of Wisconsin politics: bills, votes, campaign finance, elections, and city councils, plus Wisconsin's members of Congress. Built from official public records, with open data and a free API."],
+        "Link": "https://badgerpolitics.org/"
+    },
+        {
         "Title": "FreeSurfer", 
         "Tags": [
 "Academia", "Open Source", "Software"
