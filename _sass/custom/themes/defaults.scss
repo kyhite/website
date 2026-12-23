@@ -107,7 +107,9 @@
 
 }
 
-
+[data-theme=minimal-theme], .minimal-theme {
+@include default-settings();
+}
 
 // [data-theme=""]{
 // @include default-settings();

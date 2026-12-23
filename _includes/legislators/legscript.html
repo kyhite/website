@@ -2,10 +2,10 @@
    
 function initDataTable() {
     DataTable.datetime('YYYY-MMM-D');
-   new DataTable('#leg-table-results', {
+   var leg_data_table = new DataTable('#leg-table-results', {
       pageLength: 10,
       layout: {
-        topStart: 'searchBuilder',
+        // topStart: 'searchBuilder',
         // topEnd: 'paging'
       },
       format: 'D MMM YYYY'
@@ -22,6 +22,22 @@ function initDataTable() {
 	// 	depthLimit: 2
 	// }
    });
+
+var colResize = {
+    isEnabled: true,
+    // isResizable: function (column) {
+    //     return true;
+    // },
+    onResizeStart: function (column, columns) {
+        console.log("is resizing!!");
+    }
+}
+   new $.fn.dataTable.ColResize(leg_data_table, colResize);
+
+
+
+// Available methods:
+// table.colResize.enable();  // enable plugin (i.e. when options was isEnabled: false)
 }
 
 initDataTable();
