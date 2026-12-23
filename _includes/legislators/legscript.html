@@ -2,12 +2,13 @@
    
 function initDataTable() {
     DataTable.datetime('YYYY-MMM-D');
-   new DataTable('#leg-table-results', {
+   var leg_data_table = new DataTable('#leg-table-results', {
       pageLength: 10,
       layout: {
-        topStart: 'searchBuilder',
+        top1: 'searchBuilder',
         // topEnd: 'paging'
       },
+      
       format: 'D MMM YYYY'
 
 
@@ -17,11 +18,15 @@ function initDataTable() {
 	// 		visible: false
 	// 	}
 	// ]
-   ,titleRow: 1
+   ,titleRow: 1,
+   
    // searchBuilder: {
 	// 	depthLimit: 2
 	// }
    });
+   
+   // console.log(leg_data_table.table().container());
+// console.log("datatable search builder is done!!")
 }
 
 initDataTable();

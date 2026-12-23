@@ -63,6 +63,7 @@ exclude:
   - .obsidian/
   - .git
   - package.json
+  # - _data/legislation
 #   - .sass-cache/
 #   - .jekyll-cache/
 #   - gemfiles/
@@ -73,3 +74,7 @@ exclude:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# include:
+#   - _data/legislation/legislators/2025
+#   - _data/legislation/votes/2025

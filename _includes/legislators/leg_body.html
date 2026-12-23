@@ -9,19 +9,20 @@
 {% for vote in votes %}
 <tr>
     <td class="sticky-column row-index">
-        <p class="vote-url">
+        <div class="row-index-contents">
+        <p>
             {% assign votearr = vote.source_url | join:"" | split:"/" %}
-            Vote <a  href="{{vote.source_url}}">
-                    {{votearr.last}}
-            </a>
+            Vote {{votearr.last}} : <a class="vote-url"  href="{{vote.source_url}}">
+                Link
+                    
+            </a> ,  <a class="vote-proposal-url" href="{{vote.text_url}}"> Proposal Text</a>
         </p>
         <p class="vote-title">
             {{vote.BILL_ID}}: {{vote.title}}
             
         </p>
-        <p class="vote-title">
-            <a href="{{vote.text_url}}">Link</a>
-        </p>
+        
+        </div>
         
         
         </td>
