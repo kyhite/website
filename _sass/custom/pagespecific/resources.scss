@@ -1,19 +1,20 @@
-#table-results-container {
-    background-color: var(--resource-table-background-color);
+@mixin get-table-setup() {
+ background-color: var(--resource-table-background-color);
     border-width: 0px;
+}
+#table-results-container {
+   @include get-table-setup;
     // width:80vh;
 
 
 }
 #table-results_wrapper {
-    width:95%;
+    // width:95%;
 }
 .dt-layout-row {
     padding:1em;
 }
-.dt-layout-table {
-    // padding:0px;
-}
+
 #table-results {
     //  border-color: black;
     // width:100%;

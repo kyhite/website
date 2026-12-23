@@ -1,3 +1,6 @@
+@use "custom/pagespecific/resources.scss";
+
+
 @mixin sticky-table-row() {
     position: sticky;
   top: 0;
@@ -11,6 +14,29 @@
     background:#ddd;
     
   }
+
+
+  #table-results-container-leg {
+    @include resources.get-table-setup;
+    // & div:nth-child(n + 1) {
+    //     background-color: blue;
+    // }
+
+    // & div > div:nth-child(1) {
+    //     background-color: red;
+    // }
+    .dt-layout-row:nth-child(-n + 2) {
+        width:unset;
+        //  background-color: red;
+         
+        padding-top:0;
+        padding-bottom:0;
+        // @include sticky-table-column;
+        // left:0;
+    }
+    
+}
+
 .nopadding-vertical {
     padding-top: 0px!important;
     padding-bottom: 0px!important;
@@ -74,6 +100,13 @@
             cursor: col-resize;
 
         }
+        --contents-width:100px;
+        & * {
+            min-width: var(--contents-width);
+            width: var(--contents-width);
+            max-width: var(--contents-width);
+
+        }
         // border: var(--resource-table-outer-border);
     }
 
@@ -94,6 +127,7 @@
         
 
     }
+
     
     background-color: white;
     color:black;

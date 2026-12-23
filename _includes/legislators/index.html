@@ -4,7 +4,7 @@
    <headerWindow>
       <h1>{{page.title}}</h1>
    </headerWindow>
-<div id="table-results-container" class="scrollabletable" >
+<div id="table-results-container-leg" class="scrollabletable resizeableContainer" >
 
    
 
@@ -23,4 +23,5 @@
 <div class="page-end"></div>
 </div>
  {% include legislators/legscript.html session=session_var chamber=chamber_var %}
+ {% include scriptobjects/resizeable_tables.html resizeId="leg-table-results" %}
 </vstack>
