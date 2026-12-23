@@ -1,8 +1,19 @@
 <script>
-  function ImplementresizedColumn(th, width, sourcefrom) {
-    console.log(sourcefrom , ": ",width , " : ",  th);
-    th.style.setProperty('--contents-width', width);
-    new DataTable.Api('#leg-table-results').columns.adjust().draw();
+  function ImplementresizedColumn(th, width,sourcefrom) {
+    let _dtColumn = th.dataset.dtColumn;
+    let table = th.parentElement.parentElement.parentElement;
+    
+
+    console.log(sourcefrom , ": ",width , " : ",  th.dataset.dtColumn);
+    let col = table.querySelector("colgroup").querySelector(`[data-dt-column="${_dtColumn}"]`);
+    console.log("parent? ==", col);
+    col.style.width = width;
+    col.style.minWidth = width;
+    col.style.maxWidth = width;
+    // console.log(table.querySelector())
+
+    // th.style.setProperty('--contents-width', width);
+    // new DataTable.Api('#leg-table-results').columns.adjust().draw();
   }
   function makeTableResizableAndSortable(table) {
     const tableBody = table.querySelector('tbody');

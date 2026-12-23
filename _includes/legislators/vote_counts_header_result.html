@@ -1,4 +1,4 @@
 {% assign rowspan = include.rowspan | default: 1 %} 
 {% assign colspan = include.colspan | default: 1 %} 
-<th class="border-left" colspan="{{colspan}}" rowspan="{{rowspan}}">yes</th>
-<th colspan="{{colspan}}" rowspan="{{rowspan}}">no</th><th class="border-right" colspan="{{colspan}}" rowspan="{{rowspan}}">not-voting</th>
+<th class="border-left" colspan="{{colspan}}" rowspan="{{rowspan}}"><div class="th-contents">yes</div></th>
+<th colspan="{{colspan}}" rowspan="{{rowspan}}"><div class="th-contents">no</div></th><th class="border-right" colspan="{{colspan}}" rowspan="{{rowspan}}"><div class="th-contents">yes</div></th>

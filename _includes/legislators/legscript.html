@@ -25,19 +25,6 @@ function initDataTable() {
 	// }
    });
 
-var colResize = {
-    isEnabled: true,
-    // isResizable: function (column) {
-    //     return true;
-    // },
-    onResizeStart: function (column, columns) {
-        console.log("is resizing!!");
-    }
-}
-   new $.fn.dataTable.ColResize(leg_data_table, colResize);
-
-
-
 // Available methods:
 // table.colResize.enable();  // enable plugin (i.e. when options was isEnabled: false)
 }
