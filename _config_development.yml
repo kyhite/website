@@ -1,0 +1,11 @@
+exclude: 
+  - _data/legislation/*
+  - legislation/
+
+
+include:
+  # - _data/legislation/legislators/2025/
+  # - _data/legislation/votes/2025/
+  - legislation/2025/legislature_2025_lower.html
+  - legislation/2025/legislature_2025_upper.html
+  - legislation/index.html

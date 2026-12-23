@@ -24,15 +24,8 @@ description: >- # this means to ignore newlines until "baseurl:"
  Because Change Starts with Us.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://kyhite.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
 github_username:  kyhite
-# minima:
-  # skin: dark
-# Build settings
-theme: minima
 
-# plugins:
-#   - jekyll-feed
 destination: ./kyhite.github.io
 
 # Exclude from processing.
@@ -63,13 +56,13 @@ exclude:
   - .obsidian/
   - .git
   - package.json
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
