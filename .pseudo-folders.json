@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "folders": [
+    {
+      "id": "1798081967567",
+      "name": "HTML",
+      "realFolders": [
+        "/Users/kb/labwork/self_work_local/website/_includes",
+        "/Users/kb/labwork/self_work_local/website/Resume.html",
+        "/Users/kb/labwork/self_work_local/website/Resources.html",
+        "/Users/kb/labwork/self_work_local/website/Home.html",
+        "/Users/kb/labwork/self_work_local/website/Art.html",
+        "/Users/kb/labwork/self_work_local/website/About.html",
+        "/Users/kb/labwork/self_work_local/website/_layouts"
+      ],
+      "childIds": []
+    },
+    {
+      "id": "1798082313195",
+      "name": "SASS",
+      "realFolders": ["/Users/kb/labwork/self_work_local/website/_sass", 
+    "/Users/kb/labwork/self_work_local/website/.pseudo-folders.37.json"
+  ],
+      "childIds": []
+    }
+  ]
+}

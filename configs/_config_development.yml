@@ -9,3 +9,7 @@ include:
   - legislation/2025/legislature_2025_lower.html
   - legislation/2025/legislature_2025_upper.html
   - legislation/index.html
+
+sass:
+  style: nested
+  sourcemap: inline

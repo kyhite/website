@@ -10,7 +10,7 @@
         <th class="border-right border-left" colspan="3"><div class="th-contents">Democrat</div></th>
         <th class="border-right border-left"  colspan="3"><div class="th-contents">Republican</div></th>
         <th class="border-right border-left" colspan="3"><div class="th-contents">All</div></th>
-        {% include legislators/legislature_name_header.html session=session_var chamber=chamber_var %}
+        {% include legislators/header/legislature_name_header.html session=session_var chamber=chamber_var %}
     </tr>
     <tr>
         <th class="sticky-column-index sticky-column border-right border-left" rowspan="2"><div class="th-contents">Vote Info</div></th>
@@ -19,16 +19,16 @@
         <th class="border-right border-left" rowspan="2"><div class="th-contents">Date</div></th>
         
         
-        {% include legislators/vote_counts_header_result.html rowspan=2%}
-        {% include legislators/vote_counts_header_result.html rowspan=2%}
-        {% include legislators/vote_counts_header_result.html rowspan=2%}
-         {% include legislators/legNames.html session=session_var chamber=chamber_var %}
+        {% include legislators/header/vote_counts_header_result.html rowspan=2%}
+        {% include legislators/header/vote_counts_header_result.html rowspan=2%}
+        {% include legislators/header/vote_counts_header_result.html rowspan=2%}
+         {% include legislators/header/legNames.html session=session_var chamber=chamber_var %}
 
         
 			</tr>
 
             <tr>
-                 {% include legislators/leg_parties.html session=session_var chamber=chamber_var  %}
+                 {% include legislators/header/leg_parties.html session=session_var chamber=chamber_var  %}
             </tr>
 
 

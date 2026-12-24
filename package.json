@@ -1,11 +1,17 @@
 {
     "scripts": {
         "commitchanges": "git add --all && git commit '$1' && git push",
-        "noedit": "git add --all && git commit --amend --no-edit && git push --force", 
-        "build": "JEKYLL_ENV=production bundle exec jekyll build",
-        "dev": "bundle exec jekyll serve --livereload --incremental --config _config.yml,_config_development.yml",
+        "noedit": "git add --all && git commit --amend --no-edit && git push --force",
+        "build": "JEKYLL_ENV=production bundle exec jekyll build --config _configs/_config.yml",
+        "dev": "bundle exec jekyll serve --livereload --incremental --config _configs/_config.yml,_configs/_config_development.yml",
         "pushMainRepository": "source .vscode/myfile.sh && pushMainRepository",
         "pushReleaseRepository": "source ./.vscode/myfile.sh && pushReleaseRepository"
+    },
+    "devDependencies": {
+        "sass-graph": "^4.0.1",
+        "sass-graph-viz": "^2.4.0"
+    }, 
+    "madge": {
 
     }
 }

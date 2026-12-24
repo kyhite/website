@@ -10,6 +10,8 @@
 // inset -3px 0px 0px 0px var(--subwindow-box-shadow-2);
 // }
 
+// @mixin bordered-subWindow()
+
 @mixin sub-window {
 border: 2px solid var(--subwindow-border-color);
 background-color: var(--subwindow-background-color);
