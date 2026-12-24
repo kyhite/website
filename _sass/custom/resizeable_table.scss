@@ -1,17 +1,5 @@
 .resizeableContainer {
-    // margin-bottom:20vh;
-    // table {
 
-        // border-collapse: collapse;
-        // width: 100%;
-        // background-color: white;
-    // }
-
-    // .table,
-    // .table th,
-    // .table td {
-    //     border: 1px solid #ccc;
-    // }
 
     table th,
     table td {
@@ -24,18 +12,12 @@
          
         padding-top:0;
         padding-bottom:0;
-//         .dt-layout-cell {
-// position:absolute;
-// // left:0;
-//         }
-        
-        // @include sticky-table-column;
         
     }
 
 
     table th {
-        // position: relative;
+
         cursor: grab;
         user-select: none;
     }
@@ -51,9 +33,6 @@
         width: 10px;
         cursor: col-resize;
         user-select: none;
-        // border-right:5px solid red;
-
-        // z-index: 4;
     }
 
     .resizer:hover,

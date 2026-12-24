@@ -1,0 +1,11 @@
+@mixin main($shadow-width, $color-1, $color-2) {
+    // @debug "color1 == " , $color-1;
+    // @debug "color1 == " , $color-2;
+    // $color-1 : var($color-1);
+    // $color-2 : var($color-2);
+    box-shadow: inset 0px $shadow-width 0px 0px $color-1,
+inset 0px calc(-1 *  $shadow-width) 0px 0px $color-2,
+inset $shadow-width 0px 0px 0px $color-1,
+inset calc(-1 * $shadow-width) 0px 0px 0px $color-2
+
+}

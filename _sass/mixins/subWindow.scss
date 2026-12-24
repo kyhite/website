@@ -1,0 +1,13 @@
+@use "mixins/boxShadow.scss";
+@mixin main($border-width:2px, 
+$border-color: black, 
+$background-color: white, 
+$padding:0px, 
+$margin: 0px
+) {
+    border: $border-width solid $border-color;
+background-color: $background-color;
+padding: $padding;
+margin: $margin;
+display:block;
+}

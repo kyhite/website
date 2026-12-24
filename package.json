@@ -3,7 +3,7 @@
         "commitchanges": "git add --all && git commit '$1' && git push",
         "noedit": "git add --all && git commit --amend --no-edit && git push --force",
         "build": "JEKYLL_ENV=production bundle exec jekyll build --config _configs/_config.yml",
-        "dev": "bundle exec jekyll serve --livereload --incremental --config _configs/_config.yml,_configs/_config_development.yml",
+        "dev": "bundle exec jekyll serve --livereload --incremental --config configs/_config.yml,configs/_config_development.yml",
         "pushMainRepository": "source .vscode/myfile.sh && pushMainRepository",
         "pushReleaseRepository": "source ./.vscode/myfile.sh && pushReleaseRepository"
     },

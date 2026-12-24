@@ -1,0 +1,6 @@
+@use "sass:meta";
+@mixin applyToAll($mixin, $list) {
+  @each $element in $list {
+    @include meta.apply($mixin, $element);
+  }
+}
