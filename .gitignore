@@ -8,3 +8,6 @@ vendor
 kyhite.github.io
 .jekyll-cache
 assets/colResize
+node_modules
+.bundle
+.pseudo**
