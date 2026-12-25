@@ -1,15 +1,7 @@
-#mypaperimg
-{
-    padding-top:1em;
-    // max-width: 300px;
-    display:block;
-
-    height:auto;
-
-
-
-
-    // padding:5px;
+#mypaperimg {
+    padding-top: 1em;
+    display: block;
+    height: auto;
 }
 
 // img[src="/assets/about/paul.png"]  {
@@ -18,8 +10,8 @@
 //     width: 50%;
 //     height:auto;
 //     max-height:auto;
-//     // aspect-ratio: 
-    
+//     // aspect-ratio:
+
 // }
 // img[src="/assets/about/paper.png"] {
 // min-width: 50%;
@@ -30,45 +22,29 @@
     min-width: 50%;
     max-width: 50%;
     // // aspect-ratio: 1;
-    object-fit:contain;
+    object-fit: contain;
     // height: auto;
-
 }
-#meandcat
-{
-
+#meandcat {
     width: 300px;
-
-
 }
 
-
-
-
-.alignleft
-{
+.alignleft {
     display: inline-flex;
     width: max-content;
     min-width: max-content;
     // align-items: flex-start;
     // align-self: flex-start;
     justify-content: left;
-
 }
 
 #gradphoto {
-    width:7em;
+    width: 7em;
 }
 
-
-
-.aligncenter
-{
+.aligncenter {
     align-items: center;
     margin: auto;
     align-self: center;
     // align-self: ;
-
 }
-
-

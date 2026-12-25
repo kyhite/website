@@ -1,0 +1,6 @@
+@mixin stickyTableRow() {
+    position: sticky;
+    top: 0;
+    background-color: #ffffff; /* Prevents table body text from showing through */
+    z-index: 2; /* Keeps the header above scrolling content */
+}

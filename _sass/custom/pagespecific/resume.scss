@@ -2,53 +2,11 @@
 @use "custom/sidebar.scss";
 @use "sass:map";
 @use "sass:meta";
-// // @use "variables";
-// .headerwindow {
-//         @extend .subwindow;
-//         $subwindow-background-color: var(--subwindow-border-color);
-//         // background-color:   $subheaderwindow-background-color;
-//         // color:$subheaderwindow-color;
-
-
-// }
-// .subheader-window {
-//         @extend sidebar.subwindow2;
-//         background-color:   var(--subheaderwindow-background-color);
-//         // color:$subheaderwindow-color;
-// }
-// .resume-h2 {
-//         color: $resume-h2-color
-// }
-// .resume-h3 {
-//         color: $resume-h3-color
-// }
-
-// .resume-h4 {
-//         color: $resume-h4-color
-// }
-// @debug meta.module-variables("variables");
-// @debug map.get(meta.module-variables("variables"),"resume-h4-color");
-// @mixin resume-style($heading-level) {
-//         @debug "resume-h#{$heading-level}-color";
-//         @debug map.get(meta.module-variables("variables"),"resume-h#{$heading-level}-color");
- 
-//   .resume-h#{$heading-level} {
-        
-//         color: map.get(meta.module-variables("variables"),"resume-h#{$heading-level}-color");
-// //     background-image: url("/icons/#{$name}.svg");
-// //     position: absolute;
-// //     #{$top-or-bottom}: 0;
-// //     #{$left-or-right}: 0;
-//   }
-// }
 
 #resume {
-    // $font-weight: italic;
-    // font-style: $font-weight;
     span, p {
         font-style: italic;
     }
-    // font-style: italic;
 }
 
 li {

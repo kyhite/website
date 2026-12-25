@@ -1,62 +1,42 @@
 @use "custom/pagespecific/resources.scss";
+@use "mixins/stickyTableRow.scss";
+@use "mixins/setMainColors.scss";
+@use "mixins/stickyTableColumn.scss";
+// @mixin stickyTableRow() {
+//     position: sticky;
+//     top: 0;
+//     background-color: #ffffff; /* Prevents table body text from showing through */
+//     z-index: 2; /* Keeps the header above scrolling content */
+// }
+
+// @mixin stickyTableColumn() {
+//     position: sticky;
 
 
-@mixin sticky-table-row() {
-    position: sticky;
-  top: 0;
-  background-color: #ffffff; /* Prevents table body text from showing through */
-  z-index: 2; /* Keeps the header above scrolling content */
-}
+// }
 
-@mixin sticky-table-column() {
-    position: sticky;
-    
-    background:#ddd;
-    
-    
-  }
-
-
-  #table-results-container-leg {
+#table-results-container-leg {
     @include resources.get-table-setup;
-    // & div:nth-child(n + 1) {
-    //     background-color: blue;
-    // }
 
-    // & div > div:nth-child(1) {
-    //     background-color: red;
-    // }
-    // .dt-layout-row:nth-child(-n + 2) {
-    //     width:unset;
-    //     //  background-color: red;
-         
-    //     padding-top:0;
-    //     padding-bottom:0;
-    //     // @include sticky-table-column;
-    //     // left:0;
-    // }
-    
 }
 
 .nopadding-vertical {
-    padding-top: 0px!important;
-    padding-bottom: 0px!important;
-    
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
 }
 .no-list-markers {
     list-style-type: none;
 }
 .nomargin-vergical {
-    margin-top:  0px!important;
-    margin-bottom:  0px!important;
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
 }
 .sticky-column {
-    @include sticky-table-column;
+    @include stickyTableColumn.stickyTableColumn;
     left: 0;
-
 }
 .sticky-column-index {
-    z-index:3;
+    z-index: 3;
 }
 .vote-response-yes {
     background-color: lightgreen;
@@ -64,105 +44,50 @@
 }
 .vote-response-no {
     background-color: lightsalmon;
-
 }
 .border-left {
-    border-left: var(--resource-table-outer-border)!important;
+    border-left: var(--resource-table-outer-border) !important;
 }
 
 .border-right {
-     border-right: var(--resource-table-outer-border)!important;
-
+    border-right: var(--resource-table-outer-border) !important;
 }
 .sticky-column-2 {
-    @include sticky-table-column;
+    @include stickyTableColumn.stickyTableColumn;
     left: 50;
 }
 .page-end {
-    min-height:10vh;
-
-
+    min-height: 10vh;
 }
 
-
- #leg-table-results {
+#leg-table-results {
+    $cell-background-color: white;
+    $cell-color: black;
+    $header-background-color: rgb(170, 170, 170);
     //  border-color: black;
     // width:100%;
 
     th {
         border: var(--resource-table-inner-border);
-        @include sticky-table-column;
-        left:0; 
-
-        
-        
-        // &:before {
-        //     content: "";
-        //     position: absolute;
-        // top: 0;
-        // width: 5px;
-        // height: 100%;
-        //     cursor: col-resize;
-
-        // }
-
-
-
-        // --contents-width:100px;
-        // & * {
-        //     min-width: var(--contents-width);
-        //     width: var(--contents-width);
-        //     max-width: var(--contents-width);
-
-        // }
-
+        @include stickyTableColumn.stickyTableColumn;
+        @include setMainColors.setMainColors($color:$cell-color, 
+        $background-color:$header-background-color);
+        left: 0;
     }
 
-    
     td {
         border: var(--resource-table-inner-border);
-        // padding: 1em;
-//         &:nth-child(-n) {
-//         @include sticky-table-column;
-//   }
+         @include setMainColors.setMainColors($color:$cell-color, 
+        $background-color:$cell-background-color);
     }
-
     thead {
-        @include sticky-table-row;
-
-        // @include table-sticky-row();
-        
-        
-
+        @include stickyTableRow.stickyTableRow;
     }
-
-    
     background-color: white;
-    color:black;
-
-
-       
-
-    
+    color: black;
 }
 .scrollabletable {
-     overflow-y: scroll;
-overflow-x: scroll;
-height: 90vh;
-
-
-}
-
-.resizeable-x {
-    color: navy;
-    background-color: lightblue;
-    min-width:100%;
-    min-height:100%;
-    width:100%;
-    height:100%;
-
-}
-.resizeable-y {
-    color: navy;
-    background-color: rgb(230, 212, 173);
+    overflow-y: scroll;
+    overflow-x: scroll;
+    height: 90vh;
 }

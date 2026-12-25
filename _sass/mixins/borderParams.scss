@@ -1,0 +1,18 @@
+
+@use 'sass:list';
+@mixin borderParams($width:inherit, $style:solid, $color:inherit, $radius: inherit, $sides: ()) {
+@if (list.length($sides) == 0) {
+border-width: $width;
+border-color: $color;
+border-style:$style;
+border-radius: $radius;
+} @else {
+  @each $side in $sides {
+border-#{$side}-width:$width;
+border-#{$side}-color: $color;
+border-#{$side}-style:$style;
+border-#{$side}-radius: $radius;
+
+  }
+}
+}

@@ -1,0 +1,7 @@
+@mixin setMainColors($color, $background-color) {
+
+        background: $background-color;
+        &, p, span, td {
+            color: $color;
+        }
+}
