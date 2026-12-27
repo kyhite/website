@@ -1,8 +1,21 @@
 @use "custom/themes/defaults.scss";
-
+// @use "custom/text.scss" with (
+// $h1-color: white
+// );
 
 @mixin purple-theme {
-    @include defaults.default-settings();
+     @include defaults.subwindow();
+    @include defaults.navbar();
+    @include defaults.navbar-current();
+    @include defaults.sidebar();
+    @include defaults.toolBar();
+    @include defaults.font-families();
+
+    
+    // @debug text.$font-weights;
+    @include defaults.misc();
+    @include defaults.resources();
+    // @include defaults.default-settings();
     --resource-table-background-color:white;
     // #ffe8f2;
     --resource-table-outer-border: 2px solid #290743;

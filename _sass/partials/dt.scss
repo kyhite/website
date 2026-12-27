@@ -1,0 +1,16 @@
+$background-color: white !default;
+$dt-layout-row-padding: 1em; 
+$dt-layout-row-width: unset; 
+$dt-input-border: 1px solid #5d025e !default;
+.dt-container {
+    background-color: $background-color;
+}
+.dt-layout-row {
+    padding:$dt-layout-row-padding; 
+    width: $dt-layout-row-width;
+}
+
+.dt-input {
+    border: $dt-input-border;
+    border-radius: 25px;
+}

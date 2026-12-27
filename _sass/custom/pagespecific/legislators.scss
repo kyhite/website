@@ -9,17 +9,6 @@
 //     z-index: 2; /* Keeps the header above scrolling content */
 // }
 
-// @mixin stickyTableColumn() {
-//     position: sticky;
-
-
-// }
-
-#table-results-container-leg {
-    @include resources.get-table-setup;
-
-}
-
 .nopadding-vertical {
     padding-top: 0px !important;
     padding-bottom: 0px !important;
@@ -83,8 +72,8 @@
     thead {
         @include stickyTableRow.stickyTableRow;
     }
-    background-color: white;
-    color: black;
+    // background-color: white;
+    // color: black;
 }
 .scrollabletable {
     overflow-y: scroll;

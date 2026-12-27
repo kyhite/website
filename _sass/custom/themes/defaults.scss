@@ -1,82 +1,66 @@
+@use "sass:meta";
+@use "partials/dt.scss";
+
 @mixin resources() {
     --resource-table-outer-border: 2px solid #430738;
     --resource-table-inner-border: 1px solid #5d025e;
-    --resourceTable-rowsEven-background: #ffe8f2;
-    --resourceTable-rowsOdd-background: #dfb5d4;
-    --resourceTable-rowsOdd-color: #41033f;
-    --resourceTable-rowsEven-color:#4f165f;
-    --pill-border : var(--resource-table-inner-border);
+    // --resourceTable-rowsEven-background: #ffe8f2;
+    // --resourceTable-rowsOdd-background: #dfb5d4;
+    // --resourceTable-rowsOdd-color: #41033f;
+    // --resourceTable-rowsEven-color: #4f165f;
+    // --pill-border: var(--resource-table-inner-border);
     --resource-table-input-border: 1px solid #873b8a;
 }
-@mixin subwindow()
-{
+@mixin subwindow() {
     --subwindow-border-color: #620a2e;
-    --subwindow-background-color:#ffe8f2;//  #FFB9D8;
+    --subwindow-background-color: #ffe8f2; //  #FFB9D8;
     --subwindow-box-shadow-1: #ffd6e8;
     --subwindow-box-shadow-2: #d4709e;
 }
 
-@mixin navbar-current()
-{
-
+@mixin navbar-current() {
     ///color of the background for the page in the navigation bar that the end user is currently on.
     --navbar-current-page: #df387d;
-    --navbar-current-page-linkcolor: #FFF4F6;
-
+    --navbar-current-page-linkcolor: #fff4f6;
 }
 
-@mixin navbar()
-{
-
+@mixin navbar() {
     // --navbar-collection-background-color:#FFF4F6;
     --navbar-collection-border-color: #fb80b4;
     --navbar-background-color: #ffe8f2;
-    --navbar-linkcolor: #ae0d51; 
-
-
+    --navbar-linkcolor: #ae0d51;
 
     --navbar-hover-background-color: #ca6a92;
     --navbar-hover-border-color: var(--subwindow-border-color);
-
-
 }
 
 @mixin sidebar() {
---sidebar-background-color: #FFB9D8;
---sidebar-label-color: #3b031a;
+    --sidebar-background-color: #ffb9d8;
+    --sidebar-label-color: #3b031a;
 }
 
 @mixin toolBar() {
---toolBar-background-color: #ca6a92;
---toolbar-text-color: #3f0d3b;
-
+    --toolBar-background-color: #ca6a92;
+    --toolbar-text-color: #3f0d3b;
 }
-@mixin misc()
-{
+@mixin misc() {
     --resume-content-color: #3b031a;
-    
-    --background-image:#3b032d;
+
+    --background-image: #3b032d;
     // url("/assets/backgrounds/yellowpurple1.png");
     --header-background-color: #df387d;
-
 }
 @mixin font-families() {
-       
-    
-    
-    
-
-    --text-font: 'Times New Roman';
+    --text-font: "Times New Roman";
     --text-size: 20px;
 
-    --h1-font: 'Montseratt';
+    --h1-font: "Montseratt";
     --h1-color: var(--navbar-current-page-linkcolor);
     --h1-size: 30px;
 
     --h2-font: "Montseratt";
-    --h2-size: 1.30;
+    --h2-size: 1.3;
     --h2-color: #68052c;
-
 
     --h3-size: 1.5em;
     --h3-font: "Montseratt";
@@ -87,28 +71,28 @@
     --h4-color: #7e0a3a;
 }
 
-@mixin default-settings()
-{
-
-
-
-
-
+@mixin default-settings() {
     @include subwindow();
     @include navbar();
     @include navbar-current();
     @include sidebar();
-    @include toolBar() ;
+    @include toolBar();
     @include font-families();
+
+    
+    // @debug text.$font-weights;
     @include misc();
     @include resources();
-
-
-
+    
+   
 }
 
-[data-theme=minimal-theme], .minimal-theme {
-@include default-settings();
+[data-theme="minimal-theme"],
+.minimal-theme {
+    @include default-settings();
+    @include meta.load-css("partials/dt.scss");
+    @include meta.load-css("custom/pagespecific/resources.scss");
+
 }
 
 // [data-theme=""]{

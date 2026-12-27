@@ -1,0 +1,15 @@
+$padding:5px !default;
+$border-radius: 25px !default;
+$border: 1px solid #5d025e !default;
+$align-items:center !default;
+$justify-content:center !default;
+$text-align:center !default;
+pill {
+    padding: $padding;
+    display: block;
+    border-radius: $border-radius;
+    border: $border;
+    align-items: $align-items;
+    justify-content: $justify-content;
+    text-align: $text-align;
+}

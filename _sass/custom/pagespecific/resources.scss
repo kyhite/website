@@ -1,78 +1,46 @@
+
+
 @use "mixins/setMainColors.scss";
 @use "mixins/evenOddTableRows.scss";
 
-@mixin get-table-setup() {
-    background-color: var(--resource-table-background-color);
-    border-width: 0px;
-}
-#table-results-container {
-    @include get-table-setup;
-    // width:80vh;
-}
+$width: 95% !default;
+$th-border-bottom: 2px solid #430738 !default;
+$border: 1px solid #5d025e !default;
+$rowsOdd-color: #41033f !default;
+$rowsEven-color: #4f165f !default;
+$rowsEven-background: #ffe8f2 !default;
+$rowsOdd-background: #dfb5d4 !default;
+
+$tr-padding:5px;
+$tr-margin:5px;
+
 #table-results_wrapper {
-    width: 95%;
+    width: $width;
 }
-.dt-layout-row {
-    padding: 1em;
-    width: unset;
-}
-// @mixin evenOddTableRows($color1, $background-color1, $color2, $background-color2) {
-//     tr:nth-child(odd) {
-//         @include setMainColors.setMainColors($color: $color1, $background-color: $background-color1);
-//     }
-//     tr:nth-child(even) {
-//         @include setMainColors.setMainColors($color: $color2, $background-color: $background-color2);
-//     }
-// }
+
 #table-results {
     //  border-color: black;
     // width:100%;
     // padding: 0px;
     // border: var(--resource-table-outer-border);
     th {
-        border-bottom: var(--resource-table-outer-border);
+        border-bottom: $th-border-bottom;
+        // var(--resource-table-outer-border);
     }
-    @include evenOddTableRows.evenOddTableRows(
-        $color1: var(--resourceTable-rowsOdd-color),
-        $background-color1: var(--resourceTable-rowsOdd-background),
-        $color2: var(--resourceTable-rowsEven-color),
-        $background-color2: var(--resourceTable-rowsEven-background)
 
+    @include evenOddTableRows.evenOddTableRows(
+        $color1: $rowsOdd-color,
+        $background-color1: $rowsOdd-background,
+        $color2: $rowsEven-color,
+        $background-color2: $rowsEven-background
     );
-    // tr:nth-child(odd) {
-        
-    //     @include setMainColors.setMainColors(
-    //         $color: var(--resourceTable-rowsOdd-color),
-    //         $background-color: var(--resourceTable-rowsOdd-background)
-    //     );
-    // }
-    // tr:nth-child(even) {
-    //     @include setMainColors.setMainColors(
-    //         $color: var(--resourceTable-rowsEven-color),
-    //         $background-color: var(--resourceTable-rowsEven-background)
-    //     );
-    // }
+
     tr {
-        padding: 5px;
-        margin: 5px;
+        padding: $tr-padding;
+        margin: $tr-margin;
     }
     td {
-        border: var(--resource-table-inner-border);
-        padding: 1em;
+        border: $border;
     }
 }
 
-pill {
-    // margin:0;
-    padding: 5px;
-    display: block;
-    border-radius: 25px;
-    border: var(--pill-border);
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-}
-.dt-input {
-    border: var(--resource-table-input-border);
-    border-radius: 25px;
-}

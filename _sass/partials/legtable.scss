@@ -1,0 +1,26 @@
+$cell-background-color: white !default;
+$cell-color: black !default; 
+$header-background-color: rgb(170, 170, 170) !default;
+$header-border: 1px solid #290743 !default;
+$dt-background: white !default;
+//  border-color: black;
+// width:100%;
+
+th {
+    border: var(--resource-table-inner-border);
+    @include stickyTableColumn.stickyTableColumn;
+    @include setMainColors.setMainColors($color:$cell-color, 
+    $background-color:$header-background-color);
+    left: 0;
+}
+
+td {
+    border: var(--resource-table-inner-border);
+        @include setMainColors.setMainColors($color:$cell-color, 
+    $background-color:$cell-background-color);
+}
+thead {
+    @include stickyTableRow.stickyTableRow;
+}
+// background-color: white;
+// color: black;
