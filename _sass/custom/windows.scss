@@ -6,3 +6,43 @@
 // @include boxShadow.main(3px,  var(--subwindow-box-shadow-1), var(--subwindow-box-shadow-2));
 
 // }
+@use "mixins/boxShadow.scss";
+@use "mixins/subWindow.scss";
+
+
+@mixin windowItem {
+    @include subWindow.main(
+        $border-width: 2px,
+        $border-color: var(--subwindow-border-color),
+        $background-color: var(--subwindow-background-color),
+        $padding: 4px
+    );
+    @include boxShadow.main(
+        $shadow-width: 3px,
+        $color-1: var(--subwindow-box-shadow-1),
+        $color-2: var(--subwindow-box-shadow-2)
+    );
+    // @include boxShadow.main()
+}
+
+subwindow {
+    @include windowItem;
+    background-color: var(--subwindow-background-color);
+    display: block;
+
+    margin: 20px;
+    padding: 20px;
+}
+sidebarWindow {
+    @include windowItem;
+    background-color: var(--sidebar-background-color);
+    display: block;
+}
+
+headerWindow {
+    @include windowItem;
+    background-color: var(--header-background-color);
+    margin-left: 20px;
+    margin-right: 20px;
+    display: block;
+}

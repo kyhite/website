@@ -2,7 +2,7 @@
 // @use "custom/text.scss" with (
 // $h1-color: white
 // );
-
+@use "sass:meta";
 @mixin purple-theme {
      @include defaults.subwindow();
     @include defaults.navbar();
@@ -62,6 +62,7 @@
     --h2-color: #4a0065;
     --h3-color: #9906c5;
     --h4-color: #510c5b;
+    
 
 
     --resume-content-color: #590e70;
@@ -75,6 +76,7 @@
 
 
     --toolBar-theme-background-color:#d5b5df;
+    @include meta.load-css("custom/text.scss")
 
 
 }

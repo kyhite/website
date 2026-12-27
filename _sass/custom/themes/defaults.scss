@@ -69,6 +69,7 @@
     --h4-font: "Montseratt";
     --h4-size: 1.2em;
     --h4-color: #7e0a3a;
+     
 }
 
 @mixin default-settings() {
@@ -83,16 +84,18 @@
     // @debug text.$font-weights;
     @include misc();
     @include resources();
+    @include meta.load-css("custom/text.scss");
+    
     
    
 }
 
-[data-theme="minimal-theme"],
+[data-theme=minimal-theme],
 .minimal-theme {
     @include default-settings();
     @include meta.load-css("partials/dt.scss");
     @include meta.load-css("custom/pagespecific/resources.scss");
-
+    
 }
 
 // [data-theme=""]{
