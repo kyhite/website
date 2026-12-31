@@ -1,0 +1,10 @@
+
+@use "mixins/boxShadow.scss";
+@use "mixins/windowObjects.scss";
+@use "sass:meta";
+// @use "partials/pill"
+$border-col: red !default;
+$border-width:1px !default;
+$background-color: green !default;
+$padding:4px !default;
+$shadowbox-mixin : null !default;

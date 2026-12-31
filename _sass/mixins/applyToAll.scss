@@ -1,4 +1,8 @@
 @use "sass:meta";
+/// 
+/// @param {type} $mixin - a @mixin value to apply with everything in $list. 
+/// @param {type} $list - a list of items to pass to $mixin
+/// @output 
 @mixin applyToAll($mixin, $list) {
   @each $element in $list {
     @include meta.apply($mixin, $element);

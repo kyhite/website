@@ -1,6 +1,7 @@
 @use "sass:meta";
 @use "partials/dt.scss";
 
+
 @mixin resources() {
     --resource-table-outer-border: 2px solid #430738;
     --resource-table-inner-border: 1px solid #5d025e;
@@ -85,6 +86,14 @@
     @include misc();
     @include resources();
     @include meta.load-css("custom/text.scss");
+        $default_shadowbox_values: (
+        "shadow-width":3px,
+        
+        "color-1": #ffd6e8,
+        // var(--subwindow-box-shadow-1),
+"color-2": #d4709e
+// var(--subwindow-box-shadow-2)
+    );
     
     
    

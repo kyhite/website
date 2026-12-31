@@ -1,5 +1,12 @@
 
 @use 'sass:list';
+/// 
+/// @param {type} $width [inherit] -
+/// @param {type} $style [solid] -
+/// @param {type} $color [inherit] -
+/// @param {type} $radius [inherit] -
+/// @param {type} $sides [()] -
+/// @output 
 @mixin borderParams($width:inherit, $style:solid, $color:inherit, $radius: inherit, $sides: ()) {
 @if (list.length($sides) == 0) {
 border-width: $width;

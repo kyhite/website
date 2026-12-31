@@ -20,7 +20,9 @@
   // justify-self: top;
   justify-content: top;
 }
-
+/// 
+/// @param {type} $size - width percentage
+/// @output 
 @mixin colOfWidth($size) {
   .width-#{$size}percent {
     height: 100%;
@@ -28,7 +30,9 @@
     width: calc(1% * $size);
   }
 }
-
+/// 
+/// @param {type} $size - width percentage
+/// @output 
 @mixin under900px($size) {
   .width-#{$size}percent {
     width: 100%;
@@ -36,9 +40,9 @@
     padding-top: 20px;
   }
 }
-$col-sizes: [20, 30, 40, 50, 60, 70, 80];
-@include applyToAll.applyToAll(meta.get-mixin("colOfWidth"), $col-sizes);
-
+$col-sizes: (20, 30, 40, 50, 60, 70, 80);
+//  @include meta.
+// @include applyToAll(meta.get-mixin("colOfWidth"), $col-sizes);
 @media (min-width: 900px) {
   body {
     overflow: hidden;
@@ -53,7 +57,8 @@ $col-sizes: [20, 30, 40, 50, 60, 70, 80];
 
 @media (max-width: 900px) {
   // }
-  @include applyToAll.applyToAll(meta.get-mixin("under900px"), $col-sizes);
+
+  // @include applyToAll.applyToAll(meta.get-mixin("under900px"), $col-sizes);
 
   .post-content,
   hstack {

@@ -1,6 +1,8 @@
 // @use "custom/themes/defaults.scss";
 @use "sass:meta";
-
+// @use "custom/text.scss" with (
+//     $text-font: "Montseratt"
+// );
 @mixin resources() {
     --resource-table-outer-border: 2px solid #430738;
     --resource-table-inner-border: 1px solid #5d025e;
@@ -69,11 +71,10 @@
     // --h4-font: "Montseratt";
     // --h4-size: 1.2em;
     // --h4-color: #7e0a3a;
-    // @include meta.load-css("custom/text.scss", 
+    // @include meta.load-css("custom/text.scss",
     // (
-    //     "h1-color": #fff4f6, "h2-color":#68052c, "h3-color": #df387d, 
+    //     "h1-color": #fff4f6, "h2-color":#68052c, "h3-color": #df387d,
     //     // $h2-font: var(--h2-font)
-
 
     // )
     // )
@@ -81,9 +82,10 @@
     @include meta.load-css("partials/dt.scss");
     @include meta.load-css("partials/pill.scss");
     @include meta.load-css("custom/pagespecific/resources.scss");
-@include meta.load-css("custom/text.scss");
+    @include meta.load-css("custom/text.scss");
 }
-[data-theme=pink-theme], .pink-theme {
+[data-theme="pink-theme"],
+.pink-theme {
     @include subwindow();
     @include navbar();
     @include navbar-current();
@@ -91,12 +93,9 @@
     @include toolBar();
     @include font-families();
 
-    
     // @debug text.$font-weights;
     @include misc();
     @include resources();
-    
 
-// @include meta.load-css("custom/text.scss", $with: ("font-weights": ("regular": 500)));
-
+    // @include meta.load-css("custom/text.scss", $with: ("font-weights": ("regular": 500)));
 }
