@@ -1,48 +1,43 @@
 @use "mixins/boxShadow.scss";
 @use "mixins/windowObjects.scss";
 @use "sass:map";
-@mixin windowItem {
-	$border-color: red;
-	@include windowObjects.subWindow(
-		$border-width: 2px,
-		$border-color: $border-color,
-		$background-color: var(--subwindow-background-color),
-		$padding: 4px
-	);
-    // $shadowbox-
-    $m: (
+@use "funcs/borders.scss";
+
+$m: (
         "shadow-width":3px,
         
         "color-1": var(--subwindow-box-shadow-1),
-"color-2": var(--subwindow-box-shadow-2)
+		"color-2": var(--subwindow-box-shadow-2)
     );
-	@include boxShadow.boxShadow(
-        $m ...
-		// $shadow-width: 3px,
-		// $color-1: var(--subwindow-box-shadow-1),
-		// $color-2: var(--subwindow-box-shadow-2)
-	);
-	// @include boxShadow.main()
-}
-
 subwindow {
-	@include windowItem;
-	background-color: var(--subwindow-background-color);
-	display: block;
 
-	margin: 20px;
-	padding: 20px;
+	
+	@include windowObjects.windowItem(
+		// $border-width: 2px,
+		$border: 2px solid var(--subwindow-box-shadow-2),
+		$background-color: var(--subwindow-background-color),
+		$padding: 20px,
+		$margin:20px,
+		$boxshadow-item: $m
+	);
 }
 sidebarWindow {
-	@include windowItem;
-	background-color: var(--sidebar-background-color);
-	display: block;
+	@include windowObjects.windowItem(
+		$background-color: var(--sidebar-background-color),
+		$boxshadow-item: $m
+	);
 }
 
 headerWindow {
-	@include windowItem;
-	background-color: var(--header-background-color);
-	margin-left: 20px;
-	margin-right: 20px;
-	display: block;
+
+	@include windowObjects.windowItem(
+		$border: 2px solid var(--subwindow-box-shadow-2),
+		$background-color: var(--header-background-color),
+		$padding: 20px,
+		$margin:20px,
+		$boxshadow-item: $m
+	);
+	
+
+	
 }

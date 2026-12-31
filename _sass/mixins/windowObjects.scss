@@ -1,14 +1,21 @@
 @use "mixins/boxShadow.scss";
-@mixin subWindow(
-	$border-width: 2px,
-	$border-color: black,
+@mixin windowItem(
+	// $border-width: 2px,
+	// $border-color: black,
+	
+	$border: 2px solid black,
 	$background-color: white,
 	$padding: 0px,
-	$margin: 0px
+	$margin: 0px,
+	$boxshadow-item: null
 ) {
-	border: $border-width solid $border-color;
+	border: $border;
 	background-color: $background-color;
 	padding: $padding;
 	margin: $margin;
 	display: block;
+	@if $boxshadow-item {
+		@include boxShadow.boxShadow($boxshadow-item ...);
+		
+	}
 }

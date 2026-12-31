@@ -1,7 +1,12 @@
 @use "sass:meta";
 @use "partials/dt.scss";
 
-
+$shadowbox-vars :  (
+        "shadow-width":3px,
+        
+        "color-1": #391927,
+		"color-2": #d4709e
+    );
 @mixin resources() {
     --resource-table-outer-border: 2px solid #430738;
     --resource-table-inner-border: 1px solid #5d025e;
@@ -86,14 +91,14 @@
     @include misc();
     @include resources();
     @include meta.load-css("custom/text.scss");
-        $default_shadowbox_values: (
-        "shadow-width":3px,
+//         $default_shadowbox_values: (
+//         "shadow-width":3px,
         
-        "color-1": #ffd6e8,
-        // var(--subwindow-box-shadow-1),
-"color-2": #d4709e
-// var(--subwindow-box-shadow-2)
-    );
+//         "color-1": #ffd6e8,
+//         // var(--subwindow-box-shadow-1),
+// "color-2": #d4709e
+// // var(--subwindow-box-shadow-2)
+//     );
     
     
    
@@ -103,7 +108,15 @@
 .minimal-theme {
     @include default-settings();
     @include meta.load-css("partials/dt.scss");
+
+    @include meta.load-css("partials/windows/subWindow.scss",(
+        // $border: 2px solid #620a2e, 
+        $background-color:  #ffe8f2
+    ));
+    
     @include meta.load-css("custom/pagespecific/resources.scss");
+
+
     
 }
 

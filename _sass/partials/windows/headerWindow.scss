@@ -1,0 +1,23 @@
+@use "mixins/boxShadow.scss";
+$border: 2px solid var(--subwindow-box-shadow-2) !default;
+$background-color: var(--subwindow-background-color) !default;
+$padding: 20px !default;
+$margin: 20px !default;
+
+$shadowbox: (
+        "shadow-width":3px,
+        
+        "color-1": var(--subwindow-box-shadow-1),
+		"color-2": var(--subwindow-box-shadow-2)
+    ) !default;
+
+headerWindow {
+    @include windowObjects.windowItem(
+		// $border-width: 2px,
+		$border: $border,
+		$background-color: $background-color,
+		$padding: $padding, 
+		$margin:$margin,
+		$boxshadow-item: $shadowbox
+	);
+}

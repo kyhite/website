@@ -1,0 +1,21 @@
+@use "mixins/boxShadow.scss";
+// $border: 2px solid var(--subwindow-box-shadow-2) !default;
+$background-color: var(--sidebar-background-color) !default;
+// $padding: 20px !default;
+// $margin: 20px !default;
+
+
+$shadowbox: (
+        "shadow-width":3px,
+        
+        "color-1": var(--subwindow-box-shadow-1),
+		"color-2": var(--subwindow-box-shadow-2)
+    ) !default;
+
+
+sidebarWindow {
+    @include windowObjects.windowItem(
+		$background-color: $background-color,
+		$boxshadow-item: $m
+	);
+}

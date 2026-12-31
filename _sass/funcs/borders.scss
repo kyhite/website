@@ -1,0 +1,3 @@
+@function border($width:2px, $style: solid, $color: black) {
+  @return $width $style $color;
+}
